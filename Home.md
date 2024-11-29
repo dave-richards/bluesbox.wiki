@@ -3,27 +3,27 @@ Welcome to the bluesbox wiki!
 # Introduction
 
 # Effect Types
-## Buffer
-## FX Loop
 ## Tuner
-## Fuzz
-## Wah
-## Compressor
-## Uni-Vibe
 ## Overdrive
+## Wah
+## Rotary Effect
+## Uni-Vibe
+## Chorus
+## Fuzz
+## Compressor
 ## Clean Boost
 ## EQ
-## Chorus
 ## Tremolo
-## Rotating Speaker
 ## Echo/Delay
 ## Reverb
+## Buffer
+## FX Loop
 
 # Effect Order
 
 # References
 
-1. Sweetwater, [Must-have Guitar Pedals for Blues](https://www.sweetwater.com/insync/must-guitar-pedals-blues/)
+1. Paul Kobylensky  (Sweetwater), [Must-have Guitar Pedals for Blues](https://www.sweetwater.com/insync/must-guitar-pedals-blues/)
 1. [Blues Pedalboard Tips for Beginners](https://www.youtube.com/watch?v=TMyR4qoDIis&t=10s)
 1. Happy Bluesman, [The best guitar pedals for the blues](https://happybluesman.com/best-guitar-pedals-blues/)
 1. Happy Bluesman, [7 types of overdrive pedal for killer blues Tones](https://happybluesman.com/best-overdrive-pedals-blues/)
