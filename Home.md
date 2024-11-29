@@ -5,26 +5,32 @@ Welcome to the bluesbox wiki!
 # Effect Types
 ## Tuner
 ## Overdrive
+### Ibanez Tube Screamer
+#### TS-808
+#### TS-9
+#### TS-10
+### Klon Centaur
+### Marshall Bluesbreaker
+### BOSS Blues Driver
+## Clean Boost
+### Nobles ODR
 ## Wah
 ## Rotary Effect
 ## Uni-Vibe
 ## Chorus
 ## Fuzz
+## Delay
+## Reverb
 ## Compressor
-## Clean Boost
 ## EQ
 ## Tremolo
-## Echo/Delay
-## Reverb
-## Buffer
-## FX Loop
 
 # Effect Order
 
 # References
 
 1. Paul Kobylensky  (Sweetwater), [Must-have Guitar Pedals for Blues](https://www.sweetwater.com/insync/must-guitar-pedals-blues/)
-1. [Blues Pedalboard Tips for Beginners](https://www.youtube.com/watch?v=TMyR4qoDIis&t=10s)
+1. Chris Harvey, [Blues Pedalboard Tips for Beginners](https://www.youtube.com/watch?v=TMyR4qoDIis&t=10s)
 1. Happy Bluesman, [The best guitar pedals for the blues](https://happybluesman.com/best-guitar-pedals-blues/)
 1. Happy Bluesman, [7 types of overdrive pedal for killer blues Tones](https://happybluesman.com/best-overdrive-pedals-blues/)
 1. [How to Set up a Pedal Board (Easy Step-by-Step Guide)](https://www.youtube.com/watch?v=f2VdAkerfNQ)
