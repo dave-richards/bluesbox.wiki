@@ -25,6 +25,7 @@ Welcome to the bluesbox wiki!
 #### TS-808
 #### TS-9
 #### TS-10
+#### JHS Bonsai
 ### Klon Centaur
 ### Marshall BB-1 Bluesbreaker
 ### Boss BD-2 Blues Driver
@@ -47,7 +48,32 @@ includes four different mod kits for the BBD-2.
 
 ### Analog Man Prince of Tone overdrive
 ### Analog Man King of Tone
+
 ### Nobels ODR-1 Natural Overdrive
+
+## Wah-Wah
+### VOX V847A
+### Dunlop Cry Baby
+
+## Rotary
+### Neo Instruments Ventilator 2
+### BOSS RT-20
+### Strymon Lex
+### Electro-Harmonix Lester-K
+## Uni-Vibe
+### JHS Unicorn
+### Fulltone DejaVibe
+### Way Huge Blue Hippo
+## Chorus
+### Strymon Ola
+### BOSS CE-2
+## Fuzz
+### Electro-Harmonix Big Muff Pi
+### EarthQuaker Devices Hoof
+### Dunlop Fuzz Face
+### Way Huge Swollen Pickle
+
+# Credits
 
 # References
 
@@ -59,4 +85,18 @@ includes four different mod kits for the BBD-2.
 1. [Guitar Effects Pedal Order Explained](https://www.youtube.com/watch?v=S_M0fkFisKo)
 1. [How to order guitar pedals effects in signal chain](https://www.youtube.com/watch?v=kY7c-AjQkmw)
 1. Mason Maringella (Vertex Effects), [Effects Pedal Order Explained](https://www.youtube.com/watch?v=3lEZb9MZC1c)
+1. Wikipedia, [Effects Units](https://en.wikipedia.org/wiki/Category:Effects_units)
+1. Wikipedia, [Delay (Audio Effect)](https://en.wikipedia.org/wiki/Delay_(audio_effect))
+1. Wikipedia, [Distortion (Music)](https://en.wikipedia.org/wiki/Distortion_(music))
+1. Wikipedia, [Fuzz Face](https://en.wikipedia.org/wiki/Fuzz_Face)
+1. Wikipedia, [Ibanez Tube Screamer](https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer)
+1. Wikipedia, [Klon Centaur](https://en.wikipedia.org/wiki/Klon_Centaur)
+1. Wikipedia, [Leslie Speaker](https://en.wikipedia.org/wiki/Leslie_speaker)
+1. Wikipedia, [MXR Dyna Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp)
+1. Wikipedia, [Reverb Effect](https://en.wikipedia.org/wiki/Reverb_effect)
+1. Wikipedia, [Tone Bender](https://en.wikipedia.org/wiki/Tone_Bender)
+1. Wikipedia, [Tremolo (electronic effect) ](https://en.wikipedia.org/wiki/Tremolo_(electronic_effect))
+1. Wikipedia, [Uni-Vibe](https://en.wikipedia.org/wiki/Uni-Vibe)
+1. Wikipedia, [Wah-wah pedal ](https://en.wikipedia.org/wiki/Wah-wah_pedal)
+
 
