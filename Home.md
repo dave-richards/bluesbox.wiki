@@ -5,8 +5,8 @@ Welcome to the bluesbox wiki!
 # Effect Types
 ## Tuner
 ## Overdrive
-## Clean Boost
-## Wah
+## Boost
+## Wah-Wah
 ## Rotary
 ## Uni-Vibe
 ## Chorus
@@ -47,7 +47,6 @@ includes four different mod kits for the BBD-2.
 
 ### Analog Man Prince of Tone overdrive
 ### Analog Man King of Tone
-## Clean Boost
 ### Nobels ODR-1 Natural Overdrive
 
 # References
