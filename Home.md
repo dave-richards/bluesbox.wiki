@@ -85,6 +85,12 @@ includes four different mod kits for the BBD-2.
 1. [Guitar Effects Pedal Order Explained](https://www.youtube.com/watch?v=S_M0fkFisKo)
 1. [How to order guitar pedals effects in signal chain](https://www.youtube.com/watch?v=kY7c-AjQkmw)
 1. Mason Maringella (Vertex Effects), [Effects Pedal Order Explained](https://www.youtube.com/watch?v=3lEZb9MZC1c)
+1. Loick Jouaud, [The history of the big muff over time](https://anasounds.com/big-muff-history/)
+1. Fandom, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver)
+1. Fandom, [Fuzz Face ](https://wahwah.fandom.com/wiki/Fuzz_Face)
+1. Fandom, [King of Tone ](https://wahwah.fandom.com/wiki/King_of_Tone)
+1. Interstellar Audio Machines, [The History of the Klon Centaur](https://interstellaraudiomachines.com/blogs/news/the-history-of-the-klon-centaur?srsltid=AfmBOorYEGd_CvERq3heF_GOQyIDuWL5PcvJYL1O5AHDqxuk1Rrx1vUB)
+1. Pedaltown, [The Story of the Marshall Blues Breaker Pedal](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal)
 1. Wikipedia, [Effects Units](https://en.wikipedia.org/wiki/Category:Effects_units)
 1. Wikipedia, [Delay (Audio Effect)](https://en.wikipedia.org/wiki/Delay_(audio_effect))
 1. Wikipedia, [Distortion (Music)](https://en.wikipedia.org/wiki/Distortion_(music))
@@ -98,5 +104,5 @@ includes four different mod kits for the BBD-2.
 1. Wikipedia, [Tremolo (electronic effect) ](https://en.wikipedia.org/wiki/Tremolo_(electronic_effect))
 1. Wikipedia, [Uni-Vibe](https://en.wikipedia.org/wiki/Uni-Vibe)
 1. Wikipedia, [Wah-wah pedal ](https://en.wikipedia.org/wiki/Wah-wah_pedal)
-
+1. Kit Rae, [Big Muff Pi Versions and Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.html)
 
