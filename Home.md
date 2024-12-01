@@ -4,32 +4,32 @@ Welcome to the bluesbox wiki!
 
 # Effect Types
 
-The first thing to decide is which of the many available guitar effects are
-both appropriate for, and sought out by Blues guitarists.  There is a strong
-affinity amongst Blues guitarists for vintage guitars, pickups, amps and
-effects. This is natural. Guitarists often wish to emulate the tone of their
-heroes. This tendency is demonstrated by the effects they utilize.
+The first thing which must be decided is which, of the many available guitar
+effects, are both appropriate for, and sought out by Blues guitarists.  There
+is a strong affinity amongst Blues guitarists for vintage guitars, pickups,
+amps and effects. This is natural. Guitarists often attempt to emulate the tone
+of their heroes. This tendency is demonstrated by the effects they utilize.
 
-In his article [*Must-have Guitar Pedals for
-Blues*](https://www.sweetwater.com/insync/must-guitar-pedals-blues/), Paul
+In his article [Must-have Guitar Pedals for
+Blues](https://www.sweetwater.com/insync/must-guitar-pedals-blues/), Paul
 Kobylensky  (Sweetwater),  introduces some of the effects commonly used by
 Blues guitarists.
 
-In his YouTube video, [*Blues Pedalboard Tips for
-Beginners*](https://www.youtube.com/watch?v=TMyR4qoDIis&t=10s), Chris Harvey
-provides his opinions on the subject.
+In his YouTube video, [Blues Pedalboard Tips for
+Beginners](https://www.youtube.com/watch?v=TMyR4qoDIis&t=10s), Chris Harvey
+relays his opinions on the subject.
 
-In a pair of articles, [*The best guitar pedals for the
-blues*](https://happybluesman.com/best-guitar-pedals-blues/), and, [*7 types of
+In a pair of articles, [The best guitar pedals for the
+blues](https://happybluesman.com/best-guitar-pedals-blues/), and, [7 types of
 overdrive pedal for killer blues
-Tones*](https://happybluesman.com/best-overdrive-pedals-blues/), Aidan, the
+Tones](https://happybluesman.com/best-overdrive-pedals-blues/), Aidan, the
 Happy Bluesman, dives deeply into the subject of Blues guitar effects and, more
 specifically, overdrive pedals.  .
 
-The Wikipedia article, [*Effects
-Units*](https://en.wikipedia.org/wiki/Category:Effects_units), provides a broad
-introduction to guitar effects, in general, not just limited to those used in
-the Blues.
+The Wikipedia article, [Effects
+Units](https://en.wikipedia.org/wiki/Category:Effects_units), provides a broad
+introduction to guitar effects, in general, not limited to those used by Blues
+guitarists.
 
 ## Tuner
 
@@ -40,173 +40,239 @@ categories such as clean boost, treble boost, overdrive, distortion, etc. From
 a technical perspective these effects can be considered as non-clipping,
 soft-clipping and/or hard-clipping circuits. Moreover, they may either shape
 the tone of the input signal, or leave it unmodified.  In the Blues, these are
-usually called overdrive pedals. There are probably more of these types of
+collectively called overdrive pedals. There are probably more of these types of
 pedals than any other. This will, most likely, make the selection of overdrive
-effects difficult.
+effects for the Blues Box difficult.
 
-The Wikipedia article, [*Distortion
-(Music)*](https://en.wikipedia.org/wiki/Distortion_(music)), attempts to
-explore the use of distortion in music.
+The Wikipedia article, [Distortion
+(Music)](https://en.wikipedia.org/wiki/Distortion_(music)), explores the use of
+distortion effects in music.
+
+Josh Scott (JHS Pedals) explores the history of distortion pedals in his video,
+[History Of Guitar Distortion ](https://www.youtube.com/watch?v=XTGmfsKHcXo).
+He further investigates the different types of overdrive pedals in his video,
+[Understand The Types Of Overdrive Pedals On The Market
+](https://www.youtube.com/watch?v=8wVShbGe4pk).
 
 ## Boost
 
 ## Wah-Wah
 
-The Wikipedia article, [*Wah-wah pedal
-*](https://en.wikipedia.org/wiki/Wah-wah_pedal), introduces the Wah-Wah pedal.
+The Wikipedia article, [Wah-wah
+pedal](https://en.wikipedia.org/wiki/Wah-wah_pedal), introduces the Wah-Wah
+pedal.
 
 ## Rotary
 
-The Wikipedia article, [*Leslie
-Speaker*](https://en.wikipedia.org/wiki/Leslie_speaker), explores the origins
-of the rotary effect.
+The Wikipedia article, [Leslie
+Speaker](https://en.wikipedia.org/wiki/Leslie_speaker), explores the origins of
+the rotary effect.
 
 ## Uni-Vibe
 
-The Wikipedia article, [*Uni-Vibe*](https://en.wikipedia.org/wiki/Uni-Vibe),
+The Wikipedia article, [Uni-Vibe](https://en.wikipedia.org/wiki/Uni-Vibe),
 introduces the uni-vibe effect.
 
 ## Chorus
+
 ## Fuzz
 
 ## Delay
 
-The Wikipedia article, [*Delay (Audio
-Effect)*](https://en.wikipedia.org/wiki/Delay_(audio_effect)), introduces the
+The Wikipedia article, [Delay (Audio
+Effect)](https://en.wikipedia.org/wiki/Delay_(audio_effect)), introduces the
 use of "delay" in guitar effects.
 
 ## Reverb
 
-The Wikipedia article, [*Reverb
-Effect*](https://en.wikipedia.org/wiki/Reverb_effect), discusses the use and
+The Wikipedia article, [Reverb
+Effect](https://en.wikipedia.org/wiki/Reverb_effect), discusses the use and
 types of the reverberation effect in music.
 
 ## Compressor
+
 ## EQ
 
 ## Tremolo
 
-The Wikipedia article, [*Tremolo (electronic effect)
-*](https://en.wikipedia.org/wiki/Tremolo_(electronic_effect)), discusses the
-use of the Tremolo effect in music.
+The Wikipedia article, [Tremolo (electronic
+effect)](https://en.wikipedia.org/wiki/Tremolo_(electronic_effect)), discusses
+the use of the Tremolo effect in music.
 
 # Effect Order
 
 There are a number of YouTube videos that explore the question of how effects
-should be ordered on a pedal board. They include, [*How to Set up a Pedal Board
-(Easy Step-by-Step Guide)*](https://www.youtube.com/watch?v=f2VdAkerfNQ),
-[*Guitar Effects Pedal Order
-Explained*](https://www.youtube.com/watch?v=S_M0fkFisKo), [*How to order guitar
-pedals effects in signal chain*](https://www.youtube.com/watch?v=kY7c-AjQkmw),
-and Mason Maringella's (Vertex Effects), [*Effects Pedal Order
-Explained*](https://www.youtube.com/watch?v=3lEZb9MZC1c).
+should be ordered on a pedal board. They include, [How to Set up a Pedal Board
+(Easy Step-by-Step Guide)](https://www.youtube.com/watch?v=f2VdAkerfNQ),
+[Guitar Effects Pedal Order
+Explained](https://www.youtube.com/watch?v=S_M0fkFisKo), [How to order guitar
+pedals effects in signal chain](https://www.youtube.com/watch?v=kY7c-AjQkmw),
+and Mason Maringella's (Vertex Effects), [Effects Pedal Order
+Explained](https://www.youtube.com/watch?v=3lEZb9MZC1c).
 
 # Pedals
+
 ## Overdrive
 
 ### Ibanez Tube Screamer
 
-The Wikipedia article, [*Ibanez Tube
-Screamer*](https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer), introduces the
+The Wikipedia article, [Ibanez Tube
+Screamer](https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer), introduces the
 classic tube screamer pedal.
 
 #### TS-808
+
 #### TS-9
+
 #### TS-10
+
 #### JHS Bonsai
+
+The JHS Bonsai integrates nine different "tube screamer"-like circuits into a
+single effects pedal. The Blues Box should use a similar approach to combine
+the collective knowledge of the three different Ibanez circuits and the
+well-established modifications to them.
 
 ### Klon Centaur
 
-The Wikipedia article, [*Klon
-Centaur*](https://en.wikipedia.org/wiki/Klon_Centaur), provides background on
+The Wikipedia article, [Klon
+Centaur](https://en.wikipedia.org/wiki/Klon_Centaur), provides background on
 the much-sought-after Klon Centaur pedal.
 
-The Interstellar Audio Machines article, [*The History of the Klon
-Centaur*](https://interstellaraudiomachines.com/blogs/news/the-history-of-the-klon-centaur?srsltid=AfmBOorYEGd_CvERq3heF_GOQyIDuWL5PcvJYL1O5AHDqxuk1Rrx1vUB),
+The Interstellar Audio Machines article, [The History of the Klon
+Centaur](https://interstellaraudiomachines.com/blogs/news/the-history-of-the-klon-centaur?srsltid=AfmBOorYEGd_CvERq3heF_GOQyIDuWL5PcvJYL1O5AHDqxuk1Rrx1vUB),
 provides useful background on the seemingly mythical Klon Centaur overdrive
 pedal.
 
 ### Marshall BB-1 Bluesbreaker
 
-For an introduction into the  history of the Marshall Bluesbreaker pedal,
-consult the Pedaltown article, [*The Story of the Marshall Blues Breaker
-Pedal*](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal).
+For an introduction to the  history of the Marshall Bluesbreaker pedal, consult
+the Pedaltown article, [The Story of the Marshall Blues Breaker
+Pedal](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal).
 
 ### Boss BD-2 Blues Driver
 
 For background material on the BOSS BD-2 Blues Driver, consult the Fandom
-article, [*BD-2 Blues
-Driver*](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
+article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
 
 #### Modifications
-There is a thread in the Pedal PCB forum:
-[BD-2 Mods](https://forum.pedalpcb.com/threads/bd-2-mods.6790/)
 
-There is a thread in the Gear Page forum:
-[Boss BD-2 vs. Keeley BD-2]
-which essentially argues that Robert Keeley's mods are preferred over the stock BD-2.
+Josh Scott (JHS Pedals) discusses how to modify the BOSS BD-2 Blues Driver in
+his video, [How To Modify A BOSS Blues Drive BD-2 Overdrive
+Pedal](https://www.youtube.com/watch?v=CtnKQT8TgIg).
 
-Chris Pearson,  outlines his Keeley-inspired mods to the BD-2 circuit in [DIY Boss BD-2 Blues Driver "Keeley Mod"](https://www.cpearson.me.uk/2021/12/20/diy-boss-bd-2-blues-driver-keeley-mod/)
+There is a thread in the Pedal PCB forum: [BD-2
+Mods](https://forum.pedalpcb.com/threads/bd-2-mods.6790/)
 
-This github site documents how to add the Keeley mod to the Pedal PCB Cobalt kit:
-[colganr/Boss-BD2-Keeley-Mod-Documents: Supporting Documentation for PedalPCB to Keeley BD-2 Mod](https://github.com/colganr/Boss-BD2-Keeley-Mod-Documents)
+There is a thread in the Gear Page forum: [Boss BD-2 vs. Keeley BD-2] which
+essentially argues that Robert Keeley's mods are preferred over the stock BD-2.
 
-[Monte Allums Guitar & Pedal Mods](https://monteallums.com/wordpress/)
-includes four different mod kits for the BBD-2.
+Chris Pearson,  outlines his Keeley-inspired mods to the BD-2 circuit in [DIY
+Boss BD-2 Blues Driver "Keeley
+Mod"](https://www.cpearson.me.uk/2021/12/20/diy-boss-bd-2-blues-driver-keeley-mod/)
 
-### Analog Man Prince of Tone overdrive
+This github site documents how to add the Keeley mod to the Pedal PCB Cobalt
+kit: [colganr/Boss-BD2-Keeley-Mod-Documents: Supporting Documentation for
+PedalPCB to Keeley BD-2
+Mod](https://github.com/colganr/Boss-BD2-Keeley-Mod-Documents)
+
+[Monte Allums Guitar & Pedal Mods](https://monteallums.com/wordpress/) includes
+four different mod kits for the BBD-2.
+
+### Analog Man Prince of Tone
 
 ### Analog Man King of Tone
 
-The Fandom article, [*King of
-Tone*](https://wahwah.fandom.com/wiki/King_of_Tone), \provides background
+The Fandom article, [King of
+Tone](https://wahwah.fandom.com/wiki/King_of_Tone), \provides background
 material on the King of Tone.
 
 ### Nobels ODR-1 Natural Overdrive
 
 ## Wah-Wah
+
 ### VOX V847A
+
 ### Dunlop Cry Baby
 
 ## Rotary
+
 ### Neo Instruments Ventilator 2
+
 ### BOSS RT-20
+
 ### Strymon Lex
+
 ### Electro-Harmonix Lester-K
+
 ## Uni-Vibe
+
 ### JHS Unicorn
+
 ### Fulltone DejaVibe
+
 ### Way Huge Blue Hippo
+
 ## Chorus
+
 ### Strymon Ola
+
 ### BOSS CE-2
+
 ## Fuzz
 
-### Electro-Harmonix Big Muff Pi
+### Electro-Harmonix Big Muff
 
-Loick Jouaud, provides us with [*The history of the big muff over
-time*](https://anasounds.com/big-muff-history/).
+Loick Jouaud, provides us with [The history of the big muff over
+time](https://anasounds.com/big-muff-history/).
 
-Kit Rae goes into great technical detail in his four-part article, [*Big Muff
-Pi Versions and
-Schematics*](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.html).
+Kit Rae goes into great technical detail in his four-part article, [Big Muff Pi
+Versions and
+Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.html).
 
 ### EarthQuaker Devices Hoof
 
 ### Dunlop Fuzz Face
 
-The Wikipedia article, [*Fuzz Face*](https://en.wikipedia.org/wiki/Fuzz_Face),
+The Wikipedia article, [Fuzz Face](https://en.wikipedia.org/wiki/Fuzz_Face),
 provides background material on the Fuzz Face.
 
-The Fandom article, [*Fuzz Face*](https://wahwah.fandom.com/wiki/Fuzz_Face),
+The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
 provides background material on the Fuzz Face.
 
 ### Way Huge Swollen Pickle
 
+### Sola Sound Tone Bender 
+
+The Wikipedia article, [Tone
+Bender](https://en.wikipedia.org/wiki/Tone_Bender), introduces the Tone Bender
+Fuzz pedal.
+
+### JHS Muffuletta
+
+The JHS Muffuletta integrates six different variations of the Big Muff circuit
+into a single effects pedal. The Blues Box should utilize a similar approach to
+maximize the fuzz variations available to the Blues guitarist.
+
+## Compression
+
+### MXR Dyna Comp
+
+The Wikipedia article, [MXR Dyna
+Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
+Dyna Comp compressor pedal.
+
 # Credits
 
-# References
+Many companies and individuals have contributed to our collective knowledge of
+guitar effects. It would vbe the height of ingratitude to ignore their
+contrabutions, or fail to give them proper credit for their work.  Whether they
+participated in the original designs, modified existing designs, experimented
+with new circuits, were involved in tracing circuit designs, or worked on new
+circuit layouts, all participated in the grand work of preserving guitar
+effects.  Moreover, failing to do so or feigning authorship for someone else's
+work is simply plagiarism. It is both unethical and unacceptable.
 
-1. Wikipedia, [MXR Dyna Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp)
-1. Wikipedia, [Tone Bender](https://en.wikipedia.org/wiki/Tone_Bender)
+The Blues Box project will properly document all known contributions of others'
+work.
 
