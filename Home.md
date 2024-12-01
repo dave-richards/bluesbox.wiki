@@ -4,11 +4,12 @@ Welcome to the bluesbox wiki!
 
 # Effect Types
 
-The first thing which must be decided is which, of the many available guitar
-effects, are both appropriate for, and sought out by Blues guitarists.  There
-is a strong affinity amongst Blues guitarists for vintage guitars, pickups,
-amps and effects. This is natural. Guitarists often attempt to emulate the tone
-of their heroes. This tendency is demonstrated by the effects they utilize.
+The first thing that needs to be  decided is which, of the many available
+guitar effects, are both appropriate for, and sought out by Blues guitarists.
+There is a strong affinity amongst Blues guitarists for vintage guitars,
+pickups, amps and effects. This is natural. Guitarists often attempt to emulate
+the tone of their heroes. This tendency is demonstrated by the effects they
+utilize.
 
 In his article [Must-have Guitar Pedals for
 Blues](https://www.sweetwater.com/insync/must-guitar-pedals-blues/), Paul
@@ -123,6 +124,7 @@ classic tube screamer pedal.
 #### TS-808
 
 - `design/aion/stratosphere`
+-`design/ggg/its8`
 
 #### TS-9
 
@@ -150,6 +152,7 @@ provides useful background on the seemingly mythical Klon Centaur overdrive
 pedal.
 
 -`design/aion/refractor`
+-`design/ggg/kc`
 
 ### Marshall BB-1 Bluesbreaker
 
@@ -158,6 +161,7 @@ the Pedaltown article, [The Story of the Marshall Blues Breaker
 Pedal](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal).
 
 -`design/aion/cerulean`
+-`design/ggg/mbb`
 
 ### Boss BD-2 Blues Driver
 
@@ -211,9 +215,17 @@ material on the King of Tone.
 -`design/aion/andromeda`
 -`design/aion/andromeda-deluxe`
 
+## Boost
+
+### MXR MicroAmp
+
+-`design/ggg/mamp`
+
 ## Wah-Wah
 
 ### VOX V847A
+
+-`design/ggg/vox-847`
 
 ### Dunlop Cry Baby
 
@@ -232,6 +244,7 @@ material on the King of Tone.
 ### Univox Univibe
 
 -`design/aion/straylight`
+-`design/ggg/univox-univibe`
 
 ### JHS Unicorn
 
@@ -261,6 +274,8 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 -`design/aion/corvus`
 -`design/aion/halo`
 -`design/aion/halo-deluxe`
+-`design/ggg/bmp`
+-`design/ggg/opamp-bmp`
 
 ### EarthQuaker Devices Hoof
 
@@ -312,6 +327,10 @@ maximize the fuzz variations available to the Blues guitarist.
 
 -`design/aion/vector`
 
+### PT-80 Digital Delay
+
+-`design/ggg/pt-80`
+
 ## Compression
 
 ### MXR Dyna Comp
@@ -323,6 +342,18 @@ Dyna Comp compressor pedal.
 ### Ross Dyna Comp
 
 -`design/aion/aurora`
+
+## Reverb
+
+### Digital Reverb
+
+-`design/ggg/d-verb`
+
+## EQ
+
+### 6-Band Graphical EQ
+
+-`design/ggg/eq6bg`
 
 # Credits
 
