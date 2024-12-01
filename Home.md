@@ -122,7 +122,12 @@ classic tube screamer pedal.
 
 #### TS-808
 
+- `design/aion/stratosphere`
+
 #### TS-9
+
+-`design/aion/stratus`
+
 
 #### TS-10
 
@@ -144,16 +149,22 @@ Centaur](https://interstellaraudiomachines.com/blogs/news/the-history-of-the-klo
 provides useful background on the seemingly mythical Klon Centaur overdrive
 pedal.
 
+-`design/aion/refractor`
+
 ### Marshall BB-1 Bluesbreaker
 
 For an introduction to the  history of the Marshall Bluesbreaker pedal, consult
 the Pedaltown article, [The Story of the Marshall Blues Breaker
 Pedal](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal).
 
+-`design/aion/cerulean`
+
 ### Boss BD-2 Blues Driver
 
 For background material on the BOSS BD-2 Blues Driver, consult the Fandom
 article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
+
+-`design/aion/sapphire`
 
 #### Modifications
 
@@ -181,13 +192,24 @@ four different mod kits for the BBD-2.
 
 ### Analog Man Prince of Tone
 
+-`design/aion/achilles`
+
 ### Analog Man King of Tone
 
 The Fandom article, [King of
 Tone](https://wahwah.fandom.com/wiki/King_of_Tone), \provides background
 material on the King of Tone.
 
+-`design/aion/theseus`
+
+### Fulltone OCD
+
+-`design/aion/titan`
+
 ### Nobels ODR-1 Natural Overdrive
+
+-`design/aion/andromeda`
+-`design/aion/andromeda-deluxe`
 
 ## Wah-Wah
 
@@ -207,6 +229,10 @@ material on the King of Tone.
 
 ## Uni-Vibe
 
+### Univox Univibe
+
+-`design/aion/straylight`
+
 ### JHS Unicorn
 
 ### Fulltone DejaVibe
@@ -219,6 +245,8 @@ material on the King of Tone.
 
 ### BOSS CE-2
 
+-`design/aion/azure`
+
 ## Fuzz
 
 ### Electro-Harmonix Big Muff
@@ -229,6 +257,10 @@ time](https://anasounds.com/big-muff-history/).
 Kit Rae goes into great technical detail in his four-part article, [Big Muff Pi
 Versions and
 Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.html).
+
+-`design/aion/corvus`
+-`design/aion/halo`
+-`design/aion/halo-deluxe`
 
 ### EarthQuaker Devices Hoof
 
@@ -248,11 +280,37 @@ The Wikipedia article, [Tone
 Bender](https://en.wikipedia.org/wiki/Tone_Bender), introduces the Tone Bender
 Fuzz pedal.
 
+### ZVEX Fuzz Factory
+
+-`design/aion/flare`
+
+### Dallas-Arbiter Fuzz Face
+
+-`design/aion/solaris`
+
+### Univox Superfuzz
+
+-`design/aion/rift`
+
 ### JHS Muffuletta
 
 The JHS Muffuletta integrates six different variations of the Big Muff circuit
 into a single effects pedal. The Blues Box should utilize a similar approach to
 maximize the fuzz variations available to the Blues guitarist.
+
+## Delay
+
+### BOSS DM-2 Analog Delay
+
+-`design/aion/amethyst`
+
+### BOSS EM-5 EchoMachine
+
+-`design/aion/elysium`
+
+### Mad Professor Deep Blue Delay
+
+-`design/aion/vector`
 
 ## Compression
 
@@ -261,6 +319,10 @@ maximize the fuzz variations available to the Blues guitarist.
 The Wikipedia article, [MXR Dyna
 Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
 Dyna Comp compressor pedal.
+
+### Ross Dyna Comp
+
+-`design/aion/aurora`
 
 # Credits
 
