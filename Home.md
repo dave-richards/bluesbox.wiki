@@ -2,11 +2,14 @@ Welcome to the bluesbox wiki!
 
 # Introduction
 
+The purpose of this project is to design, develop and release a Blues-oriented
+multi-effects unit.
+
 # Effect Types
 
-The first thing that needs to be  decided is which, of the many available
+The first thing that needs to be  determined is which, of the many available
 guitar effects, are both appropriate for, and sought out by Blues guitarists.
-There is a strong affinity amongst Blues guitarists for vintage guitars,
+There is a strong affinity amongst Blues guitarists towards  vintage guitars,
 pickups, amps and effects. This is natural. Guitarists often attempt to emulate
 the tone of their heroes. This tendency is demonstrated by the effects they
 utilize.
@@ -18,7 +21,7 @@ Blues guitarists.
 
 In his YouTube video, [Blues Pedalboard Tips for
 Beginners](https://www.youtube.com/watch?v=TMyR4qoDIis&t=10s), Chris Harvey
-relays his opinions on the subject.
+expresses his opinions on the subject.
 
 In a pair of articles, [The best guitar pedals for the
 blues](https://happybluesman.com/best-guitar-pedals-blues/), and, [7 types of
@@ -29,7 +32,7 @@ specifically, overdrive pedals.  .
 
 The Wikipedia article, [Effects
 Units](https://en.wikipedia.org/wiki/Category:Effects_units), provides a broad
-introduction to guitar effects, in general, not limited to those used by Blues
+introduction to guitar effects, in general, not specific to those used by Blues
 guitarists.
 
 ## Tuner
@@ -40,10 +43,11 @@ For whatever reasons, the industry has divided a similar set of pedals into
 categories such as clean boost, treble boost, overdrive, distortion, etc. From
 a technical perspective these effects can be considered as non-clipping,
 soft-clipping and/or hard-clipping circuits. Moreover, they may either shape
-the tone of the input signal, or leave it unmodified.  In the Blues, these are
-collectively called overdrive pedals. There are probably more of these types of
-pedals than any other. This will, most likely, make the selection of overdrive
-effects for the Blues Box difficult.
+the tone of the input signal, or leave it unmodified.  Finally, they usually
+allow one to increase the gain of the input signal. In the Blues, these are
+collectively known as overdrive pedals. There are probably more of these types
+of pedals than any other. This will, most likely, make the selection of
+overdrive effects for the Blues Box difficult.
 
 The Wikipedia article, [Distortion
 (Music)](https://en.wikipedia.org/wiki/Distortion_(music)), explores the use of
@@ -102,8 +106,8 @@ the use of the Tremolo effect in music.
 
 ## Buffer
 
-A Buffer is a unity-gain amplifier circuit that presents 1M&#x03C9; of input
-impedance and produces 100&#x03C9; of output impedance.
+A Buffer is usually a unity-gain amplifier circuit that presents a high
+(1M&#x03C9;) input impedance and produces a low 100&#x03C9; output impedance.
 
 # Effect Order
 
@@ -116,6 +120,7 @@ pedals effects in signal chain](https://www.youtube.com/watch?v=kY7c-AjQkmw),
 and Mason Maringella's (Vertex Effects), [Effects Pedal Order
 Explained](https://www.youtube.com/watch?v=3lEZb9MZC1c).
 
+The Blues Box will order its effects as follows:
 -Tuner
 -Fuzz
 -Wah-Wah
