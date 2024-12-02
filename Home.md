@@ -102,8 +102,8 @@ the use of the Tremolo effect in music.
 
 ## Buffer
 
-A Buffer is a unity-gain amplifier circuit that presents 1M&x03C9; of input
-impedance and produces 100&x03C9; of output impedance.
+A Buffer is a unity-gain amplifier circuit that presents 1M&#x03C9; of input
+impedance and produces 100&#x03C9; of output impedance.
 
 # Effect Order
 
