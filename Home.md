@@ -5,6 +5,8 @@ Welcome to the bluesbox wiki!
 The purpose of this project is to design, develop and release a Blues-oriented
 multi-effects unit.
 
+# Background
+
 # Effect Types
 
 The first thing that needs to be  determined is which, of the many available
@@ -35,7 +37,26 @@ Units](https://en.wikipedia.org/wiki/Category:Effects_units), provides a broad
 introduction to guitar effects, in general, not specific to those used by Blues
 guitarists.
 
-## Tuner
+## Boost
+
+## Buffer
+
+A Buffer is usually a unity-gain amplifier circuit that presents a high
+(~1M&#x03C9;) input impedance and produces a low (~100&#x03C9;) output impedance.
+
+## Chorus
+
+## Compressor
+
+## Delay
+
+The Wikipedia article, [Delay (Audio
+Effect)](https://en.wikipedia.org/wiki/Delay_(audio_effect)), introduces the
+use of "delay" in guitar effects.
+
+## EQ
+
+## Fuzz
 
 ## Overdrive
 
@@ -59,13 +80,11 @@ He further investigates the different types of overdrive pedals in his video,
 [Understand The Types Of Overdrive Pedals On The Market
 ](https://www.youtube.com/watch?v=8wVShbGe4pk).
 
-## Boost
+## Reverb
 
-## Wah-Wah
-
-The Wikipedia article, [Wah-wah
-pedal](https://en.wikipedia.org/wiki/Wah-wah_pedal), introduces the Wah-Wah
-pedal.
+The Wikipedia article, [Reverb
+Effect](https://en.wikipedia.org/wiki/Reverb_effect), discusses the use and
+types of the reverberation effect in music.
 
 ## Rotary
 
@@ -73,41 +92,24 @@ The Wikipedia article, [Leslie
 Speaker](https://en.wikipedia.org/wiki/Leslie_speaker), explores the origins of
 the rotary effect.
 
-## Uni-Vibe
-
-The Wikipedia article, [Uni-Vibe](https://en.wikipedia.org/wiki/Uni-Vibe),
-introduces the uni-vibe effect.
-
-## Chorus
-
-## Fuzz
-
-## Delay
-
-The Wikipedia article, [Delay (Audio
-Effect)](https://en.wikipedia.org/wiki/Delay_(audio_effect)), introduces the
-use of "delay" in guitar effects.
-
-## Reverb
-
-The Wikipedia article, [Reverb
-Effect](https://en.wikipedia.org/wiki/Reverb_effect), discusses the use and
-types of the reverberation effect in music.
-
-## Compressor
-
-## EQ
-
 ## Tremolo
 
 The Wikipedia article, [Tremolo (electronic
 effect)](https://en.wikipedia.org/wiki/Tremolo_(electronic_effect)), discusses
 the use of the Tremolo effect in music.
 
-## Buffer
+## Tuner
 
-A Buffer is usually a unity-gain amplifier circuit that presents a high
-(1M&#x03C9;) input impedance and produces a low 100&#x03C9; output impedance.
+## Uni-Vibe
+
+The Wikipedia article, [Uni-Vibe](https://en.wikipedia.org/wiki/Uni-Vibe),
+introduces the uni-vibe effect.
+
+## Wah-Wah
+
+The Wikipedia article, [Wah-wah
+pedal](https://en.wikipedia.org/wiki/Wah-wah_pedal), introduces the Wah-Wah
+pedal.
 
 # Effect Order
 
@@ -139,6 +141,113 @@ The Blues Box will order its effects as follows:
 -Output Buffer
 
 # Pedals
+
+## Boost
+
+### MXR MicroAmp
+
+-`design/ggg/mamp`
+
+## Chorus
+
+### BOSS CE-2
+
+-`design/aion/azure`
+
+### Strymon Ola
+
+## Compressor
+
+### MXR Dyna Comp
+
+The Wikipedia article, [MXR Dyna
+Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
+Dyna Comp compressor pedal.
+
+### Ross Dyna Comp
+
+-`design/aion/aurora`
+
+## Delay
+
+### BOSS DM-2 Analog Delay
+
+-`design/aion/amethyst`
+
+### BOSS EM-5 EchoMachine
+
+-`design/aion/elysium`
+
+### Earthquaker Devices Rainbow Machine
+
+-`design/pedalpcb/seabeddelay`
+
+### Mad Professor Deep Blue Delay
+
+-`design/aion/vector`
+
+### PT-80 Digital Delay
+
+-`design/ggg/pt-80`
+
+## EQ
+
+### 6-Band Graphical EQ
+
+-`design/ggg/eq6bg`
+
+## Fuzz
+
+### Electro-Harmonix Big Muff
+
+Loick Jouaud, provides us with [The history of the big muff over
+time](https://anasounds.com/big-muff-history/).
+
+Kit Rae goes into great technical detail in his four-part article, [Big Muff Pi
+Versions and
+Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.html).
+
+-`design/aion/corvus`
+-`design/aion/halo`
+-`design/aion/halo-deluxe`
+-`design/ggg/bmp`
+-`design/ggg/opamp-bmp`
+
+### EarthQuaker Devices Hoof
+
+### Dunlop Fuzz Face
+
+The Wikipedia article, [Fuzz Face](https://en.wikipedia.org/wiki/Fuzz_Face),
+provides background material on the Fuzz Face.
+
+The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
+provides background material on the Fuzz Face.
+
+### Way Huge Swollen Pickle
+
+### Sola Sound Tone Bender 
+
+The Wikipedia article, [Tone
+Bender](https://en.wikipedia.org/wiki/Tone_Bender), introduces the Tone Bender
+Fuzz pedal.
+
+### ZVEX Fuzz Factory
+
+-`design/aion/flare`
+
+### Dallas-Arbiter Fuzz Face
+
+-`design/aion/solaris`
+
+### Univox Superfuzz
+
+-`design/aion/rift`
+
+### JHS Muffuletta
+
+The JHS Muffuletta integrates six different variations of the Big Muff circuit
+into a single effects pedal. The Blues Box should utilize a similar approach to
+maximize the fuzz variations available to the Blues guitarist.
 
 ## Overdrive
 
@@ -249,19 +358,19 @@ material on the King of Tone.
 -`design/aion/andromeda-deluxe`
 -`design/pedalpcb/nobleman`
 
-## Boost
+## Reverb
 
-### MXR MicroAmp
+### Earthquaker Devices Ghost Echo
 
--`design/ggg/mamp`
+-`design/pedalpcb/spiritbox`
 
-## Wah-Wah
+### Digital Reverb
 
-### VOX V847A
+-`design/ggg/d-verb`
 
--`design/ggg/vox-847`
+### Sproing Reverb
 
-### Dunlop Cry Baby
+-`design/pedalpcb/sproing`
 
 ## Rotary
 
@@ -272,6 +381,16 @@ material on the King of Tone.
 ### Strymon Lex
 
 ### Electro-Harmonix Lester-K
+
+## Tremolo
+
+### VibroBot Tremolo
+
+-`design/pedalpcb/vibrobot`
+
+## Tuner
+
+-`design/pedalpcb/tuner`
 
 ## Uni-Vibe
 
@@ -290,130 +409,13 @@ material on the King of Tone.
 
 ### Way Huge Blue Hippo
 
-## Chorus
+## Wah-Wah
 
-### Strymon Ola
+### VOX V847A
 
-### BOSS CE-2
+-`design/ggg/vox-847`
 
--`design/aion/azure`
-
-## Fuzz
-
-### Electro-Harmonix Big Muff
-
-Loick Jouaud, provides us with [The history of the big muff over
-time](https://anasounds.com/big-muff-history/).
-
-Kit Rae goes into great technical detail in his four-part article, [Big Muff Pi
-Versions and
-Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.html).
-
--`design/aion/corvus`
--`design/aion/halo`
--`design/aion/halo-deluxe`
--`design/ggg/bmp`
--`design/ggg/opamp-bmp`
-
-### EarthQuaker Devices Hoof
-
-### Dunlop Fuzz Face
-
-The Wikipedia article, [Fuzz Face](https://en.wikipedia.org/wiki/Fuzz_Face),
-provides background material on the Fuzz Face.
-
-The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
-provides background material on the Fuzz Face.
-
-### Way Huge Swollen Pickle
-
-### Sola Sound Tone Bender 
-
-The Wikipedia article, [Tone
-Bender](https://en.wikipedia.org/wiki/Tone_Bender), introduces the Tone Bender
-Fuzz pedal.
-
-### ZVEX Fuzz Factory
-
--`design/aion/flare`
-
-### Dallas-Arbiter Fuzz Face
-
--`design/aion/solaris`
-
-### Univox Superfuzz
-
--`design/aion/rift`
-
-### JHS Muffuletta
-
-The JHS Muffuletta integrates six different variations of the Big Muff circuit
-into a single effects pedal. The Blues Box should utilize a similar approach to
-maximize the fuzz variations available to the Blues guitarist.
-
-## Delay
-
-### BOSS DM-2 Analog Delay
-
--`design/aion/amethyst`
-
-### BOSS EM-5 EchoMachine
-
--`design/aion/elysium`
-
-### Mad Professor Deep Blue Delay
-
--`design/aion/vector`
-
-### PT-80 Digital Delay
-
--`design/ggg/pt-80`
-
-### EQD Rainbow Machine
-
--`design/pedalpcb/seabeddelay`
-
-## Compression
-
-### MXR Dyna Comp
-
-The Wikipedia article, [MXR Dyna
-Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
-Dyna Comp compressor pedal.
-
-### Ross Dyna Comp
-
--`design/aion/aurora`
-
-## Reverb
-
-### EQD Ghost Echo
-
--`design/pedalpcb/spiritbox`
-
-### Digital Reverb
-
--`design/ggg/d-verb`
-
-### Sproing Reverb
-
--`design/pedalpcb/sproing`
-
-## EQ
-
-### 6-Band Graphical EQ
-
--`design/ggg/eq6bg`
-
-## Tremolo
-
-### VibroBot Tremolo
-
--`design/pedalpcb/vibrobot`
-
-## Tuner
-
--`design/pedalpcb/tuner`
+### Dunlop Cry Baby
 
 # Credits
 
