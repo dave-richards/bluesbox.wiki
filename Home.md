@@ -100,6 +100,11 @@ The Wikipedia article, [Tremolo (electronic
 effect)](https://en.wikipedia.org/wiki/Tremolo_(electronic_effect)), discusses
 the use of the Tremolo effect in music.
 
+## Buffer
+
+A Buffer is a unity-gain amplifier circuit that presents 1M&x03C9; of input
+impedance and produces 100&x03C9; of output impedance.
+
 # Effect Order
 
 There are a number of YouTube videos that explore the question of how effects
@@ -110,6 +115,23 @@ Explained](https://www.youtube.com/watch?v=S_M0fkFisKo), [How to order guitar
 pedals effects in signal chain](https://www.youtube.com/watch?v=kY7c-AjQkmw),
 and Mason Maringella's (Vertex Effects), [Effects Pedal Order
 Explained](https://www.youtube.com/watch?v=3lEZb9MZC1c).
+
+-Tuner
+-Fuzz
+-Wah-Wah
+-Input Buffer
+-Uni-Vibe
+-Compressor
+-Overdrive
+-Boost
+-EQ
+-FX Loop
+-Tremolo
+-Rotary
+-Chorus
+-Delay
+-Reverb
+-Output Buffer
 
 # Pedals
 
@@ -125,6 +147,7 @@ classic tube screamer pedal.
 
 - `design/aion/stratosphere`
 -`design/ggg/its8`
+-`design/pedalpcb/lgsm`
 
 #### TS-9
 
@@ -153,6 +176,7 @@ pedal.
 
 -`design/aion/refractor`
 -`design/ggg/kc`
+-`design/pedalpcb/kliche`
 
 ### Marshall BB-1 Bluesbreaker
 
@@ -162,6 +186,7 @@ Pedal](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal).
 
 -`design/aion/cerulean`
 -`design/ggg/mbb`
+-`design/pedpcb/bluebreaker`
 
 ### Boss BD-2 Blues Driver
 
@@ -169,6 +194,7 @@ For background material on the BOSS BD-2 Blues Driver, consult the Fandom
 article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
 
 -`design/aion/sapphire`
+-`design/pedalpcb/cobalt`
 
 #### Modifications
 
@@ -197,6 +223,7 @@ four different mod kits for the BBD-2.
 ### Analog Man Prince of Tone
 
 -`design/aion/achilles`
+-`design/pedalpcb/pauper`
 
 ### Analog Man King of Tone
 
@@ -205,6 +232,7 @@ Tone](https://wahwah.fandom.com/wiki/King_of_Tone), \provides background
 material on the King of Tone.
 
 -`design/aion/theseus`
+-`design/pedalpcb/paragon`
 
 ### Fulltone OCD
 
@@ -214,6 +242,7 @@ material on the King of Tone.
 
 -`design/aion/andromeda`
 -`design/aion/andromeda-deluxe`
+-`design/pedalpcb/nobleman`
 
 ## Boost
 
@@ -245,6 +274,10 @@ material on the King of Tone.
 
 -`design/aion/straylight`
 -`design/ggg/univox-univibe`
+
+### ElectroVibe
+
+-`design/pedalpcb/electrovibe`
 
 ### JHS Unicorn
 
@@ -331,6 +364,10 @@ maximize the fuzz variations available to the Blues guitarist.
 
 -`design/ggg/pt-80`
 
+### EQD Rainbow Machine
+
+-`design/pedalpcb/seabeddelay`
+
 ## Compression
 
 ### MXR Dyna Comp
@@ -345,15 +382,33 @@ Dyna Comp compressor pedal.
 
 ## Reverb
 
+### EQD Ghost Echo
+
+-`design/pedalpcb/spiritbox`
+
 ### Digital Reverb
 
 -`design/ggg/d-verb`
+
+### Sproing Reverb
+
+-`design/pedalpcb/sproing`
 
 ## EQ
 
 ### 6-Band Graphical EQ
 
 -`design/ggg/eq6bg`
+
+## Tremolo
+
+### VibroBot Tremolo
+
+-`design/pedalpcb/vibrobot`
+
+## Tuner
+
+-`design/pedalpcb/tuner`
 
 # Credits
 
