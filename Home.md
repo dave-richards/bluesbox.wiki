@@ -52,7 +52,7 @@ not a perfect solution, of course. It is a heavily effect laden product.  There
 is a lot of multiplexing of effects on controls. As is common with BOSS
 multi-effect units, the ME- exposes its internal DSP architecture to the user.
 It takes time to learn, but can be done. What it lacks is the orthoginality of
-a sequence of analog effects, which is easier to understand and memorize.
+a sequence of analog effects, which is easier to understand and memorizThe BEST Way To Stack Your Overdrive Pedals e.
 
 There are some products available, like the Sonicake Twiggy or some of the
 Keeley workstations, that both provide some excellent Blues-oriented effects
@@ -187,7 +187,9 @@ should be ordered on a pedal board. They include, [How to Set up a Pedal Board
 Explained](https://www.youtube.com/watch?v=S_M0fkFisKo), [How to order guitar
 pedals effects in signal chain](https://www.youtube.com/watch?v=kY7c-AjQkmw),
 and Mason Maringella's (Vertex Effects), [Effects Pedal Order
-Explained](https://www.youtube.com/watch?v=3lEZb9MZC1c).
+Explained](https://www.youtube.com/watch?v=3lEZb9MZC1c).  He goes on to
+recommend [The BEST Way To Stack Your Overdrive Pedals
+](https://www.youtube.com/shorts/37SKtKtG4VE).
 
 The Blues Box will order its effects as follows:
 -Tuner
@@ -346,6 +348,7 @@ article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
 
 -`design/aion/sapphire`
 -`design/pedalpcb/cobalt`
+-`design/dasmusikding/bloozehound`
 
 #### Modifications
 
@@ -396,6 +399,11 @@ classic tube screamer pedal.
 
 #### JHS Bonsai
 
+Josh Scott (JHS Pedals) explains the JHS Bonsai in his video, [JHS Pedals
+Bonsai: Nine Classic Tube Screamers in One
+Box](https://www.youtube.com/watch?v=MZQlK0qUqek&t=23s).  He goes into detail
+about the evolution of the "tube screamer" circuit over time.
+
 The JHS Bonsai integrates nine different "tube screamer"-like circuits into a
 single effects pedal. The Blues Box should use a similar approach to combine
 the collective knowledge of the three different Ibanez circuits and the
@@ -421,6 +429,10 @@ pedal.
 For an introduction to the  history of the Marshall Bluesbreaker pedal, consult
 the Pedaltown article, [The Story of the Marshall Blues Breaker
 Pedal](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal).
+
+Josh Scott (JHS Pedals) does a deep-dive on the Marshall Bluesbreaker pedal in
+his video, [What Is A Blues Breaker Guitar
+Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 -`design/aion/cerulean`
 -`design/ggg/mbb`
