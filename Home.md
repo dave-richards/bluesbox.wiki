@@ -54,10 +54,11 @@ multi-effect units, the ME- exposes its internal DSP architecture to the user.
 It takes time to learn, but can be done. What it lacks is the orthoginality of
 a sequence of analog effects, which is easier to understand and memorize.
 
-There are some products, like the Sonicake Twiggy or some of the Keeley
-workstations, that are not designed to be complete Blues effect solutions.
-Instead, they are designed to sit side-by-side with other effects on a
-pedalboard. This is understandable.
+There are some products available, like the Sonicake Twiggy or some of the
+Keeley workstations, that both provide some excellent Blues-oriented effects
+and are accessible to the blind. Unfortunately, they are not designed to be
+complete solutions.  Instead, they are designed to sit side-by-side with other
+effects on a pedalboard. This is understandable, but limits their utility.
 
 One might argue that the modern pedalboard would be the perfect solution for
 the blind. I have not found this to be true. Pedals come in different shapes
