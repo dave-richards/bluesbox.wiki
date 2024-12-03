@@ -104,6 +104,8 @@ guitarists.
 
 ## Boost
 
+### Clean Boost
+
 ### Treble boost
 
 The Wikipedia article, [Treble
@@ -130,16 +132,6 @@ use of "delay" in guitar effects.
 ## Fuzz
 
 ## Overdrive
-
-For whatever reasons, the industry has divided a similar set of pedals into
-categories such as clean boost, treble boost, overdrive, distortion, etc. From
-a technical perspective these effects can be considered as non-clipping,
-soft-clipping and/or hard-clipping circuits. Moreover, they may either shape
-the tone of the input signal, or leave it unmodified.  Finally, they usually
-allow one to increase the gain of the input signal. In the Blues, these are
-collectively known as overdrive pedals. There are probably more of these types
-of pedals than any other. This will, most likely, make the selection of
-overdrive effects for the Blues Box difficult.
 
 The Wikipedia article, [Distortion
 (Music)](https://en.wikipedia.org/wiki/Distortion_(music)), explores the use of
@@ -271,6 +263,20 @@ Dyna Comp compressor pedal.
 
 ## Fuzz
 
+### Dallas-Arbiter Fuzz Face
+
+-`design/aion/solaris`
+
+### Dunlop Fuzz Face
+
+The Wikipedia article, [Fuzz Face](https://en.wikipedia.org/wiki/Fuzz_Face),
+provides background material on the Fuzz Face.
+
+The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
+provides background material on the Fuzz Face.
+
+### EarthQuaker Devices Hoof
+
 ### Electro-Harmonix Big Muff
 
 Loick Jouaud, provides us with [The history of the big muff over
@@ -286,17 +292,11 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 -`design/ggg/bmp`
 -`design/ggg/opamp-bmp`
 
-### EarthQuaker Devices Hoof
+### JHS Muffuletta
 
-### Dunlop Fuzz Face
-
-The Wikipedia article, [Fuzz Face](https://en.wikipedia.org/wiki/Fuzz_Face),
-provides background material on the Fuzz Face.
-
-The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
-provides background material on the Fuzz Face.
-
-### Way Huge Swollen Pickle
+The JHS Muffuletta integrates six different variations of the Big Muff circuit
+into a single effects pedal. The Blues Box should utilize a similar approach to
+maximize the fuzz variations available to the Blues guitarist.
 
 ### Sola Sound Tone Bender 
 
@@ -304,25 +304,69 @@ The Wikipedia article, [Tone
 Bender](https://en.wikipedia.org/wiki/Tone_Bender), introduces the Tone Bender
 Fuzz pedal.
 
+### Way Huge Swollen Pickle
+
 ### ZVEX Fuzz Factory
 
 -`design/aion/flare`
-
-### Dallas-Arbiter Fuzz Face
-
--`design/aion/solaris`
 
 ### Univox Superfuzz
 
 -`design/aion/rift`
 
-### JHS Muffuletta
-
-The JHS Muffuletta integrates six different variations of the Big Muff circuit
-into a single effects pedal. The Blues Box should utilize a similar approach to
-maximize the fuzz variations available to the Blues guitarist.
-
 ## Overdrive
+
+### Analog Man Prince/King of Tone
+
+#### Prince of Tone
+
+-`design/aion/achilles`
+-`design/pedalpcb/pauper`
+
+#### King of Tone
+
+The Fandom article, [King of
+Tone](https://wahwah.fandom.com/wiki/King_of_Tone), \provides background
+material on the King of Tone.
+
+-`design/aion/theseus`
+-`design/pedalpcb/paragon`
+
+### Boss BD-2 Blues Driver
+
+For background material on the BOSS BD-2 Blues Driver, consult the Fandom
+article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
+
+-`design/aion/sapphire`
+-`design/pedalpcb/cobalt`
+
+#### Modifications
+
+Josh Scott (JHS Pedals) discusses how to modify the BOSS BD-2 Blues Driver in
+his video, [How To Modify A BOSS Blues Drive BD-2 Overdrive
+Pedal](https://www.youtube.com/watch?v=CtnKQT8TgIg).
+
+There is a thread in the Pedal PCB forum: [BD-2
+Mods](https://forum.pedalpcb.com/threads/bd-2-mods.6790/)
+
+There is a thread in the Gear Page forum: [Boss BD-2 vs. Keeley BD-2] which
+essentially argues that Robert Keeley's mods are preferred over the stock BD-2.
+
+Chris Pearson,  outlines his Keeley-inspired mods to the BD-2 circuit in [DIY
+Boss BD-2 Blues Driver "Keeley
+Mod"](https://www.cpearson.me.uk/2021/12/20/diy-boss-bd-2-blues-driver-keeley-mod/)
+
+This github site documents how to add the Keeley mod to the Pedal PCB Cobalt
+kit: [colganr/Boss-BD2-Keeley-Mod-Documents: Supporting Documentation for
+PedalPCB to Keeley BD-2
+Mod](https://github.com/colganr/Boss-BD2-Keeley-Mod-Documents)
+
+[Monte Allums Guitar & Pedal Mods](https://monteallums.com/wordpress/) includes
+four different mod kits for the BBD-2.
+
+### Fulltone OCD
+
+-`design/aion/titan`
 
 ### Ibanez Tube Screamer
 
@@ -375,56 +419,6 @@ Pedal](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal).
 -`design/ggg/mbb`
 -`design/pedpcb/bluebreaker`
 
-### Boss BD-2 Blues Driver
-
-For background material on the BOSS BD-2 Blues Driver, consult the Fandom
-article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
-
--`design/aion/sapphire`
--`design/pedalpcb/cobalt`
-
-#### Modifications
-
-Josh Scott (JHS Pedals) discusses how to modify the BOSS BD-2 Blues Driver in
-his video, [How To Modify A BOSS Blues Drive BD-2 Overdrive
-Pedal](https://www.youtube.com/watch?v=CtnKQT8TgIg).
-
-There is a thread in the Pedal PCB forum: [BD-2
-Mods](https://forum.pedalpcb.com/threads/bd-2-mods.6790/)
-
-There is a thread in the Gear Page forum: [Boss BD-2 vs. Keeley BD-2] which
-essentially argues that Robert Keeley's mods are preferred over the stock BD-2.
-
-Chris Pearson,  outlines his Keeley-inspired mods to the BD-2 circuit in [DIY
-Boss BD-2 Blues Driver "Keeley
-Mod"](https://www.cpearson.me.uk/2021/12/20/diy-boss-bd-2-blues-driver-keeley-mod/)
-
-This github site documents how to add the Keeley mod to the Pedal PCB Cobalt
-kit: [colganr/Boss-BD2-Keeley-Mod-Documents: Supporting Documentation for
-PedalPCB to Keeley BD-2
-Mod](https://github.com/colganr/Boss-BD2-Keeley-Mod-Documents)
-
-[Monte Allums Guitar & Pedal Mods](https://monteallums.com/wordpress/) includes
-four different mod kits for the BBD-2.
-
-### Analog Man Prince of Tone
-
--`design/aion/achilles`
--`design/pedalpcb/pauper`
-
-### Analog Man King of Tone
-
-The Fandom article, [King of
-Tone](https://wahwah.fandom.com/wiki/King_of_Tone), \provides background
-material on the King of Tone.
-
--`design/aion/theseus`
--`design/pedalpcb/paragon`
-
-### Fulltone OCD
-
--`design/aion/titan`
-
 ### Nobels ODR-1 Natural Overdrive
 
 -`design/aion/andromeda`
@@ -433,13 +427,13 @@ material on the King of Tone.
 
 ## Reverb
 
+### D-Verb Digital Reverb
+
+-`design/ggg/d-verb`
+
 ### Earthquaker Devices Ghost Echo
 
 -`design/pedalpcb/spiritbox`
-
-### Digital Reverb
-
--`design/ggg/d-verb`
 
 ### Sproing Reverb
 
@@ -447,13 +441,13 @@ material on the King of Tone.
 
 ## Rotary
 
-### Neo Instruments Ventilator 2
-
 ### BOSS RT-20
 
-### Strymon Lex
-
 ### Electro-Harmonix Lester-K
+
+### Neo Instruments Ventilator 2
+
+### Strymon Lex
 
 ## Tremolo
 
@@ -467,39 +461,40 @@ material on the King of Tone.
 
 ## Uni-Vibe
 
+### ElectroVibe
+
+-`design/pedalpcb/electrovibe`
+
+### Fulltone DejaVibe
+
+### JHS Unicorn
+
 ### Univox Univibe
 
 -`design/aion/straylight`
 -`design/ggg/univox-univibe`
 
-### ElectroVibe
-
--`design/pedalpcb/electrovibe`
-
-### JHS Unicorn
-
-### Fulltone DejaVibe
-
 ### Way Huge Blue Hippo
 
 ## Wah-Wah
+
+### Dunlop Cry Baby
 
 ### VOX V847A
 
 -`design/ggg/vox-847`
 
-### Dunlop Cry Baby
-
 # Credits
 
-Many companies and individuals have contributed to our collective knowledge of
-guitar effects. It would vbe the height of ingratitude to ignore their
-contrabutions, or fail to give them proper credit for their work.  Whether they
-participated in the original designs, modified existing designs, experimented
-with new circuits, were involved in tracing circuit designs, or worked on new
-circuit layouts, all participated in the grand work of preserving guitar
-effects.  Moreover, failing to do so or feigning authorship for someone else's
-work is simply plagiarism. It is both unethical and unacceptable.
+Many companies and individuals have contributed to the collective knowledge of
+guitar effects. It would vbe the height of arrogance and ingratitude to ignore
+their contrabutions, or fail to give them proper credit for their work.
+Whether they participated in the original designs, modified existing designs,
+experimented with new circuits, were involved in tracing circuit designs, or
+worked on new circuit layouts, all participated in the grand work of preserving
+guitar effects.  Moreover, failing to give them proper credit or feigning
+authorship for someone else's work is plagiarism. It is both unethical and
+unacceptable.
 
 The Blues Box project will properly document all known contributions of others'
 work.
