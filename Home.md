@@ -34,7 +34,7 @@ own.
 # Background
 
 I am Dave Richards and I am a blind Blues guitarist.  I have spent many years
-sculpting my guitar rig. I have found a number of guitars and amps that I enjoy
+refining my guitar rig. I have found a number of guitars and amps that I enjoy
 using. The problem that has existed throughout my exploration has been my
 inability to find a set of guitar effects that I can use effectively.
 
@@ -76,7 +76,7 @@ multi-effects unit. One that I can use!
 # Effect Types
 
 The first thing that needs to be  determined is which, of the many available
-guitar effects, are both appropriate for, and sought out by Blues guitarists.
+guitar effects, are both appropriate for, and sought after by Blues guitarists.
 There is a strong affinity amongst Blues guitarists towards  vintage guitars,
 pickups, amps and effects. This is natural. Guitarists often attempt to emulate
 the tone of their heroes. This tendency is demonstrated by the effects they
@@ -89,7 +89,8 @@ Blues guitarists.
 
 In his YouTube video, [Blues Pedalboard Tips for
 Beginners](https://www.youtube.com/watch?v=TMyR4qoDIis&t=10s), Chris Harvey
-expresses his opinions on the subject.
+shares his wisdom on the subject. He also includes some nice sound clips of the
+Ibanez Tube Screamer, Klon Centaur and Nobels ODR-1 overdrive pedals.
 
 In a pair of articles, [The best guitar pedals for the
 blues](https://happybluesman.com/best-guitar-pedals-blues/), and, [7 types of
@@ -209,6 +210,11 @@ The Blues Box will order its effects as follows:
 # Pedals
 
 ## Boost
+
+### Dallas Arbiter Rangemaster 
+
+-`design/aion/radian`
+-`design/ggg/geb`
 
 ### MXR MicroAmp
 
@@ -427,6 +433,8 @@ Pedal](https://pedaltown.nl/en/the-story-of-the-marshall-blues-breaker-pedal).
 -`design/pedalpcb/nobleman`
 
 ## Reverb
+
+### BOSS RV-2
 
 ### D-Verb Digital Reverb
 
