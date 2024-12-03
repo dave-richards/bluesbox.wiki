@@ -1,11 +1,76 @@
-Welcome to the bluesbox wiki!
+Welcome to the Blues Box wiki!
 
 # Introduction
 
-The purpose of this project is to design, develop and release a Blues-oriented
-multi-effects unit.
+The purpose of this project is to design, develop and release a Blues
+guitar-oriented multi-effects unit.  It will draw heavily upon the legacy of
+excellent guitar effects circuits that have been developed over the past seven
+(or so) decades.  The Blues Box will identify a set of high-quality effects
+circuits for inclusion 
+
+The selected circuits will be collected and the schematics captured into KiCAD.
+They will be laid out, routed and a series of PCBs will be designed.  Their
+Gerbers will be generated and made available through the bluesbox repository.
+
+A pair of documents will be written. The first is geared towards kit builders.
+It will explain how to properly assemble the Blues Box. It will include both
+assembly instructions and troubleshooting tips. All test points will be
+documented. It will include all schematics. When a PCB allows for different
+versions of a circuit to be created, the document will explain how to asemble
+each variant. A second document will be written that is geared towards
+guitarists (users) explaining how to use each of the individual effects and the
+unit as a whole. 
+
+Most of the circuits will be purely analog. A few mey include digital
+components (such as delay or reverb), but their controls will be analog. No DSP
+or microcontroller circuits are intended for use in the Blues Box.
+
+All resultant work products will be released openly through this github site.
+The intent is that effect kit companies will provide kits that hobbyists can
+purchase and use to assemble their own Blues Box.  Companies may also sell
+pre-built units for those that do not wish to (or are unable to) assemble their
+own.
 
 # Background
+
+I am Dave Richards and I am a blind Blues guitarist.  I have spent many years
+sculpting my guitar rig. I have found a number of guitars and amps that I enjoy
+using. The problem that has existed throughout my exploration has been my
+inability to find a set of guitar effects that I can use effectively.
+
+There are many excellent guitar effects units available today.  Unfortunately,
+most of them are not accessible to the blind. Consider that multi-effects units
+these days almost universally use LCD displays and/or touchpads. These are
+visual aids and are, unfortunately,useless to blind users. None that I am aware
+of provide voice assistance, for example. This is unsurprising. Most musicians
+are not blind.  For the few of us that do exist, modern multi-effects units are
+largely unusable.
+
+The BOSS ME- line is a refreshing exception. Each of the control parameters are
+accessible via manual knobs and switches.  No menu-diving is necessary.  It is
+not a perfect solution, of course. It is a heavily effect laden product.  There
+is a lot of multiplexing of effects on controls. As is common with BOSS
+multi-effect units, the ME- exposes its internal DSP architecture to the user.
+It takes time to learn, but can be done. What it lacks is the orthoginality of
+a sequence of analog effects, which is easier to understand and memorize.
+
+There are some products, like the Sonicake Twiggy or some of the Keeley
+workstations, that are not designed to be complete Blues effect solutions.
+Instead, they are designed to sit side-by-side with other effects on a
+pedalboard. This is understandable.
+
+One might argue that the modern pedalboard would be the perfect solution for
+the blind. I have not found this to be true. Pedals come in different shapes
+and sizes.  They may be laid out logically, but the distances between stomp
+switches are not equally-spaced. Nor are they always of the same height. Using
+velcro to adhere the effects to the board is also problematic. It is not
+difficult to disconnect them accidentally during movement. This is one
+advantage that many multi-effects units have over pedalboards. They are a
+single integrated unit. They will not come apart when moved. They are also
+regularly-spaced.
+
+Thus, the Blues Box is an attempt to create a blind-accessible Blues guitar
+multi-effects unit. One that I can use!
 
 # Effect Types
 
@@ -38,6 +103,12 @@ introduction to guitar effects, in general, not specific to those used by Blues
 guitarists.
 
 ## Boost
+
+### Treble boost
+
+The Wikipedia article, [Treble
+booster](https://en.wikipedia.org/wiki/Treble_booster) introduces a number of
+popular treble boost pedals.
 
 ## Buffer
 
@@ -72,7 +143,9 @@ overdrive effects for the Blues Box difficult.
 
 The Wikipedia article, [Distortion
 (Music)](https://en.wikipedia.org/wiki/Distortion_(music)), explores the use of
-distortion effects in music.
+distortion effects in music. Wikipedia also attempts to enumerate these pedals
+in the article, [List of distortion
+pedals](https://en.wikipedia.org/wiki/List_of_distortion_pedals).
 
 Josh Scott (JHS Pedals) explores the history of distortion pedals in his video,
 [History Of Guitar Distortion ](https://www.youtube.com/watch?v=XTGmfsKHcXo).
