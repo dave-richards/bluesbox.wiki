@@ -52,7 +52,7 @@ not a perfect solution, of course. It is a heavily effect laden product.  There
 is a lot of multiplexing of effects on controls. As is common with BOSS
 multi-effect units, the ME- exposes its internal DSP architecture to the user.
 It takes time to learn, but can be done. What it lacks is the orthoginality of
-a sequence of analog effects, which is easier to understand and memorizThe BEST Way To Stack Your Overdrive Pedals e.
+a sequence of analog effects, which is easier to understand and memorize.
 
 There are some products available, like the Sonicake Twiggy or some of the
 Keeley workstations, that both provide some excellent Blues-oriented effects
@@ -144,8 +144,8 @@ pedals](https://en.wikipedia.org/wiki/List_of_distortion_pedals).
 Josh Scott (JHS Pedals) explores the history of distortion pedals in his video,
 [History Of Guitar Distortion ](https://www.youtube.com/watch?v=XTGmfsKHcXo).
 He further investigates the different types of overdrive pedals in his video,
-[Understand The Types Of Overdrive Pedals On The Market
-](https://www.youtube.com/watch?v=8wVShbGe4pk).
+[Understand The Types Of Overdrive Pedals On The
+Market](https://www.youtube.com/watch?v=8wVShbGe4pk).
 
 ## Reverb
 
