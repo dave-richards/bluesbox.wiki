@@ -248,7 +248,7 @@ Dyna Comp compressor pedal.
 
 -`design/aion/amethyst`
 
-### BOSS EM-5 EchoMachine
+### Ibanez EM-5 EchoMachine
 
 -`design/aion/elysium`
 
