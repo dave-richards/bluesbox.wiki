@@ -315,6 +315,8 @@ Fuzz pedal.
 
 ### Way Huge Swollen Pickle
 
+-`design/pedalpcb/gerkin`
+
 ### ZVEX Fuzz Factory
 
 -`design/aion/flare`
