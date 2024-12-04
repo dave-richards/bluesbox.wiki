@@ -237,6 +237,10 @@ The Blues Box will order its effects as follows:
 
 ## Compressor
 
+### Keeley Compressor
+
+-`design/pcbguitarmania/keepressor`
+
 ### MXR Dyna Comp
 
 The Wikipedia article, [MXR Dyna
@@ -246,6 +250,7 @@ Dyna Comp compressor pedal.
 ### Ross Dyna Comp
 
 -`design/aion/aurora`
+-`design/guitarpcb/morc`
 
 ## Delay
 
@@ -257,13 +262,10 @@ Dyna Comp compressor pedal.
 
 -`design/aion/elysium`
 
-### Earthquaker Devices Rainbow Machine
-
--`design/pedalpcb/seabeddelay`
-
 ### Mad Professor Deep Blue Delay
 
 -`design/aion/vector`
+-`design/pedalpcb/seabeddelay`
 
 ### PT-80 Digital Delay
 
@@ -305,6 +307,7 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 -`design/aion/halo-deluxe`
 -`design/ggg/bmp`
 -`design/ggg/opamp-bmp`
+-`design/guitarpcb/bmp-opamp`
 
 ### JHS Muffuletta
 
@@ -475,6 +478,10 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 ## Rotary
 
 ## Tremolo
+
+### Tremulus Lune
+
+-`design/guitarpcb/apollo-tremolo`
 
 ### VibroBot Tremolo
 
