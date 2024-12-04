@@ -99,6 +99,11 @@ Tones](https://happybluesman.com/best-overdrive-pedals-blues/), Aidan, the
 Happy Bluesman, dives deeply into the subject of Blues guitar effects and, more
 specifically, overdrive pedals.  .
 
+In his video, [How To Get Any Blues
+Tone](https://www.youtube.com/watch?v=5HTnm5iITrI), Josh Scott (JHS Pedals)
+goes into the history of guitar Blues music and explains how several pedals can
+be used to create these classic tones.
+
 The Wikipedia article, [Effects
 Units](https://en.wikipedia.org/wiki/Category:Effects_units), provides a broad
 introduction to guitar effects, in general, not specific to those used by Blues
