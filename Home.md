@@ -432,6 +432,7 @@ pedal.
 
 -`design/aion/refractor`
 -`design/ggg/kc`
+-`design/guitarpcb/mkc`
 -`design/pedalpcb/kliche`
 
 ### Marshall BB-1 Bluesbreaker
@@ -446,6 +447,7 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 -`design/aion/cerulean`
 -`design/ggg/mbb`
+-`design/guitarpcb/blues-buster`
 -`design/pedpcb/bluebreaker`
 
 ### Nobels ODR-1 Natural Overdrive
