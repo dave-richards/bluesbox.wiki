@@ -221,14 +221,14 @@ The Blues Box will order its effects as follows:
 ### MXR MicroAmp
 
 -`design/ggg/mamp`
+-`design/pedalpcb/meb`
 
 ## Chorus
 
 ### BOSS CE-2
 
 -`design/aion/azure`
-
-### Strymon Ola
+-`design/pedalpcb/cepheid`
 
 ## Compressor
 
@@ -446,7 +446,12 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 ## Reverb
 
+### ADD-Verb
+
+-`design/guitarpcb/add-verb`
+
 ### BOSS RV-2
+
 
 ### D-Verb Digital Reverb
 
@@ -461,14 +466,6 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 -`design/pedalpcb/sproing`
 
 ## Rotary
-
-### BOSS RT-20
-
-### Electro-Harmonix Lester-K
-
-### Neo Instruments Ventilator 2
-
-### Strymon Lex
 
 ## Tremolo
 
