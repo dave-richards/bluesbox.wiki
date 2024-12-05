@@ -221,6 +221,7 @@ The Blues Box will order its effects as follows:
 ### Dallas Arbiter Rangemaster 
 
 -`design/aion/radian`
+-`\design/effect-pedal-kits/rangemaster-treble-booster`
 -`design/ggg/geb`
 
 ### MXR MicroAmp
@@ -228,12 +229,22 @@ The Blues Box will order its effects as follows:
 -`design/ggg/mamp`
 -`design/pedalpcb/meb`
 
+## Buffer
+
+### Op Amp Buffer
+
+-`design/effect-pedal-kits/opamp-buffer>
+
 ## Chorus
 
 ### BOSS CE-2
 
 -`design/aion/azure`
 -`design/pedalpcb/cepheid`
+
+### Mini-Me Chorus 
+
+-`design/guitarpcb/mm`
 
 ## Compressor
 
