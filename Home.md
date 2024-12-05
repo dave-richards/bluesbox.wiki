@@ -12,6 +12,11 @@ The selected circuits will be collected and the schematics captured into KiCAD.
 They will be laid out, routed and a series of PCBs will be designed.  Their
 Gerbers will be generated and made available through the bluesbox repository.
 
+The project will design a custom chassis/enclosure for the unit.  All pedals
+will be installed within the chassis.  The design will be made available as a
+3D CAD model.  Space will be made available for kit designers to apply their
+individual logo on the enclosure.
+
 A pair of documents will be written. The first is geared towards kit builders.
 It will explain how to properly assemble the Blues Box. It will include both
 assembly instructions and troubleshooting tips. All test points will be
@@ -103,6 +108,10 @@ In his video, [How To Get Any Blues
 Tone](https://www.youtube.com/watch?v=5HTnm5iITrI), Josh Scott (JHS Pedals)
 goes into the history of guitar Blues music and explains how several pedals can
 be used to create these classic tones.
+
+Mason Maringella (Vertex Effects),  recommends specific products for different
+effect types in his video, [The Best Pedals You'll Ever
+Play](https://www.youtube.com/watch?v=WrpJi6gtHoA).
 
 The Wikipedia article, [Effects
 Units](https://en.wikipedia.org/wiki/Category:Effects_units), provides a broad
@@ -221,7 +230,7 @@ The Blues Box will order its effects as follows:
 ### Dallas Arbiter Rangemaster 
 
 - `design/aion/radian`
-- `\design/effect-pedal-kits/rangemaster-treble-booster`
+- `design/effect-pedal-kits/rangemaster-treble-booster`
 - `design/ggg/geb`
 
 ### MXR MicroAmp
@@ -261,7 +270,7 @@ The Blues Box will order its effects as follows:
 
 ### Walrus Audio Julia
 
-- `design\pedalpcb\caesar-chorus`
+- `design/pedalpcb/caesar-chorus`
 
 ## Compressor
 
@@ -373,7 +382,7 @@ Fuzz pedal.
 #### King of Tone
 
 The Fandom article, [King of
-Tone](https://wahwah.fandom.com/wiki/King_of_Tone), \provides background
+Tone](https://wahwah.fandom.com/wiki/King_of_Tone), /provides background
 material on the King of Tone.
 
 - `design/aion/theseus`
@@ -507,6 +516,15 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 ## Rotary
 
+I have been unable to discover any rotary designs in the DIY stomp box sphere.
+Forums indicate that rotary pedals are complex circuits to design. Moreover,
+other effect types can be used to simulate a rotary effect to various degrees
+of ssatisfaction, e.g. chorus, tremolo, uni-vibe, etc.  The forums also note
+that digital rotary designs may actually be a better approach. Even so, I was
+unable to find a digital rotary design. If the Blues Box does include a rotary
+effect, we may need to invest in a new design and/or to trace out an existing
+digital rotary effect.
+
 ## Tremolo
 
 ### Tremulus Lune
@@ -531,6 +549,14 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 ### Fulltone DejaVibe
 
 ### JHS Unicorn
+
+### Runoffgroove Tri-Vibe
+
+The project page for this pedal is located
+[here](https://www.runoffgroove.com/tri-vibe.html).
+
+- `design/aion/tri-vibe`
+- `design/dasmusikding/tri-vibe`
 
 ### Univox Univibe
 
