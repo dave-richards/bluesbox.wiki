@@ -229,6 +229,10 @@ The Blues Box will order its effects as follows:
 -`design/ggg/mamp`
 -`design/pedalpcb/meb`
 
+### Xotic EP Booster 
+
+-`design/aion/ephemeris`
+
 ## Buffer
 
 ### Op Amp Buffer
@@ -494,6 +498,7 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 ### Tremulus Lune
 
+-`design/aion/luna`
 -`design/guitarpcb/apollo-tremolo`
 
 ### VibroBot Tremolo
