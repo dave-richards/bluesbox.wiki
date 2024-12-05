@@ -197,22 +197,22 @@ recommend [The BEST Way To Stack Your Overdrive Pedals
 ](https://www.youtube.com/shorts/37SKtKtG4VE).
 
 The Blues Box will order its effects as follows:
--Tuner
--Fuzz
--Wah-Wah
--Input Buffer
--Uni-Vibe
--Compressor
--Overdrive
--Boost
--EQ
--FX Loop
--Tremolo
--Rotary
--Chorus
--Delay
--Reverb
--Output Buffer
+- Tuner
+- Fuzz
+- Wah-Wah
+- Input Buffer
+- Uni-Vibe
+- Compressor
+- Overdrive
+- Boost
+- EQ
+- FX Loop
+- Tremolo
+- Rotary
+- Chorus
+- Delay
+- Reverb
+- Output Buffer
 
 # Pedals
 
