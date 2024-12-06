@@ -553,6 +553,11 @@ digital rotary effect.
 ### Ea Tremolo
 
 - `design/ggg/eat`
+- `design/guitarpcb/ea-tremolo`
+
+### NostalgiTone 60s Tremolo
+
+- `design/guitarpcb/NostalgiTone-Singles-Tremolo`
 
 ### Tremulus Lune
 
