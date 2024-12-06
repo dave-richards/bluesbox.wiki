@@ -295,6 +295,10 @@ Dyna Comp compressor pedal.
 
 - `design/aion/amethyst`
 
+### D'lay Delay
+
+- `design/guitarpcb/d'lay`
+
 ### Ibanez EM-5 EchoMachine
 
 - `design/aion/elysium`
