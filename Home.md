@@ -527,6 +527,10 @@ digital rotary effect.
 
 ## Tremolo
 
+### Ea Tremolo
+
+- `design/ggg/eat`
+
 ### Tremulus Lune
 
 - `design/aion/luna`
