@@ -118,6 +118,13 @@ Units](https://en.wikipedia.org/wiki/Category:Effects_units), provides a broad
 introduction to guitar effects, in general, not specific to those used by Blues
 guitarists.
 
+The following sections summarize the effect types recommended in the above
+articles/videos. These are the "candidate" effects for the Blues Box. Not every
+effect type may be included. Some effect types, (such as overdrive), may have
+more than a single instance. The decision as to which effect types, and how
+many instances of that type, will be included will solidify as the design
+develops.
+
 ## Boost
 
 ### Clean Boost
@@ -194,6 +201,9 @@ pedal.
 
 # Effect Order
 
+A necessary aspect of the Blues Box design will be to determine the order of
+the effects in the "signal chain".
+
 There are a number of YouTube videos that explore the question of how effects
 should be ordered on a pedal board. They include, [How to Set up a Pedal Board
 (Easy Step-by-Step Guide)](https://www.youtube.com/watch?v=f2VdAkerfNQ),
@@ -205,7 +215,9 @@ Explained](https://www.youtube.com/watch?v=3lEZb9MZC1c).  He goes on to
 recommend [The BEST Way To Stack Your Overdrive Pedals
 ](https://www.youtube.com/shorts/37SKtKtG4VE).
 
-The Blues Box will order its effects as follows:
+Based on the above recommendations,The Blues Box will order its effects as
+follows:
+
 - Tuner
 - Fuzz
 - Wah-Wah
@@ -222,6 +234,13 @@ The Blues Box will order its effects as follows:
 - Delay
 - Reverb
 - Output Buffer
+
+This is only an approximation. The "proper" order of overdrive and/or boost
+pedals, for example, is contraversial. Similarly, given how delays and reverbs
+are used in the Blues, guitarists may prefer to order either before the other.
+. The good news is that routing circuits can be used for re-ordering effects in
+the signal chain when a single order is contested. This flexibility does,
+however, increase design complexity and cost.
 
 # Pedals
 
