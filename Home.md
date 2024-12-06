@@ -306,6 +306,7 @@ Dyna Comp compressor pedal.
 ### Ross Dyna Comp
 
 - `design/aion/aurora`
+- `design/byoc/classic-compressor`
 - `design/guitarpcb/morc`
 
 ## Delay
@@ -313,6 +314,10 @@ Dyna Comp compressor pedal.
 ### BOSS DM-2 Analog Delay
 
 - `design/aion/amethyst`
+
+### BYOC Delay
+
+- `design/byoc/classic-delay`
 
 ### D'lay Delay
 
@@ -457,6 +462,7 @@ classic tube screamer pedal.
 #### TS-808
 
 - `design/aion/stratosphere`
+- `design/byoc/classic-overdrive`
 - `design/ggg/its8`
 - `design/pedalpcb/lgsm`
 
@@ -506,6 +512,7 @@ his video, [What Is A Blues Breaker Guitar
 Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/aion/cerulean`
+- `design/byoc/british-blues-overdrive`
 - `design/ggg/mbb`
 - `design/guitarpcb/blues-buster`
 - `design/pedpcb/bluebreaker`
@@ -552,6 +559,7 @@ digital rotary effect.
 
 ### Ea Tremolo
 
+- `design/byoc/tremolo`
 - `design/ggg/eat`
 - `design/guitarpcb/ea-tremolo`
 
@@ -570,6 +578,7 @@ digital rotary effect.
 
 ## Tuner
 
+- `design/guitarpcb/silent-tuning-buffer`
 - `design/pedalpcb/tuner`
 
 ## Uni-Vibe
