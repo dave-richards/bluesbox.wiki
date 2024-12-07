@@ -325,6 +325,7 @@ Dyna Comp compressor pedal.
 ### BOSS DM-2 Analog Delay
 
 - `design/aion/amethyst`
+- `design/byoc/analog-delay`
 
 ### BYOC Delay
 
