@@ -228,6 +228,12 @@ the use of the Tremolo effect in music.
 The Wikipedia article, [Uni-Vibe](https://en.wikipedia.org/wiki/Uni-Vibe),
 introduces the uni-vibe effect.
 
+In the video, [What Is Univibe and How To Use
+It!](https://www.youtube.com/watch?v=P-1yQm2cj20), Josh Scott (JHS Pedals),
+explores his personal journey of  discovering   the uni-vibe effect.  He
+enumerates many of his favorite uni-vibe pedals and provide sound clips for a
+number of them.
+
 ## Wah-Wah
 
 The Wikipedia article, [Wah-wah
