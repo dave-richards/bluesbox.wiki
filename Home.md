@@ -76,7 +76,42 @@ single integrated unit. They will not come apart when moved. They are also
 regularly-spaced.
 
 Thus, the Blues Box is an attempt to create a blind-accessible Blues guitar
-multi-effects unit. One that I can use!
+multi-effects unit. One that even I can use!
+
+# Guidelines
+
+Every engineering project is an exercise in compromise.  Trade-offs must be
+made in terms of circuit design, component selection, etc.  We need a model for
+making these trade-offs.
+
+Each decision can be viewed through  the lens of the formula: return = vvalue /
+cost. Our goal is to maximize the return. Unfortunately, although cost may be
+objective, value is not. This does not make the formula unuseable, however.
+Consider a simple example of stomp switch selection. One can compare three
+candidate switches and rate them in ascending order of value (quality).  One
+can then compare the costs of the various options and ask whether the quality
+of each switch justifies the increased cost.  At some point one would conclude
+that the marginal value increase does not justify the marginal cost increase.
+It is at this point we would make our component selection.
+
+A second selection criteria is the 80/20 rule.  We recognize that a product
+will never satisfy 100% of potential customers.  There are many reasons why
+this may be true. Perhaps the customer is a professional musician and wants
+complete control over the effects selected, the order of the signal chain, etc.
+In this case, the Blues Box may be too constraining.  On the other end of the
+spectrum, there may be customers that cannot afford something as large as the
+Blues Box.  They may be building their rig one pedal at a time (which is not a
+bad approach).  In such cases (the 20%) these customers will not be satisfied
+with the Blues Box.  The goal is to focus on the 80%, those that can be.  .
+For example, I am blind. I will never be satisfied with a visual guitar tuner.
+Thus, In my case, the marginal return will always be 0.  But if 80% of the
+potential customers want  a guitar tuner, then the Blues Box should probably
+include one.
+
+Applying these guidelines requires both good engineering judgement and
+intellectual honesty. The Blues Box can never be everything to everyone.  There
+will always be compromise. The goal is to produce the highest value product at
+the lowest cost that satisfies 80% of potential customers' needs.
 
 # Effect Types
 
@@ -241,41 +276,6 @@ are used in the Blues, guitarists may prefer to order either before the other.
 . The good news is that routing circuits can be used for re-ordering effects in
 the signal chain when a single order is contested. This flexibility does,
 however, come at a price, i.e., increase design complexity and cost.
-
-# Guidelines
-
-Every engineering project is an exercise in compromise.  Trade-offs must be
-made in terms of circuit design, component selection, etc.  We need a model for
-making these trade-offs.
-
-Each decision can be viewed through  the lens of the formula: return = vvalue /
-cost. Our goal is to maximize the return. Unfortunately, although cost may be
-objective, value is not. This does not make the formula unuseable, however.
-Consider a simple example of stomp switch selection. One can compare three
-candidates and rate them in ascending order of value (quality).  One can then
-compare the costs of the various options and ask whether the quality of each
-switch justifies the increased cost.  At some point one would conclude that the
-marginal value increase does not justify the marginal cost increase. It is at
-this point we would make our component selection.
-
-A second selection criteria is the 80/20 rule.  We recognize that a product
-will never satisfy 100% of potential customers.  There are many reasons why
-this may be true. Perhaps the customer is a professional musician and wants
-complete control over the effects selected, the order of the signal chain, etc.
-In this case, the Blues Box may be too constraining.  On the other end of the
-spectrum, there may be customers that cannot afford something as large as the
-Blues Box.  They may be building their rig one pedal at a time (which is not a
-bad approach).  In such cases (the 20%) these customers will not be satisfied
-with the Blues Box.  The goal is to focus on the 80%, those that can be.  .
-For example, I am blind. I will never be satisfied with a visual guitar tuner.
-Thus, In my case, the marginal return will always be 0.  But if 80% of the
-potential customers want  a guitar tuner, then the Blues Box should probably
-include one.
-
-Applying these guidelines requires both good engineering judgement and
-intellectual honesty. The Blues Box can never be everything to everyone.  There
-will always be compromise. The goal is to produce the highest value product at
-the lowest cost that satisfies 80% of potential customers' needs.
 
 # Pedals
 
