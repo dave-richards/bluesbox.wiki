@@ -439,6 +439,7 @@ For background material on the BOSS BD-2 Blues Driver, consult the Fandom
 article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
 
 - `design/aion/sapphire`
+- `design/byoc/blue-overdrive`
 - `design/pedalpcb/cobalt`
 - `design/dasmusikding/bloozehound`
 
@@ -480,6 +481,7 @@ classic tube screamer pedal.
 
 - `design/aion/stratosphere`
 - `design/byoc/classic-overdrive`
+- `design/byoc/modified-overdrive`
 - `design/ggg/its8`
 - `design/pedalpcb/lgsm`
 
@@ -514,6 +516,7 @@ provides useful background on the seemingly mythical Klon Centaur overdrive
 pedal.
 
 - `design/aion/refractor`
+- `design/byoc/green-pony~
 - `design/byoc/silver-pony~
 - `design/ggg/kc`
 - `design/guitarpcb/mkc`
