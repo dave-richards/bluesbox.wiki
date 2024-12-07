@@ -281,7 +281,12 @@ however, increase design complexity and cost.
 ### BOSS CE-2
 
 - `design/aion/azure`
+- `design/byoc/analog-chorus`
 - `design/pedalpcb/cepheid`
+
+### BYOC Analog Chorus
+
+- `design/byoc/lil-chorus`
 
 ### Mini-Me Chorus 
 
@@ -293,6 +298,10 @@ however, increase design complexity and cost.
 
 ## Compressor
 
+### BYOC Optical Compressor
+
+- `design/byoc/opti-comp`
+
 ### Keeley Compressor
 
 - `design/pcbguitarmania/keepressor`
@@ -302,6 +311,8 @@ however, increase design complexity and cost.
 The Wikipedia article, [MXR Dyna
 Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
 Dyna Comp compressor pedal.
+
+- `design/byoc/lil-comp`
 
 ### Ross Dyna Comp
 
@@ -318,6 +329,10 @@ Dyna Comp compressor pedal.
 ### BYOC Delay
 
 - `design/byoc/classic-delay`
+
+### BYOC Echo
+
+- `design/byoc/lil-echo`
 
 ### D'lay Delay
 
@@ -414,6 +429,7 @@ Tone](https://wahwah.fandom.com/wiki/King_of_Tone), /provides background
 material on the King of Tone.
 
 - `design/aion/theseus`
+- `design/byoc/royal-flush`
 - `design/pedalpcb/paragon`
 
 ### Boss BD-2 Blues Driver
@@ -497,6 +513,7 @@ provides useful background on the seemingly mythical Klon Centaur overdrive
 pedal.
 
 - `design/aion/refractor`
+- `design/byoc/silver-pony~
 - `design/ggg/kc`
 - `design/guitarpcb/mkc`
 - `design/pedalpcb/kliche`
@@ -513,6 +530,7 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/aion/cerulean`
 - `design/byoc/british-blues-overdrive`
+- `design/byoc/lilbreaker
 - `design/ggg/mbb`
 - `design/guitarpcb/blues-buster`
 - `design/pedpcb/bluebreaker`
@@ -531,6 +549,10 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 ### BOSS RV-2
 
+
+### BYOC Lil Reverb
+
+- `design/byoc/lil-reverb`
 
 ### D-Verb Digital Reverb
 
@@ -557,9 +579,10 @@ digital rotary effect.
 
 ## Tremolo
 
-### Ea Tremolo
+### EA Tremolo
 
 - `design/byoc/tremolo`
+- `design/byoc/tremolito`
 - `design/ggg/eat`
 - `design/guitarpcb/ea-tremolo`
 
