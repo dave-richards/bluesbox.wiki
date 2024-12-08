@@ -283,6 +283,28 @@ are used in the Blues, guitarists may prefer to order either before the other.
 the signal chain when a single order is contested. This flexibility does,
 however, come at a price, i.e., increase design complexity and cost.
 
+# Pedal Resources
+
+- https://aionfx.com/
+- https://www.experimentalistsanonymous.com/diy/Schematics/
+- https://generalguitargadgets.com/
+- https://guitar-electronics.eu/en_US/c/KITs-PCBs/
+- https://guitarpcb.com/
+- https://www.pedalpcb.com/
+
+# Articles
+
+- https://neatcircuits.com/doctor_pedal.htm
+- https://www.electrosmash.com/big-muff-pi-analysis
+- https://www.electrosmash.com/dallas-rangemaster
+- https://www.electrosmash.com/germanium-fuzz
+- https://www.electrosmash.com/pt2399-analysis
+- https://www.electrosmash.com/klon-centaur-analysis
+- https://www.electrosmash.com/mxr-dyna-comp-analysis
+- https://www.electrosmash.com/fuzz-face
+- https://www.electrosmash.com/crybaby-gcb-95
+- https://www.electrosmash.com/tube-screamer-analysis
+
 # Pedals
 
 ## Boost
