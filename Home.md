@@ -296,11 +296,13 @@ however, come at a price, i.e., increase design complexity and cost.
 ### MXR MicroAmp
 
 - `design/ggg/mamp`
+- `design/guitar-electronics/MC401-ENG.pdf`
 - `design/pedalpcb/meb`
 
 ### Xotic EP Booster 
 
 - `design/aion/ephemeris`
+- `design/guitar-electronics/EP-BOOSTER-ENG.pdf`
 
 ## Buffer
 
@@ -354,6 +356,7 @@ Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
 Dyna Comp compressor pedal.
 
 - `design/byoc/lil-comp`
+- `design/guitar-electronics/Dyna-Comp-ENG.pdf`
 
 ### Ross Dyna Comp
 
@@ -387,19 +390,29 @@ Dyna Comp compressor pedal.
 ### Mad Professor Deep Blue Delay
 
 - `design/aion/vector`
+- `design/guitar-electronics/Deep-Blue-Delay-ENG.pdf`
 - `design/pedalpcb/seabeddelay`
 
 ### PT-80 Digital Delay
 
 - `design/ggg/pt-80`
+- `design/guitar-electronics/delay-PT80-plus-ENG.pdf`
 
 ## EQ
 
-### 6-Band Graphical EQ
+### 6-Band Graphic EQ
 
 - `design/ggg/eq6bg`
 
+### BOSS GE-7 Graphic EQ
+
+- `design/guitar-electronics/GE-7-graphic-equalizer-ENG.pdf`
+
 ## Fuzz
+
+### 69 FUZZ SILICON
+
+- `design\guitar-electronics\69-FUZZ-ENG.pdf`
 
 ### Dallas-Arbiter Fuzz Face
 
@@ -412,6 +425,8 @@ provides background material on the Fuzz Face.
 
 The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
 provides background material on the Fuzz Face.
+
+- `design/guitar-electronics/Fuzz-Face-ENG.pdf`
 
 ### EarthQuaker Devices Hoof
 
@@ -429,6 +444,7 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 - `design/aion/halo-deluxe`
 - `design/ggg/bmp`
 - `design/ggg/opamp-bmp`
+- `design/guitar-electronics/Big-Muff-ENG.pdf`
 - `design/guitarpcb/bmp-opamp`
 
 ### JHS Muffuletta
@@ -450,6 +466,8 @@ Fuzz pedal.
 ### ZVEX Fuzz Factory
 
 - `design/aion/flare`
+- `design/guitar-electronics/FUZZ-FACTORY-ENG.pdf`
+
 
 ### Univox Superfuzz
 
@@ -472,6 +490,7 @@ material on the King of Tone.
 
 - `design/aion/theseus`
 - `design/byoc/royal-flush`
+- `design/guitar-electronics/King-Of-Tone-ENG.pdf`
 - `design/pedalpcb/paragon`
 
 ### Boss BD-2 Blues Driver
@@ -481,6 +500,7 @@ article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
 
 - `design/aion/sapphire`
 - `design/byoc/blue-overdrive`
+- `design/guitar-electronics/Crunch-Box-ENG.pdf`
 - `design/pedalpcb/cobalt`
 - `design/dasmusikding/bloozehound`
 
@@ -508,9 +528,9 @@ Mod](https://github.com/colganr/Boss-BD2-Keeley-Mod-Documents)
 [Monte Allums Guitar & Pedal Mods](https://monteallums.com/wordpress/) includes
 four different mod kits for the BBD-2.
 
-### Fulltone OCD
+### FulltoneFulldrive 2 MOSFET
 
-- `design/aion/titan`
+- `design/guitar-electronics/Fulldrive2mosfet-ENG.pdf`
 
 ### Ibanez Tube Screamer
 
@@ -524,6 +544,7 @@ classic tube screamer pedal.
 - `design/byoc/classic-overdrive`
 - `design/byoc/modified-overdrive`
 - `design/ggg/its8`
+- `design/guitar-electronics/Tube-Screamer-ENG.pdf`
 - `design/pedalpcb/lgsm`
 
 #### TS-9
@@ -560,6 +581,7 @@ pedal.
 - `design/byoc/green-pony~
 - `design/byoc/silver-pony~
 - `design/ggg/kc`
+- `design/guitar-electronics/klon-centaur-ENG.pdf`
 - `design/guitarpcb/mkc`
 - `design/pedalpcb/kliche`
 
@@ -577,6 +599,7 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 - `design/byoc/british-blues-overdrive`
 - `design/byoc/lilbreaker
 - `design/ggg/mbb`
+- `design/guitar-electronics/BB-Preamp-ENG.pdf`
 - `design/guitarpcb/blues-buster`
 - `design/pedpcb/bluebreaker`
 
@@ -587,6 +610,10 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 - `design/pedalpcb/nobleman`
 
 ## Reverb
+
+### Accutronics Reverb
+
+- `design/guitar-electronics/reverb-ENG.pdf`
 
 ### ADD-Verb
 
@@ -671,6 +698,7 @@ The project page for this pedal is located
 
 - `design/aion/straylight`
 - `design/ggg/univox-univibe`
+- `design/guitar-electronics/univibe-ENG.pdf`
 - `design/guitarpcb/the-vibe`
 
 ### Way Huge Blue Hippo
