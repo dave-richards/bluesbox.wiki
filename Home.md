@@ -293,6 +293,10 @@ however, come at a price, i.e., increase design complexity and cost.
 - `design/effect-pedal-kits/rangemaster-treble-booster`
 - `design/ggg/geb`
 
+### Electro Harmonix Screaming Bird
+
+- `design/guitar-electronics/Screaming-Bird-ENG.pdf`
+
 ### MXR MicroAmp
 
 - `design/ggg/mamp`
@@ -303,6 +307,13 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/aion/ephemeris`
 - `design/guitar-electronics/EP-BOOSTER-ENG.pdf`
+
+### Xotic AC/RC Booster
+
+- `design/aion/malacandra`
+- `design/guitar-electronics/aC-BOOSTER-ENG.pdf
+- `design/guitar-electronics/RC-BOOSTER-ENG.pdf
+
 
 ## Buffer
 
@@ -330,6 +341,10 @@ however, come at a price, i.e., increase design complexity and cost.
 ### BYOC Analog Chorus
 
 - `design/byoc/lil-chorus`
+
+### Electro-Harmonix Small Clone Analog Chorus
+
+- `design/guitar-electronics/small-clone-chorus-ENG.pdf`
 
 ### Mini-Me Chorus 
 
@@ -463,15 +478,19 @@ Fuzz pedal.
 
 - `design/pedalpcb/gerkin`
 
+### Univox Superfuzz
+
+- `design/aion/rift`
+
 ### ZVEX Fuzz Factory
 
 - `design/aion/flare`
 - `design/guitar-electronics/FUZZ-FACTORY-ENG.pdf`
 
+### ZVex Woolly Mammoth Fuzz
 
-### Univox Superfuzz
-
-- `design/aion/rift`
+- `design/guitar-electronics/Wolly-Mammoth-ENG.pdf`
+- `design/pedalpcb/snuffy`
 
 ## Overdrive
 
