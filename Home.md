@@ -291,6 +291,11 @@ however, come at a price, i.e., increase design complexity and cost.
 - https://guitar-electronics.eu/en_US/c/KITs-PCBs/
 - https://guitarpcb.com/
 - https://www.pedalpcb.com/
+- https://effdubaudio.com/
+- https://www.axeandyoushallreceive.com/brands/byoc-kits
+- https://stompboxparts.com/kits/
+- https://effectpedalkits.com/
+- https://www.coppersoundpedals.com/
 
 # Articles
 
