@@ -283,21 +283,26 @@ are used in the Blues, guitarists may prefer to order either before the other.
 the signal chain when a single order is contested. This flexibility does,
 however, come at a price, i.e., increase design complexity and cost.
 
-# Pedal Resources
+# Design Resources
 
-- https://aionfx.com/
-- https://www.experimentalistsanonymous.com/diy/Schematics/
-- https://generalguitargadgets.com/
-- https://guitar-electronics.eu/en_US/c/KITs-PCBs/
-- https://guitarpcb.com/
-- https://www.pedalpcb.com/
-- https://effdubaudio.com/
-- https://www.axeandyoushallreceive.com/brands/byoc-kits
-- https://stompboxparts.com/kits/
-- https://effectpedalkits.com/
-- https://www.coppersoundpedals.com/
+## Kits
 
-# Articles
+- [Aion FX ](https://aionfx.com/)
+- [Experimentalists Anonymous](https://www.experimentalistsanonymous.com/diy/Schematics/)
+- [General Guitar Gadgets](https://generalguitargadgets.com/)
+- [DIY GUITAR PEDALS / STOMPBOXES / PCB](https://guitar-electronics.eu/en_US/c/KITs-PCBs/)
+- [GuitarPCB](https://guitarpcb.com/)
+- [PedalPCB.com ](https://www.pedalpcb.com/)
+- [EffDub Audio](https://effdubaudio.com/)
+- [B.Y.O.C. (Build Your Own Clone) Effects Kits](https://www.axeandyoushallreceive.com/brands/byoc-kits)
+- [StompBoxParts](https://stompboxparts.com/kits/)
+- [EffectPedalKits ](https://effectpedalkits.com/)
+- [CopperSound Pedals](https://www.coppersoundpedals.com/)
+- [Fuzz Dog's Pedal Parts](https://shop.pedalparts.co.uk/)
+- [Das Musikding ](https://www.musikding.de/startseite_1)
+- [runoffgroove.com ](https://www.runoffgroove.com/)
+
+## Articles
 
 - https://neatcircuits.com/doctor_pedal.htm
 - https://www.electrosmash.com/big-muff-pi-analysis
@@ -309,6 +314,8 @@ however, come at a price, i.e., increase design complexity and cost.
 - https://www.electrosmash.com/fuzz-face
 - https://www.electrosmash.com/crybaby-gcb-95
 - https://www.electrosmash.com/tube-screamer-analysis
+
+## Videos
 
 # Pedals
 
