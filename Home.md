@@ -290,6 +290,7 @@ however, come at a price, i.e., increase design complexity and cost.
 - [Aion FX ](https://aionfx.com/)
 - [B.Y.O.C. (Build Your Own Clone) Effects Kits](https://www.axeandyoushallreceive.com/brands/byoc-kits)
 - [CopperSound Pedals](https://www.coppersoundpedals.com/)
+- [ElectroSmash - Electronics for Audio Circuits](https://www.electrosmash.com/)
 - [EffDub Audio](https://effdubaudio.com/)
 - [EffectPedalKits ](https://effectpedalkits.com/)
 - [Experimentalists Anonymous](https://www.experimentalistsanonymous.com/diy/Schematics/)
@@ -312,8 +313,9 @@ however, come at a price, i.e., increase design complexity and cost.
 - [ElectroSmash - Fuzz Face Analysis](https://www.electrosmash.com/fuzz-face)
 - [ElectroSmash - Klon Centaur Analysis](https://www.electrosmash.com/klon-centaur-analysis)
 - [ElectroSmash - MXR Dyna Comp Analysis](https://www.electrosmash.com/mxr-dyna-comp-analysis)
+- [ElectroSmash - PT2399 Analysis](https://www.electrosmash.com/pt2399-analysis)
 - [ElectroSmash - Tube Screamer Circuit Analysis](https://www.electrosmash.com/tube-screamer-analysis)
-- [You Can Build the Perfect Germanium Fuzz](https://www.electrosmash.com/germanium-fuzz)
+- [ElectroSmash - You Can Build the Perfect Germanium Fuzz](https://www.electrosmash.com/germanium-fuzz)
 
 ## Videos
 
