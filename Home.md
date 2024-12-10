@@ -288,19 +288,20 @@ however, come at a price, i.e., increase design complexity and cost.
 ## Kits
 
 - [Aion FX ](https://aionfx.com/)
+- [B.Y.O.C. (Build Your Own Clone) Effects Kits](https://www.axeandyoushallreceive.com/brands/byoc-kits)
+- [CopperSound Pedals](https://www.coppersoundpedals.com/)
+- [EffDub Audio](https://effdubaudio.com/)
+- [EffectPedalKits ](https://effectpedalkits.com/)
 - [Experimentalists Anonymous](https://www.experimentalistsanonymous.com/diy/Schematics/)
+- [Fuzz Dog's Pedal Parts](https://shop.pedalparts.co.uk/)
 - [General Guitar Gadgets](https://generalguitargadgets.com/)
 - [DIY GUITAR PEDALS / STOMPBOXES / PCB](https://guitar-electronics.eu/en_US/c/KITs-PCBs/)
 - [GuitarPCB](https://guitarpcb.com/)
-- [PedalPCB.com ](https://www.pedalpcb.com/)
-- [EffDub Audio](https://effdubaudio.com/)
-- [B.Y.O.C. (Build Your Own Clone) Effects Kits](https://www.axeandyoushallreceive.com/brands/byoc-kits)
-- [StompBoxParts](https://stompboxparts.com/kits/)
-- [EffectPedalKits ](https://effectpedalkits.com/)
-- [CopperSound Pedals](https://www.coppersoundpedals.com/)
-- [Fuzz Dog's Pedal Parts](https://shop.pedalparts.co.uk/)
 - [Das Musikding ](https://www.musikding.de/startseite_1)
+- [PCB Guitar Mania](pcbguitarmania.com)
+- [PedalPCB.com ](https://www.pedalpcb.com/)
 - [runoffgroove.com ](https://www.runoffgroove.com/)
+- [StompBoxParts](https://stompboxparts.com/kits/)
 
 ## Articles
 
@@ -323,54 +324,54 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ### Dallas Arbiter Rangemaster 
 
-- `design/aion/radian`
-- `design/effect-pedal-kits/rangemaster-treble-booster`
-- `design/ggg/geb`
+- `design/aionfx.com/radian`
+- `design/effectpedalkits.com/rangemaster-treble-booster`
+- `design/generalguitargadgets.com/geb`
 
 ### Electro Harmonix Screaming Bird
 
-- `design/guitar-electronics/Screaming-Bird-ENG.pdf`
+- `design/guitar-electronics.eu/Screaming-Bird-ENG.pdf`
 
 ### MXR MicroAmp
 
-- `design/ggg/mamp`
-- `design/guitar-electronics/MC401-ENG.pdf`
-- `design/pedalpcb/meb`
+- `design/generalguitargadgets.com/mamp`
+- `design/guitar-electronics.eu/MC401-ENG.pdf`
+- `design/pedalpcb.com/meb`
 
 ### Xotic EP Booster 
 
-- `design/aion/ephemeris`
-- `design/guitar-electronics/EP-BOOSTER-ENG.pdf`
+- `design/aionfx.com/ephemeris`
+- `design/guitar-electronics.eu/EP-BOOSTER-ENG.pdf`
 
 ### Xotic AC/RC Booster
 
-- `design/aion/malacandra`
-- `design/guitar-electronics/aC-BOOSTER-ENG.pdf
-- `design/guitar-electronics/RC-BOOSTER-ENG.pdf
+- `design/aionfx.com/malacandra`
+- `design/guitar-electronics.eu/aC-BOOSTER-ENG.pdf
+- `design/guitar-electronics.eu/RC-BOOSTER-ENG.pdf
 
 
 ## Buffer
 
 ### IC Buffer
 
-- `design/ggg/ic-buffer`
-- `design/ggg/dual-ic-buffer`
+- `design/generalguitargadgets.com/ic-buffer`
+- `design/generalguitargadgets.com/dual-ic-buffer`
 
 ### JFET Buffer
 
-- `design/pedalpcb/buffer`
+- `design/pedalpcb.com/buffer`
 
 ### Op Amp Buffer
 
-- `design/effect-pedal-kits/opamp-buffer>
+- `design/effectpedalkits.com/opamp-buffer>
 
 ## Chorus
 
 ### BOSS CE-2
 
-- `design/aion/azure`
+- `design/aionfx.com/azure`
 - `design/byoc/analog-chorus`
-- `design/pedalpcb/cepheid`
+- `design/pedalpcb.com/cepheid`
 
 ### BYOC Analog Chorus
 
@@ -378,15 +379,15 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ### Electro-Harmonix Small Clone Analog Chorus
 
-- `design/guitar-electronics/small-clone-chorus-ENG.pdf`
+- `design/guitar-electronics.eu/small-clone-chorus-ENG.pdf`
 
 ### Mini-Me Chorus 
 
-- `design/guitarpcb/mm`
+- `design/guitarpcb.com/mm`
 
 ### Walrus Audio Julia
 
-- `design/pedalpcb/caesar-chorus`
+- `design/pedalpcb.com/caesar-chorus`
 
 ## Compressor
 
@@ -396,7 +397,7 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ### Keeley Compressor
 
-- `design/pcbguitarmania/keepressor`
+- `design/pcbguitarmania.com/keepressor`
 
 ### MXR Dyna Comp
 
@@ -405,19 +406,19 @@ Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
 Dyna Comp compressor pedal.
 
 - `design/byoc/lil-comp`
-- `design/guitar-electronics/Dyna-Comp-ENG.pdf`
+- `design/guitar-electronics.eu/Dyna-Comp-ENG.pdf`
 
 ### Ross Dyna Comp
 
-- `design/aion/aurora`
+- `design/aionfx.com/aurora`
 - `design/byoc/classic-compressor`
-- `design/guitarpcb/morc`
+- `design/guitarpcb.com/morc`
 
 ## Delay
 
 ### BOSS DM-2 Analog Delay
 
-- `design/aion/amethyst`
+- `design/aionfx.com/amethyst`
 - `design/byoc/analog-delay`
 
 ### BYOC Delay
@@ -430,32 +431,32 @@ Dyna Comp compressor pedal.
 
 ### D'lay Delay
 
-- `design/guitarpcb/d'lay`
+- `design/guitarpcb.com/d'lay`
 
 ### Ibanez EM-5 EchoMachine
 
-- `design/aion/elysium`
+- `design/aionfx.com/elysium`
 
 ### Mad Professor Deep Blue Delay
 
-- `design/aion/vector`
-- `design/guitar-electronics/Deep-Blue-Delay-ENG.pdf`
-- `design/pedalpcb/seabeddelay`
+- `design/aionfx.com/vector`
+- `design/guitar-electronics.eu/Deep-Blue-Delay-ENG.pdf`
+- `design/pedalpcb.com/seabeddelay`
 
 ### PT-80 Digital Delay
 
-- `design/ggg/pt-80`
-- `design/guitar-electronics/delay-PT80-plus-ENG.pdf`
+- `design/generalguitargadgets.com/pt-80`
+- `design/guitar-electronics.eu/delay-PT80-plus-ENG.pdf`
 
 ## EQ
 
 ### 6-Band Graphic EQ
 
-- `design/ggg/eq6bg`
+- `design/generalguitargadgets.com/eq6bg`
 
 ### BOSS GE-7 Graphic EQ
 
-- `design/guitar-electronics/GE-7-graphic-equalizer-ENG.pdf`
+- `design/guitar-electronics.eu/GE-7-graphic-equalizer-ENG.pdf`
 
 ## Fuzz
 
@@ -465,7 +466,7 @@ Dyna Comp compressor pedal.
 
 ### Dallas-Arbiter Fuzz Face
 
-- `design/aion/solaris`
+- `design/aionfx.com/solaris`
 
 ### Dunlop Fuzz Face
 
@@ -475,7 +476,7 @@ provides background material on the Fuzz Face.
 The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
 provides background material on the Fuzz Face.
 
-- `design/guitar-electronics/Fuzz-Face-ENG.pdf`
+- `design/guitar-electronics.eu/Fuzz-Face-ENG.pdf`
 
 ### EarthQuaker Devices Hoof
 
@@ -488,13 +489,13 @@ Kit Rae goes into great technical detail in his four-part article, [Big Muff Pi
 Versions and
 Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.html).
 
-- `design/aion/corvus`
-- `design/aion/halo`
-- `design/aion/halo-deluxe`
-- `design/ggg/bmp`
-- `design/ggg/opamp-bmp`
-- `design/guitar-electronics/Big-Muff-ENG.pdf`
-- `design/guitarpcb/bmp-opamp`
+- `design/aionfx.com/corvus`
+- `design/aionfx.com/halo`
+- `design/aionfx.com/halo-deluxe`
+- `design/generalguitargadgets.com/bmp`
+- `design/generalguitargadgets.com/opamp-bmp`
+- `design/guitar-electronics.eu/Big-Muff-ENG.pdf`
+- `design/guitarpcb.com/bmp-opamp`
 
 ### JHS Muffuletta
 
@@ -510,21 +511,21 @@ Fuzz pedal.
 
 ### Way Huge Swollen Pickle
 
-- `design/pedalpcb/gerkin`
+- `design/pedalpcb.com/gerkin`
 
 ### Univox Superfuzz
 
-- `design/aion/rift`
+- `design/aionfx.com/rift`
 
 ### ZVEX Fuzz Factory
 
-- `design/aion/flare`
-- `design/guitar-electronics/FUZZ-FACTORY-ENG.pdf`
+- `design/aionfx.com/flare`
+- `design/guitar-electronics.eu/FUZZ-FACTORY-ENG.pdf`
 
 ### ZVex Woolly Mammoth Fuzz
 
-- `design/guitar-electronics/Wolly-Mammoth-ENG.pdf`
-- `design/pedalpcb/snuffy`
+- `design/guitar-electronics.eu/Wolly-Mammoth-ENG.pdf`
+- `design/pedalpcb.com/snuffy`
 
 ## Overdrive
 
@@ -532,8 +533,8 @@ Fuzz pedal.
 
 #### Prince of Tone
 
-- `design/aion/achilles`
-- `design/pedalpcb/pauper`
+- `design/aionfx.com/achilles`
+- `design/pedalpcb.com/pauper`
 
 #### King of Tone
 
@@ -541,21 +542,21 @@ The Fandom article, [King of
 Tone](https://wahwah.fandom.com/wiki/King_of_Tone), /provides background
 material on the King of Tone.
 
-- `design/aion/theseus`
+- `design/aionfx.com/theseus`
 - `design/byoc/royal-flush`
-- `design/guitar-electronics/King-Of-Tone-ENG.pdf`
-- `design/pedalpcb/paragon`
+- `design/guitar-electronics.eu/King-Of-Tone-ENG.pdf`
+- `design/pedalpcb.com/paragon`
 
 ### Boss BD-2 Blues Driver
 
 For background material on the BOSS BD-2 Blues Driver, consult the Fandom
 article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
 
-- `design/aion/sapphire`
+- `design/aionfx.com/sapphire`
 - `design/byoc/blue-overdrive`
-- `design/guitar-electronics/Crunch-Box-ENG.pdf`
-- `design/pedalpcb/cobalt`
-- `design/dasmusikding/bloozehound`
+- `design/guitar-electronics.eu/Crunch-Box-ENG.pdf`
+- `design/pedalpcb.com/cobalt`
+- `design/musikding.de/bloozehound`
 
 #### Modifications
 
@@ -583,7 +584,7 @@ four different mod kits for the BBD-2.
 
 ### FulltoneFulldrive 2 MOSFET
 
-- `design/guitar-electronics/Fulldrive2mosfet-ENG.pdf`
+- `design/guitar-electronics.eu/Fulldrive2mosfet-ENG.pdf`
 
 ### Ibanez Tube Screamer
 
@@ -593,16 +594,16 @@ classic tube screamer pedal.
 
 #### TS-808
 
-- `design/aion/stratosphere`
+- `design/aionfx.com/stratosphere`
 - `design/byoc/classic-overdrive`
 - `design/byoc/modified-overdrive`
-- `design/ggg/its8`
-- `design/guitar-electronics/Tube-Screamer-ENG.pdf`
-- `design/pedalpcb/lgsm`
+- `design/generalguitargadgets.com/its8`
+- `design/guitar-electronics.eu/Tube-Screamer-ENG.pdf`
+- `design/pedalpcb.com/lgsm`
 
 #### TS-9
 
-- `design/aion/stratus`
+- `design/aionfx.com/stratus`
 
 
 #### TS-10
@@ -630,13 +631,13 @@ Centaur](https://interstellaraudiomachines.com/blogs/news/the-history-of-the-klo
 provides useful background on the seemingly mythical Klon Centaur overdrive
 pedal.
 
-- `design/aion/refractor`
+- `design/aionfx.com/refractor`
 - `design/byoc/green-pony~
 - `design/byoc/silver-pony~
-- `design/ggg/kc`
-- `design/guitar-electronics/klon-centaur-ENG.pdf`
-- `design/guitarpcb/mkc`
-- `design/pedalpcb/kliche`
+- `design/generalguitargadgets.com/kc`
+- `design/guitar-electronics.eu/klon-centaur-ENG.pdf`
+- `design/guitarpcb.com/mkc`
+- `design/pedalpcb.com/kliche`
 
 ### Marshall BB-1 Bluesbreaker
 
@@ -648,29 +649,29 @@ Josh Scott (JHS Pedals) does a deep-dive on the Marshall Bluesbreaker pedal in
 his video, [What Is A Blues Breaker Guitar
 Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
-- `design/aion/cerulean`
+- `design/aionfx.com/cerulean`
 - `design/byoc/british-blues-overdrive`
 - `design/byoc/lilbreaker
-- `design/ggg/mbb`
-- `design/guitar-electronics/BB-Preamp-ENG.pdf`
-- `design/guitarpcb/blues-buster`
+- `design/generalguitargadgets.com/mbb`
+- `design/guitar-electronics.eu/BB-Preamp-ENG.pdf`
+- `design/guitarpcb.com/blues-buster`
 - `design/pedpcb/bluebreaker`
 
 ### Nobels ODR-1 Natural Overdrive
 
-- `design/aion/andromeda`
-- `design/aion/andromeda-deluxe`
-- `design/pedalpcb/nobleman`
+- `design/aionfx.com/andromeda`
+- `design/aionfx.com/andromeda-deluxe`
+- `design/pedalpcb.com/nobleman`
 
 ## Reverb
 
 ### Accutronics Reverb
 
-- `design/guitar-electronics/reverb-ENG.pdf`
+- `design/guitar-electronics.eu/reverb-ENG.pdf`
 
 ### ADD-Verb
 
-- `design/guitarpcb/add-verb`
+- `design/guitarpcb.com/add-verb`
 
 ### BOSS RV-2
 
@@ -681,15 +682,15 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 ### D-Verb Digital Reverb
 
-- `design/ggg/d-verb`
+- `design/generalguitargadgets.com/d-verb`
 
 ### Earthquaker Devices Ghost Echo
 
-- `design/pedalpcb/spiritbox`
+- `design/pedalpcb.com/spiritbox`
 
 ### Sproing Reverb
 
-- `design/pedalpcb/sproing`
+- `design/pedalpcb.com/sproing`
 
 ## Rotary
 
@@ -708,32 +709,32 @@ digital rotary effect.
 
 - `design/byoc/tremolo`
 - `design/byoc/tremolito`
-- `design/ggg/eat`
-- `design/guitarpcb/ea-tremolo`
+- `design/generalguitargadgets.com/eat`
+- `design/guitarpcb.com/ea-tremolo`
 
 ### NostalgiTone 60s Tremolo
 
-- `design/guitarpcb/NostalgiTone-Singles-Tremolo`
+- `design/guitarpcb.com/NostalgiTone-Singles-Tremolo`
 
 ### Tremulus Lune
 
-- `design/aion/luna`
-- `design/guitarpcb/apollo-tremolo`
+- `design/aionfx.com/luna`
+- `design/guitarpcb.com/apollo-tremolo`
 
 ### VibroBot Tremolo
 
-- `design/pedalpcb/vibrobot`
+- `design/pedalpcb.com/vibrobot`
 
 ## Tuner
 
-- `design/guitarpcb/silent-tuning-buffer`
-- `design/pedalpcb/tuner`
+- `design/guitarpcb.com/silent-tuning-buffer`
+- `design/pedalpcb.com/tuner`
 
 ## Uni-Vibe
 
 ### ElectroVibe
 
-- `design/pedalpcb/electrovibe`
+- `design/pedalpcb.com/electrovibe`
 
 ### Fulltone DejaVibe
 
@@ -744,15 +745,15 @@ digital rotary effect.
 The project page for this pedal is located
 [here](https://www.runoffgroove.com/tri-vibe.html).
 
-- `design/aion/tri-vibe`
-- `design/dasmusikding/tri-vibe`
+- `design/aionfx.com/tri-vibe`
+- `design/musikding.de/tri-vibe`
 
 ### Univox Univibe
 
-- `design/aion/straylight`
-- `design/ggg/univox-univibe`
-- `design/guitar-electronics/univibe-ENG.pdf`
-- `design/guitarpcb/the-vibe`
+- `design/aionfx.com/straylight`
+- `design/generalguitargadgets.com/univox-univibe`
+- `design/guitar-electronics.eu/univibe-ENG.pdf`
+- `design/guitarpcb.com/the-vibe`
 
 ### Way Huge Blue Hippo
 
@@ -762,7 +763,7 @@ The project page for this pedal is located
 
 ### VOX V847A
 
-- `design/ggg/vox-847`
+- `design/generalguitargadgets.com/vox-847`
 
 # Credits
 
