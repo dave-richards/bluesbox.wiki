@@ -288,6 +288,7 @@ however, come at a price, i.e., increase design complexity and cost.
 ## Kits
 
 - [Aion FX ](https://aionfx.com/)
+- [Analog Is Not Dead](https://www.analogisnotdead.com/)
 - [B.Y.O.C. (Build Your Own Clone) Effects Kits](https://www.axeandyoushallreceive.com/brands/byoc-kits)
 - [CopperSound Pedals](https://www.coppersoundpedals.com/)
 - [ElectroSmash - Electronics for Audio Circuits](https://www.electrosmash.com/)
@@ -306,6 +307,7 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Articles
 
+- [Analog Is Not Dead: Circuit Analysis : the Boss BD2](https://www.analogisnotdead.com/article25/circuit-analysis-the-boss-bd2)
 - [Doctor Pedal - Pedal Effects Dissected](https://neatcircuits.com/doctor_pedal.htm)
 - [ElectroSmash - Big Muff Pi Analysis](https://www.electrosmash.com/big-muff-pi-analysis)
 - [ElectroSmash - Dallas Rangemaster Treble Booster Circuit Analysis](https://www.electrosmash.com/dallas-rangemaster)
@@ -316,8 +318,11 @@ however, come at a price, i.e., increase design complexity and cost.
 - [ElectroSmash - PT2399 Analysis](https://www.electrosmash.com/pt2399-analysis)
 - [ElectroSmash - Tube Screamer Circuit Analysis](https://www.electrosmash.com/tube-screamer-analysis)
 - [ElectroSmash - You Can Build the Perfect Germanium Fuzz](https://www.electrosmash.com/germanium-fuzz)
+- [wamplerpedals.com: How to design a basic overdrive pedal circuit](https://www.wamplerpedals.com/blog/latest-news/2020/05/how-to-design-a-basic-overdrive-pedal-circuit/)
 
 ## Videos
+
+- [Guitar Pedal Circuit Deep Dives](https://www.youtube.com/playlist?list=PLCzwfVTc1jWR8op4eNMrXzyGWwgaxlhs4)
 
 # Pedals
 
