@@ -305,16 +305,15 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Articles
 
-- https://neatcircuits.com/doctor_pedal.htm
-- https://www.electrosmash.com/big-muff-pi-analysis
-- https://www.electrosmash.com/dallas-rangemaster
-- https://www.electrosmash.com/germanium-fuzz
-- https://www.electrosmash.com/pt2399-analysis
-- https://www.electrosmash.com/klon-centaur-analysis
-- https://www.electrosmash.com/mxr-dyna-comp-analysis
-- https://www.electrosmash.com/fuzz-face
-- https://www.electrosmash.com/crybaby-gcb-95
-- https://www.electrosmash.com/tube-screamer-analysis
+- [Doctor Pedal - Pedal Effects Dissected](https://neatcircuits.com/doctor_pedal.htm)
+- [ElectroSmash - Big Muff Pi Analysis](https://www.electrosmash.com/big-muff-pi-analysis)
+- [ElectroSmash - Dallas Rangemaster Treble Booster Circuit Analysis](https://www.electrosmash.com/dallas-rangemaster)
+- [ElectroSmash - Dunlop Crybaby GCB-95 Circuit Analysis.](https://www.electrosmash.com/crybaby-gcb-95)
+- [ElectroSmash - Fuzz Face Analysis](https://www.electrosmash.com/fuzz-face)
+- [ElectroSmash - Klon Centaur Analysis](https://www.electrosmash.com/klon-centaur-analysis)
+- [ElectroSmash - MXR Dyna Comp Analysis](https://www.electrosmash.com/mxr-dyna-comp-analysis)
+- [ElectroSmash - Tube Screamer Circuit Analysis](https://www.electrosmash.com/tube-screamer-analysis)
+- [You Can Build the Perfect Germanium Fuzz](https://www.electrosmash.com/germanium-fuzz)
 
 ## Videos
 
