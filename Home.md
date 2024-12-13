@@ -332,6 +332,10 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/aionfx.com/prism`
 
+### B.Y.O.C. MOSFET boost
+
+- `design/byoc/mosfetboostinstructions.pdf
+
 ### Dallas Arbiter Rangemaster 
 
 - `design/aionfx.com/radian`
@@ -387,16 +391,16 @@ however, come at a price, i.e., increase design complexity and cost.
 ### BOSS CE-2 Chorus Ensemble
 
 - `design/aionfx.com/azure`
-- `design/byoc/analog-chorus`
+- `design/byoc/analogchorusinstructions.pdf`
 - `design/pedalpcb.com/cepheid`
 
 ### BOSS DC-2 Dimension Chorus
 
 - `design/aionfx.com/blueshift
 
-### BYOC Analog Chorus
+### B.Y.O.C. Analog Chorus
 
-- `design/byoc/lil-chorus`
+- `design/byoc/lilchorusinstructions.pdf`
 
 ### EHX Small Clone Chorus
 
@@ -414,13 +418,17 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Compressor
 
-### BYOC Optical Compressor
+### B.Y.O.C. Optical Compressor
 
-- `design/byoc/opti-comp`
+- `design/byoc/opticompinstructions.pdf`
 
 ### Convex Parallel Compressor
 
 - `design/aionfx.com/convex`
+
+### Dan Armstrong Orange Squeezer
+
+- `design/byoc/mimosajrinstructions.pdf`
 
 ### Diamond Compressor
 
@@ -441,7 +449,7 @@ The Wikipedia article, [MXR Dyna
 Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
 Dyna Comp compressor pedal.
 
-- `design/byoc/lil-comp`
+- `design/byoc/lilcompinstructions.pdf`
 - `design/guitar-electronics.eu/Dyna-Comp-ENG.pdf`
 
 ### Oceanid Optical Compressor
@@ -451,7 +459,7 @@ Dyna Comp compressor pedal.
 ### Ross/Dyna Comp
 
 - `design/aionfx.com/aurora`
-- `design/byoc/classic-compressor`
+- `design/byoc/classiccompressorinstructions.pdf`
 - `design/guitarpcb.com/morc`
 
 ## Delay
@@ -459,15 +467,16 @@ Dyna Comp compressor pedal.
 ### BOSS DM-2 Analog Delay
 
 - `design/aionfx.com/amethyst`
-- `design/byoc/analog-delay`
+- `design/byoc/analogdelayinstructions.pdf`
 
-### BYOC Delay
+### B.Y.O.C. Classic Delay
 
-- `design/byoc/classic-delay`
+- `design/byoc/classicdelayinstructions.pdf`
+- `design/byoc/classicdelayscheme.pdf`
 
-### BYOC Echo
+### B.Y.O.C. Echo
 
-- `design/byoc/lil-echo`
+- `design/byoc/lilechoinstructions.pdf`
 
 ### D'lay Delay
 
@@ -520,6 +529,10 @@ Dyna Comp compressor pedal.
 
 - `design/aionfx.com/argent`
 
+### B.Y.O.C. Lil Fuzz
+
+- `design/byoc/lilfuzzinstructions.pdf`
+
 ### Colorsound Tone Bender
 
 - `design/aionfx.com/zeta`
@@ -561,6 +574,14 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 
 - `design/aionfx.com/corvus`
 - `design/aionfx.com/halo`
+- `design/byoc/largebeavernycinstructions.pdf`
+- `design/byoc/largebeaverrussianinstructions.pdf`
+- `design/byoc/largebeavertriangleinstructions.pdf`
+- `design/byoc/lilbeaverinstructions.pdf`
+- `design/byoc/lilbeavernycinstructions.pdf`
+- `design/byoc/lilbeaveropampinstructions.pdf`
+- `design/byoc/lilbeaverramsinstructions.pdf`
+- `design/byoc/lilbeaverrussianinstructions.pdf`
 - `design/generalguitargadgets.com/bmp`
 - `design/generalguitargadgets.com/opamp-bmp`
 - `design/guitar-electronics.eu/Big-Muff-ENG.pdf`
@@ -587,6 +608,10 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 The JHS Muffuletta integrates six different variations of the Big Muff circuit
 into a single effects pedal. The Blues Box should utilize a similar approach to
 maximize the fuzz variations available to the Blues guitarist.
+
+### Maestro MFZ-1
+
+- `design/byoc/lilblackkeyinstructions.pdf`
 
 ### Mosrite Fuzzrite
 
@@ -644,7 +669,7 @@ Tone](https://wahwah.fandom.com/wiki/King_of_Tone), /provides background
 material on the King of Tone.
 
 - `design/aionfx.com/theseus`
-- `design/byoc/royal-flush`
+- `design/byoc/royalflushinstructions.pdf`
 - `design/guitar-electronics.eu/King-Of-Tone-ENG.pdf`
 - `design/pedalpcb.com/paragon`
 
@@ -654,7 +679,7 @@ For background material on the BOSS BD-2 Blues Driver, consult the Fandom
 article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
 
 - `design/aionfx.com/sapphire`
-- `design/byoc/blue-overdrive`
+- `design/byoc/blueoverdriveinstructions.pdf`
 - `design/guitar-electronics.eu/Crunch-Box-ENG.pdf`
 - `design/pedalpcb.com/cobalt`
 - `design/musikding.de/bloozehound`
@@ -696,8 +721,9 @@ classic tube screamer pedal.
 #### Ibanez TS-808
 
 - `design/aionfx.com/stratosphere`
-- `design/byoc/classic-overdrive`
-- `design/byoc/modified-overdrive`
+- `design/byoc/classicoverdriveinstructions.pdf`
+- `design/byoc/classicodschematic.pdf`
+- `design/byoc/mododinstructions.pdf`
 - `design/generalguitargadgets.com/its8`
 - `design/guitar-electronics.eu/Tube-Screamer-ENG.pdf`
 - `design/pedalpcb.com/lgsm`
@@ -741,8 +767,9 @@ provides useful background on the seemingly mythical Klon Centaur overdrive
 pedal.
 
 - `design/aionfx.com/refractor`
-- `design/byoc/green-pony~
-- `design/byoc/silver-pony~
+- `design/byoc/silverponyinstructions.pdf`
+- `design/byoc/silverponyschematic.pdf`
+- `design/byoc/silverpony2instructions.pdf`
 - `design/generalguitargadgets.com/kc`
 - `design/guitar-electronics.eu/klon-centaur-ENG.pdf`
 - `design/guitarpcb.com/mkc`
@@ -759,8 +786,9 @@ his video, [What Is A Blues Breaker Guitar
 Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/aionfx.com/cerulean`
-- `design/byoc/british-blues-overdrive`
-- `design/byoc/lilbreaker
+- `design/byoc/bbodinstructions.pdf`
+- `design/byoc/britishbluesschematic.pdf`
+- `design/byoc/lilbreakerinstructions.pdf`
 - `design/generalguitargadgets.com/mbb`
 - `design/guitar-electronics.eu/BB-Preamp-ENG.pdf`
 - `design/guitarpcb.com/blues-buster`
@@ -785,9 +813,9 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 ### BOSS RV-2
 
 
-### BYOC Lil Reverb
+### B.Y.O.C. Lil Reverb
 
-- `design/byoc/lil-reverb`
+- `design/byoc/lilreverbinstructions1_0.pdf`
 
 ### D-Verb Digital Reverb
 
@@ -814,10 +842,14 @@ digital rotary effect.
 
 ## Tremolo
 
+### Brown Face Harmonic Tremolo
+
+- `design/byoc/brownfacetremoloinstructions.pdf`
+
 ### EA Tremolo
 
-- `design/byoc/tremolo`
-- `design/byoc/tremolito`
+- `design/byoc/treminstructions.pdf`
+- `design/byoc/tremolitoinstructions.pdf`
 - `design/generalguitargadgets.com/eat`
 - `design/guitarpcb.com/ea-tremolo`
 
@@ -867,6 +899,10 @@ The project page for this pedal is located
 ### Way Huge Blue Hippo
 
 ## Wah-Wah
+
+### B.Y.O.C. Drop-in Wah
+
+- `design/byoc/wahinstructions.pdf`
 
 ### Dunlop Cry Baby
 
