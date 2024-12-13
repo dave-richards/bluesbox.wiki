@@ -328,15 +328,23 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Boost
 
+### BOSS FA-1
+
+- `design/aionfx.com/prism`
+
 ### Dallas Arbiter Rangemaster 
 
 - `design/aionfx.com/radian`
 - `design/effectpedalkits.com/rangemaster-treble-booster`
 - `design/generalguitargadgets.com/geb`
 
-### Electro Harmonix Screaming Bird
+### EHX Screaming Bird
 
 - `design/guitar-electronics.eu/Screaming-Bird-ENG.pdf`
+
+### Keeley Katana
+
+- `design/aionfx.com/muramasa`
 
 ### MXR MicroAmp
 
@@ -344,17 +352,20 @@ however, come at a price, i.e., increase design complexity and cost.
 - `design/guitar-electronics.eu/MC401-ENG.pdf`
 - `design/pedalpcb.com/meb`
 
-### Xotic EP Booster 
-
-- `design/aionfx.com/ephemeris`
-- `design/guitar-electronics.eu/EP-BOOSTER-ENG.pdf`
-
 ### Xotic AC/RC Booster
 
 - `design/aionfx.com/malacandra`
 - `design/guitar-electronics.eu/aC-BOOSTER-ENG.pdf
 - `design/guitar-electronics.eu/RC-BOOSTER-ENG.pdf
 
+### Xotic EP Booster 
+
+- `design/aionfx.com/ephemeris`
+- `design/guitar-electronics.eu/EP-BOOSTER-ENG.pdf`
+
+### Xotic Super Clean & Super Sweet
+
+- `design/aionfx.com/xanthus`
 
 ## Buffer
 
@@ -373,17 +384,23 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Chorus
 
-### BOSS CE-2
+### BOSS CE-2 Chorus Ensemble
 
 - `design/aionfx.com/azure`
 - `design/byoc/analog-chorus`
 - `design/pedalpcb.com/cepheid`
 
+### BOSS DC-2 Dimension Chorus
+
+- `design/aionfx.com/blueshift
+
 ### BYOC Analog Chorus
 
 - `design/byoc/lil-chorus`
 
-### Electro-Harmonix Small Clone Analog Chorus
+### EHX Small Clone Chorus
+
+- `design/aionfx.com/lithium`
 
 - `design/guitar-electronics.eu/small-clone-chorus-ENG.pdf`
 
@@ -401,8 +418,21 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/byoc/opti-comp`
 
+### Convex Parallel Compressor
+
+- `design/aionfx.com/convex`
+
+### Diamond Compressor
+
+- `design/aionfx.com/quartz`
+
+### Flatline Compressor
+
+- `design/aionfx.com/proxima`
+
 ### Keeley Compressor
 
+- `design/aionfx.com/aurora-deluxe`
 - `design/pcbguitarmania.com/keepressor`
 
 ### MXR Dyna Comp
@@ -414,7 +444,11 @@ Dyna Comp compressor pedal.
 - `design/byoc/lil-comp`
 - `design/guitar-electronics.eu/Dyna-Comp-ENG.pdf`
 
-### Ross Dyna Comp
+### Oceanid Optical Compressor
+
+- `design/aionfx.com/oceanid`
+
+### Ross/Dyna Comp
 
 - `design/aionfx.com/aurora`
 - `design/byoc/classic-compressor`
@@ -470,8 +504,38 @@ Dyna Comp compressor pedal.
 
 - `design\guitar-electronics\69-FUZZ-ENG.pdf`
 
+### Amptweaker Tight Fuzz
+
+- `design/aionfx.com/cinder`
+
+### Astrotone Silicon Fuzz
+
+- `design/aionfx.com/astra`
+
+### Blackout Musket Fuzz
+
+- `design/aionfx.com/zelus`
+
+### BOSS FZ-3 Silicon Fuzz
+
+- `design/aionfx.com/argent`
+
+### Colorsound Tone Bender
+
+- `design/aionfx.com/zeta`
+
+### Cornish NG-3 Silicon Fuzz
+
+- `design/aionfx.com/nysiad`
+
+### Cornish P-1 Fuzz
+
+- `design/aionfx.com/halo-deluxe`
+
 ### Dallas-Arbiter Fuzz Face
 
+- `design/aionfx.com/epsilon`
+- `design/aionfx.com/proteus`
 - `design/aionfx.com/solaris`
 
 ### Dunlop Fuzz Face
@@ -486,7 +550,7 @@ provides background material on the Fuzz Face.
 
 ### EarthQuaker Devices Hoof
 
-### Electro-Harmonix Big Muff
+### EHX Big Muff Pi
 
 Loick Jouaud, provides us with [The history of the big muff over
 time](https://anasounds.com/big-muff-history/).
@@ -497,11 +561,26 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 
 - `design/aionfx.com/corvus`
 - `design/aionfx.com/halo`
-- `design/aionfx.com/halo-deluxe`
 - `design/generalguitargadgets.com/bmp`
 - `design/generalguitargadgets.com/opamp-bmp`
 - `design/guitar-electronics.eu/Big-Muff-ENG.pdf`
 - `design/guitarpcb.com/bmp-opamp`
+
+### ETI Fuzztone
+
+- `design/aionfx.com/atom`
+
+### fOXX Tone Machine
+
+- `design/aionfx.com/vulcan`
+
+### Hot Silicon Tone Bender
+
+- `design/aionfx.com/zircon`
+
+### Hypercube Fuzz / Distortion
+
+- `design/aionfx.com/hypercube`
 
 ### JHS Muffuletta
 
@@ -509,11 +588,27 @@ The JHS Muffuletta integrates six different variations of the Big Muff circuit
 into a single effects pedal. The Blues Box should utilize a similar approach to
 maximize the fuzz variations available to the Blues guitarist.
 
+### Mosrite Fuzzrite
+
+- `design/aionfx.com/orpheus`
+
 ### Sola Sound Tone Bender 
 
 The Wikipedia article, [Tone
 Bender](https://en.wikipedia.org/wiki/Tone_Bender), introduces the Tone Bender
 Fuzz pedal.
+
+### Tone Bender Mk. II Germanium Fuzz
+
+- `design/aionfx.com/deimos`
+
+### Tone Bender Mk. III Germanium Fuzz
+
+- `design/aionfx.com/phobos`
+
+### Torus Lo-Fi Fuzz / Mid-Fi Demo Tape Fuzz
+
+- `design/aionfx.com/torus`
 
 ### Way Huge Swollen Pickle
 
@@ -598,7 +693,7 @@ The Wikipedia article, [Ibanez Tube
 Screamer](https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer), introduces the
 classic tube screamer pedal.
 
-#### TS-808
+#### Ibanez TS-808
 
 - `design/aionfx.com/stratosphere`
 - `design/byoc/classic-overdrive`
@@ -607,12 +702,16 @@ classic tube screamer pedal.
 - `design/guitar-electronics.eu/Tube-Screamer-ENG.pdf`
 - `design/pedalpcb.com/lgsm`
 
-#### TS-9
+### Ibanez TSV808
+
+- `design/aionfx.com/velorum`
+
+#### Ibanez TS-9
 
 - `design/aionfx.com/stratus`
 
 
-#### TS-10
+#### Ibanez TS-10
 
 #### JHS Bonsai
 
@@ -625,6 +724,10 @@ The JHS Bonsai integrates nine different "tube screamer"-like circuits into a
 single effects pedal. The Blues Box should use a similar approach to combine
 the collective knowledge of the three different Ibanez circuits and the
 well-established modifications to them.
+
+### Runoffgroove UBE Screamer
+
+- `design/aionfx.com/ube-screamer`
 
 ### Klon Centaur
 
@@ -645,7 +748,7 @@ pedal.
 - `design/guitarpcb.com/mkc`
 - `design/pedalpcb.com/kliche`
 
-### Marshall BB-1 Bluesbreaker
+### Marshall Bluesbreaker
 
 For an introduction to the  history of the Marshall Bluesbreaker pedal, consult
 the Pedaltown article, [The Story of the Marshall Blues Breaker
@@ -746,7 +849,7 @@ digital rotary effect.
 
 ### JHS Unicorn
 
-### Runoffgroove Tri-Vibe
+### Runoffgroove Tri-Vibe Vibrato/Phaser
 
 The project page for this pedal is located
 [here](https://www.runoffgroove.com/tri-vibe.html).
