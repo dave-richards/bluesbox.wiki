@@ -346,6 +346,10 @@ however, come at a price, i.e., increase design complexity and cost.
 - `design/effectpedalkits.com/rangemaster-treble-booster-kit-building-manual.pdf`
 - `design/generalguitargadgets.com/geb`
 
+### EHX LPB-1 Linear Power Booster
+
+- `design/guitar-electronics.eu/EHX-LPB-1-ENG.pdf`
+
 ### EHX Screaming Bird
 
 - `design/guitar-electronics.eu/Screaming-Bird-ENG.pdf`
@@ -354,7 +358,7 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/aionfx.com/muramasa`
 
-### MXR MicroAmp
+### MXR CAE MicroAmp
 
 - `design/generalguitargadgets.com/mamp`
 - `design/guitar-electronics.eu/MC401-ENG.pdf`
@@ -414,7 +418,6 @@ however, come at a price, i.e., increase design complexity and cost.
 ### EHX Small Clone Chorus
 
 - `design/aionfx.com/lithium`
-
 - `design/guitar-electronics.eu/small-clone-chorus-ENG.pdf`
 
 ### Mini-Me Chorus 
@@ -589,8 +592,6 @@ provides background material on the Fuzz Face.
 - `design/effectpedalkits.com/master-of-fuzz-kit-building-manual.pdf`
 - `design/guitar-electronics.eu/Fuzz-Face-ENG.pdf`
 
-### EarthQuaker Devices Hoof
-
 ### EHX Big Muff Pi
 
 Loick Jouaud, provides us with [The history of the big muff over
@@ -691,6 +692,7 @@ Fuzz pedal.
 ### TycoBrahe Octavia Fuzz
 
 - `design/effectpedalkits.com/bricotahe-octave-kit-building-manual.pdf`
+- `design/guitar-electronics.eu/Octavia-ENG.pdf`
 
 ### Way Huge Swollen Pickle
 
@@ -918,6 +920,10 @@ digital rotary effect.
 ### EHX Pulsar Tremolo
 
 - `design/effectpedalkits.com/pulsar-tremolo-kit-building-manual.pdf`
+
+## Heartthrob Tremolo
+
+- `design/guitar-electronics.eu/Heartthrob-tremolo-ENG.pdf`
 
 ### NostalgiTone 60s Tremolo
 
