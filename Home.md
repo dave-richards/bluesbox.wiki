@@ -328,6 +328,10 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Boost
 
+### Black Hawk Booster 
+
+- `design/effectpedalkits.com/black-hawk-booster-kit-building-manual.pdf`
+
 ### BOSS FA-1
 
 - `design/aionfx.com/prism`
@@ -339,7 +343,7 @@ however, come at a price, i.e., increase design complexity and cost.
 ### Dallas Arbiter Rangemaster 
 
 - `design/aionfx.com/radian`
-- `design/effectpedalkits.com/rangemaster-treble-booster`
+- `design/effectpedalkits.com/rangemaster-treble-booster-kit-building-manual.pdf`
 - `design/generalguitargadgets.com/geb`
 
 ### EHX Screaming Bird
@@ -355,6 +359,10 @@ however, come at a price, i.e., increase design complexity and cost.
 - `design/generalguitargadgets.com/mamp`
 - `design/guitar-electronics.eu/MC401-ENG.pdf`
 - `design/pedalpcb.com/meb`
+
+### Samurai Clean Booster
+
+- `design/effectpedalkits.com/samurai-booster-kit-building-manual.pdf`
 
 ### Xotic AC/RC Booster
 
@@ -380,11 +388,12 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ### JFET Buffer
 
+- `design/effectpedalkits.com/jfet-buffer-kit-building-manual.pdf`
 - `design/pedalpcb.com/buffer`
 
-### Op Amp Buffer
+### OpAmp Buffer
 
-- `design/effectpedalkits.com/opamp-buffer>
+- `design/effectpedalkits.com/opamp-buffer-kit-building-manual.pdf`
 
 ## Chorus
 
@@ -429,6 +438,7 @@ however, come at a price, i.e., increase design complexity and cost.
 ### Dan Armstrong Orange Squeezer
 
 - `design/byoc/mimosajrinstructions.pdf`
+- `design/effectpedalkits.com/orange-juicer-compressor-kit-building-manual.pdf`
 
 ### Diamond Compressor
 
@@ -462,6 +472,14 @@ Dyna Comp compressor pedal.
 - `design/byoc/classiccompressorinstructions.pdf`
 - `design/guitarpcb.com/morc`
 
+### Simple Compressor
+
+- `design/effectpedalkits.com/simple-compressor-kit-building-manual.pdf`
+
+### Valvewizard Engineer Thumb Compressor,
+
+- `design/effectpedalkits.com/supreme-compressor-kit-building-manual.pdf`
+
 ## Delay
 
 ### BOSS DM-2 Analog Delay
@@ -482,6 +500,10 @@ Dyna Comp compressor pedal.
 
 - `design/guitarpcb.com/d'lay`
 
+### Echobender Machine
+
+- `design/effectpedalkits.com/echobender-machine-kit-building-manual.pdf`
+
 ### Ibanez EM-5 EchoMachine
 
 - `design/aionfx.com/elysium`
@@ -489,8 +511,13 @@ Dyna Comp compressor pedal.
 ### Mad Professor Deep Blue Delay
 
 - `design/aionfx.com/vector`
+- `design/effectpedalkits.com/echo-delay-kit-building-manual.pdf`
 - `design/guitar-electronics.eu/Deep-Blue-Delay-ENG.pdf`
 - `design/pedalpcb.com/seabeddelay`
+
+### Ping Pong Delay
+
+- `design/effectpedalkits.com/ping-pong-delay-kit-building-manual.pdf`
 
 ### PT-80 Digital Delay
 
@@ -559,6 +586,7 @@ provides background material on the Fuzz Face.
 The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
 provides background material on the Fuzz Face.
 
+- `design/effectpedalkits.com/master-of-fuzz-kit-building-manual.pdf`
 - `design/guitar-electronics.eu/Fuzz-Face-ENG.pdf`
 
 ### EarthQuaker Devices Hoof
@@ -591,9 +619,18 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 
 - `design/aionfx.com/atom`
 
-### fOXX Tone Machine
+### FOXX Tone Machine
 
 - `design/aionfx.com/vulcan`
+- `design/effectpedalkits.com/foxx-tone-machine-fuzz-kit-building-manual.pdf`
+
+### Furry Elephant Fuzz
+
+- `design/effectpedalkits.com/furry-elephant-kit-building-manual.pdf`
+
+### Fuzz Machine
+
+- `design/effectpedalkits.com/fuzz-machine-kit-building-manual.pdf`
 
 ### Hot Silicon Tone Bender
 
@@ -613,9 +650,25 @@ maximize the fuzz variations available to the Blues guitarist.
 
 - `design/byoc/lilblackkeyinstructions.pdf`
 
+### Moon Fuzz
+
+- `design/effectpedalkits.com/moon-fuzz-kit-building-manual.pdf`
+
 ### Mosrite Fuzzrite
 
 - `design/aionfx.com/orpheus`
+
+### MXR Blue Box Fuzz
+
+- `design/effectpedalkits.com/blue-box-fuzz-kit-building-manual.pdf`
+
+### Roger Mayer Axis Fuzz
+
+- `design/effectpedalkits.com/axis-fuzz-kit-building-manual.pdf`
+
+### Sam Ash Fuzz
+
+- `design/effectpedalkits.com/astrotone-fuzz-kit-building-manual.pdf`
 
 ### Sola Sound Tone Bender 
 
@@ -634,6 +687,10 @@ Fuzz pedal.
 ### Torus Lo-Fi Fuzz / Mid-Fi Demo Tape Fuzz
 
 - `design/aionfx.com/torus`
+
+### TycoBrahe Octavia Fuzz
+
+- `design/effectpedalkits.com/bricotahe-octave-kit-building-manual.pdf`
 
 ### Way Huge Swollen Pickle
 
@@ -731,6 +788,10 @@ classic tube screamer pedal.
 ### Ibanez TSV808
 
 - `design/aionfx.com/velorum`
+
+### Ube Screamer Overdrive
+
+- `design/effectpedalkits.com/ube-screamer-overdrive-deluxe-kit-building-manual.pdf`
 
 #### Ibanez TS-9
 
@@ -850,8 +911,13 @@ digital rotary effect.
 
 - `design/byoc/treminstructions.pdf`
 - `design/byoc/tremolitoinstructions.pdf`
+- `design/effectpedalkits.com/ea-tremolo-kit-building-manual.pdf`
 - `design/generalguitargadgets.com/eat`
 - `design/guitarpcb.com/ea-tremolo`
+
+### EHX Pulsar Tremolo
+
+- `design/effectpedalkits.com/pulsar-tremolo-kit-building-manual.pdf`
 
 ### NostalgiTone 60s Tremolo
 
