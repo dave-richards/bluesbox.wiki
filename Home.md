@@ -328,13 +328,21 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Boost
 
-### Black Hawk Booster 
+### Alembic Stratoblaster Booster
 
+- `design/generalguitargadgets.com/sbb`
+
+### Black Hawk Booster
+	
 - `design/effectpedalkits.com/black-hawk-booster-kit-building-manual.pdf`
 
 ### BOSS FA-1
 
 - `design/aionfx.com/prism`
+
+### Brian May Treble Booster
+
+- `design/generalguitargadgets.com/geb_may`
 
 ### B.Y.O.C. MOSFET boost
 
@@ -343,12 +351,20 @@ however, come at a price, i.e., increase design complexity and cost.
 ### Dallas Arbiter Rangemaster 
 
 - `design/aionfx.com/radian`
-- `design/effectpedalkits.com/rangemaster-treble-booster-kit-building-manual.pdf`
-- `design/generalguitargadgets.com/geb`
+- `design/effectpedalkits.com/rangemaster-treble-booster`
+- `design/generalguitargadgets.com/geb_rm`
 
-### EHX LPB-1 Linear Power Booster
+### Dan Armstrong Red Ranger
 
-- `design/guitar-electronics.eu/EHX-LPB-1-ENG.pdf`
+- `design/generalguitargadgets.com/rgr`
+
+### Dual Booster
+
+- `design/generalguitargadgets.com/dual_bst`
+
+### EHX LPB2
+
+- `design/generalguitargadgets.com/cb1`
 
 ### EHX Screaming Bird
 
@@ -358,15 +374,23 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/aionfx.com/muramasa`
 
-### MXR CAE MicroAmp
+### MXR MicroAmp
 
 - `design/generalguitargadgets.com/mamp`
 - `design/guitar-electronics.eu/MC401-ENG.pdf`
 - `design/pedalpcb.com/meb`
 
-### Samurai Clean Booster
+### Orange (& Apollo) Tone Booster
 
-- `design/effectpedalkits.com/samurai-booster-kit-building-manual.pdf`
+- `design/generalguitargadgets.com/geb_orange`
+
+### Pad Down Box
+
+- `design/generalguitargadgets.com/paddownbox`
+
+### Vox Treble Booster
+
+- `design/generalguitargadgets.com/geb_vox_tb`
 
 ### Xotic AC/RC Booster
 
@@ -385,19 +409,23 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Buffer
 
-### IC Buffer
+#### BJT Buffer
+
+- `design/generalguitargadgets.com/buffer-bjt`
+
+### Integrated Circuit Buffer
 
 - `design/generalguitargadgets.com/ic-buffer`
 - `design/generalguitargadgets.com/dual-ic-buffer`
 
-### JFET Buffer
+#### JFET Buffer
 
-- `design/effectpedalkits.com/jfet-buffer-kit-building-manual.pdf`
+- `design/generalguitargadgets.com/-buffer-jfet`
 - `design/pedalpcb.com/buffer`
 
-### OpAmp Buffer
+#### Op Amp Buffer
 
-- `design/effectpedalkits.com/opamp-buffer-kit-building-manual.pdf`
+- `design/effectpedalkits.com/opamp-buffer>
 
 ## Chorus
 
@@ -418,6 +446,7 @@ however, come at a price, i.e., increase design complexity and cost.
 ### EHX Small Clone Chorus
 
 - `design/aionfx.com/lithium`
+
 - `design/guitar-electronics.eu/small-clone-chorus-ENG.pdf`
 
 ### Mini-Me Chorus 
@@ -441,15 +470,23 @@ however, come at a price, i.e., increase design complexity and cost.
 ### Dan Armstrong Orange Squeezer
 
 - `design/byoc/mimosajrinstructions.pdf`
-- `design/effectpedalkits.com/orange-juicer-compressor-kit-building-manual.pdf`
+- `design/generalguitargadgets.com/osc`
 
 ### Diamond Compressor
 
 - `design/aionfx.com/quartz`
 
+### DOD 280A
+
+- `design/generalguitargadgets.com/dod280a`
+
 ### Flatline Compressor
 
 - `design/aionfx.com/proxima`
+
+### Ibanez CP10
+
+- `design/generalguitargadgets.com/ibpcp10`
 
 ### Keeley Compressor
 
@@ -463,6 +500,7 @@ Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
 Dyna Comp compressor pedal.
 
 - `design/byoc/lilcompinstructions.pdf`
+- `design/generalguitargadgets.com/dnr_dc`
 - `design/guitar-electronics.eu/Dyna-Comp-ENG.pdf`
 
 ### Oceanid Optical Compressor
@@ -473,15 +511,8 @@ Dyna Comp compressor pedal.
 
 - `design/aionfx.com/aurora`
 - `design/byoc/classiccompressorinstructions.pdf`
+- `design/generalguitargadgets.com/dnr_ross`
 - `design/guitarpcb.com/morc`
-
-### Simple Compressor
-
-- `design/effectpedalkits.com/simple-compressor-kit-building-manual.pdf`
-
-### Valvewizard Engineer Thumb Compressor,
-
-- `design/effectpedalkits.com/supreme-compressor-kit-building-manual.pdf`
 
 ## Delay
 
@@ -503,10 +534,6 @@ Dyna Comp compressor pedal.
 
 - `design/guitarpcb.com/d'lay`
 
-### Echobender Machine
-
-- `design/effectpedalkits.com/echobender-machine-kit-building-manual.pdf`
-
 ### Ibanez EM-5 EchoMachine
 
 - `design/aionfx.com/elysium`
@@ -514,18 +541,17 @@ Dyna Comp compressor pedal.
 ### Mad Professor Deep Blue Delay
 
 - `design/aionfx.com/vector`
-- `design/effectpedalkits.com/echo-delay-kit-building-manual.pdf`
 - `design/guitar-electronics.eu/Deep-Blue-Delay-ENG.pdf`
 - `design/pedalpcb.com/seabeddelay`
-
-### Ping Pong Delay
-
-- `design/effectpedalkits.com/ping-pong-delay-kit-building-manual.pdf`
 
 ### PT-80 Digital Delay
 
 - `design/generalguitargadgets.com/pt-80`
 - `design/guitar-electronics.eu/delay-PT80-plus-ENG.pdf`
+
+### SHecho
+
+- `design/generalguitargadgets.com/ggg_shecho.pdf`
 
 ## EQ
 
@@ -551,6 +577,10 @@ Dyna Comp compressor pedal.
 
 - `design/aionfx.com/astra`
 
+### Big Cheese
+
+- `design/generalguitargadgets.com/geo_great_cheddar_v6.pdf`
+
 ### Blackout Musket Fuzz
 
 - `design/aionfx.com/zelus`
@@ -567,6 +597,22 @@ Dyna Comp compressor pedal.
 
 - `design/aionfx.com/zeta`
 
+### ColorSound ToneBender (Mark II Professional)
+
+- `design/generalguitargadgets.com/tb_m2p`
+
+### ColorSound ToneBenders (3-knob)
+
+- `design/generalguitargadgets.com/tb3`
+
+### ColorSound Jumbo ToneBender
+
+- `design/generalguitargadgets.com/tb_jumbo`
+
+### ColorSound Supa Tone Bender
+
+- `design/generalguitargadgets.com/tb_supa`
+
 ### Cornish NG-3 Silicon Fuzz
 
 - `design/aionfx.com/nysiad`
@@ -580,6 +626,7 @@ Dyna Comp compressor pedal.
 - `design/aionfx.com/epsilon`
 - `design/aionfx.com/proteus`
 - `design/aionfx.com/solaris`
+- `design/generalguitargadgets.com/ff5`
 
 ### Dunlop Fuzz Face
 
@@ -589,8 +636,9 @@ provides background material on the Fuzz Face.
 The Fandom article, [Fuzz Face](https://wahwah.fandom.com/wiki/Fuzz_Face),
 provides background material on the Fuzz Face.
 
-- `design/effectpedalkits.com/master-of-fuzz-kit-building-manual.pdf`
 - `design/guitar-electronics.eu/Fuzz-Face-ENG.pdf`
+
+### EarthQuaker Devices Hoof
 
 ### EHX Big Muff Pi
 
@@ -616,22 +664,26 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 - `design/guitar-electronics.eu/Big-Muff-ENG.pdf`
 - `design/guitarpcb.com/bmp-opamp`
 
+### EHX Muff Fuzz
+
+- `design/generalguitargadgets.com/muff`
+
 ### ETI Fuzztone
 
 - `design/aionfx.com/atom`
 
-### FOXX Tone Machine
+### fOXX Tone Machine
 
 - `design/aionfx.com/vulcan`
-- `design/effectpedalkits.com/foxx-tone-machine-fuzz-kit-building-manual.pdf`
+- `design/generalguitargadgets.com/ftm`
 
-### Furry Elephant Fuzz
+### Gretch Controfuzz
 
-- `design/effectpedalkits.com/furry-elephant-kit-building-manual.pdf`
+- `design/generalguitargadgets.com/ggg_controfuzz.pdf`
 
-### Fuzz Machine
+### Hornet
 
-- `design/effectpedalkits.com/fuzz-machine-kit-building-manual.pdf`
+- `design/generalguitargadgets.com/hornet`
 
 ### Hot Silicon Tone Bender
 
@@ -647,35 +699,45 @@ The JHS Muffuletta integrates six different variations of the Big Muff circuit
 into a single effects pedal. The Blues Box should utilize a similar approach to
 maximize the fuzz variations available to the Blues guitarist.
 
+### Jordan Bosstone
+
+- `design/generalguitargadgets.com/jbt`
+
+### Lava Rim 2
+
+- `design/generalguitargadgets.com/muff_lr`
+
 ### Maestro MFZ-1
 
 - `design/byoc/lilblackkeyinstructions.pdf`
-
-### Moon Fuzz
-
-- `design/effectpedalkits.com/moon-fuzz-kit-building-manual.pdf`
+- `design/generalguitargadgets.com/fz1s`
 
 ### Mosrite Fuzzrite
 
 - `design/aionfx.com/orpheus`
+- `design/generalgadgets.com/secf_mrfr`
 
-### MXR Blue Box Fuzz
+### Rocket
 
-- `design/effectpedalkits.com/blue-box-fuzz-kit-building-manual.pdf`
+- `design/generalgadgets.com/rocket`
 
-### Roger Mayer Axis Fuzz
+### Shin Ei Companion Fuzz
 
-- `design/effectpedalkits.com/axis-fuzz-kit-building-manual.pdf`
-
-### Sam Ash Fuzz
-
-- `design/effectpedalkits.com/astrotone-fuzz-kit-building-manual.pdf`
+- `design/generalgadgets.com/secf_sc`
 
 ### Sola Sound Tone Bender 
 
 The Wikipedia article, [Tone
 Bender](https://en.wikipedia.org/wiki/Tone_Bender), introduces the Tone Bender
 Fuzz pedal.
+
+### Tycho* Octave
+
+- `design/generalgadgets.com/toct`
+
+### Univox Super Fuzz
+
+- `design/generalgadgets.com/superfuzz`
 
 ### Tone Bender Mk. II Germanium Fuzz
 
@@ -688,11 +750,6 @@ Fuzz pedal.
 ### Torus Lo-Fi Fuzz / Mid-Fi Demo Tape Fuzz
 
 - `design/aionfx.com/torus`
-
-### TycoBrahe Octavia Fuzz
-
-- `design/effectpedalkits.com/bricotahe-octave-kit-building-manual.pdf`
-- `design/guitar-electronics.eu/Octavia-ENG.pdf`
 
 ### Way Huge Swollen Pickle
 
@@ -791,10 +848,6 @@ classic tube screamer pedal.
 
 - `design/aionfx.com/velorum`
 
-### Ube Screamer Overdrive
-
-- `design/effectpedalkits.com/ube-screamer-overdrive-deluxe-kit-building-manual.pdf`
-
 #### Ibanez TS-9
 
 - `design/aionfx.com/stratus`
@@ -880,7 +933,7 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/byoc/lilreverbinstructions1_0.pdf`
 
-### D-Verb Digital Reverb
+### Digital Reverb
 
 - `design/generalguitargadgets.com/d-verb`
 
@@ -892,16 +945,16 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/pedalpcb.com/sproing`
 
+### Stage Center Reverb
+
+- `design/generalguitargadgets.com/sc_verb`
+
 ## Rotary
 
-I have been unable to discover any rotary designs in the DIY stomp box sphere.
-Forums indicate that rotary pedals are complex circuits to design. Moreover,
-other effect types can be used to simulate a rotary effect to various degrees
-of ssatisfaction, e.g. chorus, tremolo, uni-vibe, etc.  The forums also note
-that digital rotary designs may actually be a better approach. Even so, I was
-unable to find a digital rotary design. If the Blues Box does include a rotary
-effect, we may need to invest in a new design and/or to trace out an existing
-digital rotary effect.
+### Weslie Modulator
+
+- `design/generalguitargadgets.com/weslie`
+
 
 ## Tremolo
 
@@ -909,21 +962,16 @@ digital rotary effect.
 
 - `design/byoc/brownfacetremoloinstructions.pdf`
 
+### Craig Anderton Tremolo
+
+- `design/generalguitargadgets.com/catrem`
+
 ### EA Tremolo
 
 - `design/byoc/treminstructions.pdf`
 - `design/byoc/tremolitoinstructions.pdf`
-- `design/effectpedalkits.com/ea-tremolo-kit-building-manual.pdf`
 - `design/generalguitargadgets.com/eat`
 - `design/guitarpcb.com/ea-tremolo`
-
-### EHX Pulsar Tremolo
-
-- `design/effectpedalkits.com/pulsar-tremolo-kit-building-manual.pdf`
-
-## Heartthrob Tremolo
-
-- `design/guitar-electronics.eu/Heartthrob-tremolo-ENG.pdf`
 
 ### NostalgiTone 60s Tremolo
 
@@ -978,9 +1026,39 @@ The project page for this pedal is located
 
 ### Dunlop Cry Baby
 
+### Inductor Wah
+
+- `design/generalguitargadgets.com/wah`
+
 ### VOX V847A
 
 - `design/generalguitargadgets.com/vox-847`
+
+# Utility Circuits
+
+## A/B Switch Box
+
+- `design/generalguitargadgets.com/sw_ab`
+
+## A/B/Y Switch Box
+
+- `design/generalguitargadgets.com/sw_aby`
+
+## Single Effects Loop Switch Box
+
+- `design/generalguitargadgets.com/sw_loop`
+
+## Dual Effects Loop Switch Boxes
+
+- `design/generalguitargadgets.com/sw_loop2`
+
+## Effects Order Switcher
+
+- `design/generalguitargadgets.com/sw_ordertl`
+
+## TransLocator
+
+- `design/generalguitargadgets.com/sw_tloc`
 
 # Credits
 
