@@ -339,6 +339,8 @@ however, come at a price, i.e., increase design complexity and cost.
 ### BOSS FA-1
 
 - `design/aionfx.com/prism`
+- `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/BOSS FA1.png`
+
 
 ### Brian May Treble Booster
 
@@ -453,6 +455,7 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/aionfx.com/azure`
 - `design/byoc/analogchorusinstructions.pdf`
+- `design/experimentalistsanonymous.com/Chorus/BOSS CE-2.pdf`
 - `design/pedalpcb.com/cepheid`
 
 ### BOSS DC-2 Dimension Chorus
@@ -541,10 +544,15 @@ Dyna Comp compressor pedal.
 
 ## Delay
 
+### BOSS DD-2 Digital Delay
+
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/BOSS DD-2.png`
+
 ### BOSS DM-2 Analog Delay
 
 - `design/aionfx.com/amethyst`
 - `design/byoc/analogdelayinstructions.pdf`
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/BOSS DM-2.jpg`
 
 ### B.Y.O.C. Classic Delay
 
@@ -586,6 +594,7 @@ Dyna Comp compressor pedal.
 
 ### BOSS GE-7 Graphic EQ
 
+- `design/experimentalistsanonymous.com/Tone Control and EQs/BOSS GE-7.pdf`
 - `design/guitar-electronics.eu/GE-7-graphic-equalizer-ENG.pdf`
 
 ## Fuzz
@@ -596,7 +605,7 @@ Dyna Comp compressor pedal.
 
 ### 69 FUZZ SILICON
 
-- `design\guitar-electronics\69-FUZZ-ENG.pdf`
+- `design/guitar-electronics/69-FUZZ-ENG.pdf`
 
 ### American Fuzz
 
@@ -863,6 +872,7 @@ article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
 
 - `design/aionfx.com/sapphire`
 - `design/byoc/blueoverdriveinstructions.pdf`
+- `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/BOSS BD-2.gif`
 - `design/guitar-electronics.eu/Crunch-Box-ENG.pdf`
 - `design/pedalpcb.com/cobalt`
 - `design/musikding.de/bloozehound`
@@ -907,6 +917,7 @@ classic tube screamer pedal.
 - `design/byoc/classicoverdriveinstructions.pdf`
 - `design/byoc/classicodschematic.pdf`
 - `design/byoc/mododinstructions.pdf`
+- `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/Ibanez TS-808.jpg`
 - `design/generalguitargadgets.com/its8`
 - `design/guitar-electronics.eu/Tube-Screamer-ENG.pdf`
 - `design/guitarpcb.com/Tube-Screaming-Preamp-2021.pdf`
@@ -920,9 +931,11 @@ classic tube screamer pedal.
 #### Ibanez TS-9
 
 - `design/aionfx.com/stratus`
-
+- `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/Ibanez TS9.gif`
 
 #### Ibanez TS-10
+
+- `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/Ibanez TS-10.gif`
 
 #### JHS Bonsai
 
@@ -995,6 +1008,10 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/guitarpcb.com/ADD-VERB-v1.5-2021.pdf`
 
+### BOSS RV-3
+
+- `design/experimentalistsanonymous.com/Reverb/BOSS RV-3.jpg`
+
 ### B.Y.O.C. Lil Reverb
 
 - `design/byoc/lilreverbinstructions1_0.pdf`
@@ -1027,6 +1044,10 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 ### Apollo Tremolo
 
 - `design/guitarpcb.com/BD_Apollo-Tremolo.pdf`
+
+### BOSS TR-2
+
+- `design/experimentalistsanonymous.com/Tremolos and Panners/Boss TR-2.pdf`
 
 ### Brown Face Harmonic Tremolo
 
