@@ -413,7 +413,7 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/generalguitargadgets.com/buffer-bjt`
 
-### Integrated Circuit Buffer
+### IC Buffer
 
 - `design/generalguitargadgets.com/ic-buffer`
 - `design/generalguitargadgets.com/dual-ic-buffer`
@@ -638,8 +638,6 @@ provides background material on the Fuzz Face.
 
 - `design/guitar-electronics.eu/Fuzz-Face-ENG.pdf`
 
-### EarthQuaker Devices Hoof
-
 ### EHX Big Muff Pi
 
 Loick Jouaud, provides us with [The history of the big muff over
@@ -731,14 +729,6 @@ The Wikipedia article, [Tone
 Bender](https://en.wikipedia.org/wiki/Tone_Bender), introduces the Tone Bender
 Fuzz pedal.
 
-### Tycho* Octave
-
-- `design/generalgadgets.com/toct`
-
-### Univox Super Fuzz
-
-- `design/generalgadgets.com/superfuzz`
-
 ### Tone Bender Mk. II Germanium Fuzz
 
 - `design/aionfx.com/deimos`
@@ -751,13 +741,18 @@ Fuzz pedal.
 
 - `design/aionfx.com/torus`
 
+### Tycho* Octave
+
+- `design/generalgadgets.com/toct`
+
+### Univox Super Fuzz
+
+- `design/aionfx.com/rift`
+- `design/generalgadgets.com/superfuzz`
+
 ### Way Huge Swollen Pickle
 
 - `design/pedalpcb.com/gerkin`
-
-### Univox Superfuzz
-
-- `design/aionfx.com/rift`
 
 ### ZVEX Fuzz Factory
 
@@ -771,14 +766,12 @@ Fuzz pedal.
 
 ## Overdrive
 
-### Analog Man Prince/King of Tone
-
-#### Prince of Tone
+### Prince of Tone
 
 - `design/aionfx.com/achilles`
 - `design/pedalpcb.com/pauper`
 
-#### King of Tone
+### King of Tone
 
 The Fandom article, [King of
 Tone](https://wahwah.fandom.com/wiki/King_of_Tone), /provides background
@@ -844,7 +837,7 @@ classic tube screamer pedal.
 - `design/guitar-electronics.eu/Tube-Screamer-ENG.pdf`
 - `design/pedalpcb.com/lgsm`
 
-### Ibanez TSV808
+#### Ibanez TSV808
 
 - `design/aionfx.com/velorum`
 
@@ -867,7 +860,7 @@ single effects pedal. The Blues Box should use a similar approach to combine
 the collective knowledge of the three different Ibanez circuits and the
 well-established modifications to them.
 
-### Runoffgroove UBE Screamer
+#### Runoffgroove UBE Screamer
 
 - `design/aionfx.com/ube-screamer`
 
@@ -922,12 +915,9 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/guitar-electronics.eu/reverb-ENG.pdf`
 
-### ADD-Verb
+### ADD-VERB
 
 - `design/guitarpcb.com/add-verb`
-
-### BOSS RV-2
-
 
 ### B.Y.O.C. Lil Reverb
 
@@ -988,7 +978,6 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 ## Tuner
 
-- `design/guitarpcb.com/silent-tuning-buffer`
 - `design/pedalpcb.com/tuner`
 
 ## Uni-Vibe
@@ -996,10 +985,6 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 ### ElectroVibe
 
 - `design/pedalpcb.com/electrovibe`
-
-### Fulltone DejaVibe
-
-### JHS Unicorn
 
 ### Runoffgroove Tri-Vibe Vibrato/Phaser
 
@@ -1016,15 +1001,11 @@ The project page for this pedal is located
 - `design/guitar-electronics.eu/univibe-ENG.pdf`
 - `design/guitarpcb.com/the-vibe`
 
-### Way Huge Blue Hippo
-
 ## Wah-Wah
 
 ### B.Y.O.C. Drop-in Wah
 
 - `design/byoc/wahinstructions.pdf`
-
-### Dunlop Cry Baby
 
 ### Inductor Wah
 
@@ -1035,6 +1016,11 @@ The project page for this pedal is located
 - `design/generalguitargadgets.com/vox-847`
 
 # Utility Circuits
+
+## 3PDT Buffer Board
+
+- `design/guitarpcb.com/Buffer-Board-v3-2021.pdf`
+- `design/guitarpcb.com/silent-tuning-buffer`
 
 ## A/B Switch Box
 
