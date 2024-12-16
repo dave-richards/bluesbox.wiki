@@ -380,6 +380,18 @@ however, come at a price, i.e., increase design complexity and cost.
 - `design/guitar-electronics.eu/MC401-ENG.pdf`
 - `design/pedalpcb.com/meb`
 
+### NostalgiTone 70s Boost
+
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-70s-Boost.pdf`
+
+### NostalgiTone Ascension Boost
+
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-Ascension-Boost.pdf`
+
+### NostalgiTone PreAmp Boost
+
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-PreAmp-Boost.pdf`
+
 ### Orange (& Apollo) Tone Booster
 
 - `design/generalguitargadgets.com/geb_orange`
@@ -387,6 +399,10 @@ however, come at a price, i.e., increase design complexity and cost.
 ### Pad Down Box
 
 - `design/generalguitargadgets.com/paddownbox`
+
+### Stage 3 Booster
+
+- `design/guitarpcb.com/BD_Stage-3-Mini.pdf`
 
 ### Vox Treble Booster
 
@@ -406,6 +422,10 @@ however, come at a price, i.e., increase design complexity and cost.
 ### Xotic Super Clean & Super Sweet
 
 - `design/aionfx.com/xanthus`
+
+### XX Double Shot Dual Booster
+
+- `design/guitarpcb.com/BD_XX-Double-Shot.pdf`
 
 ## Buffer
 
@@ -451,7 +471,7 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ### Mini-Me Chorus 
 
-- `design/guitarpcb.com/mm`
+- `design/guitarpcb.com/MM_Build_Instructions_New-2021.pdf`
 
 ### Walrus Audio Julia
 
@@ -479,6 +499,7 @@ however, come at a price, i.e., increase design complexity and cost.
 ### DOD 280A
 
 - `design/generalguitargadgets.com/dod280a`
+- `design/guitarpcb.com/BD_Squishy-Octopus.pdf`
 
 ### Flatline Compressor
 
@@ -503,6 +524,10 @@ Dyna Comp compressor pedal.
 - `design/generalguitargadgets.com/dnr_dc`
 - `design/guitar-electronics.eu/Dyna-Comp-ENG.pdf`
 
+### NostalgiTone Compressor
+
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-Compressor.pdf`
+
 ### Oceanid Optical Compressor
 
 - `design/aionfx.com/oceanid`
@@ -512,7 +537,7 @@ Dyna Comp compressor pedal.
 - `design/aionfx.com/aurora`
 - `design/byoc/classiccompressorinstructions.pdf`
 - `design/generalguitargadgets.com/dnr_ross`
-- `design/guitarpcb.com/morc`
+- `design/guitarpcb.com/BD_MoRC.pdf`
 
 ## Delay
 
@@ -532,7 +557,7 @@ Dyna Comp compressor pedal.
 
 ### D'lay Delay
 
-- `design/guitarpcb.com/d'lay`
+- `design/guitarpcb.com/DLay-v3-2021.pdf`
 
 ### Ibanez EM-5 EchoMachine
 
@@ -565,9 +590,17 @@ Dyna Comp compressor pedal.
 
 ## Fuzz
 
+### 4-Track Fuzz
+
+- `design/guitarpcb.com/4-Track-Fuzz-2022.pdf`
+
 ### 69 FUZZ SILICON
 
 - `design\guitar-electronics\69-FUZZ-ENG.pdf`
+
+### American Fuzz
+
+- `design/gitarpcb.com/American-Fuzz-v5-2021.pdf`
 
 ### Amptweaker Tight Fuzz
 
@@ -612,6 +645,7 @@ Dyna Comp compressor pedal.
 ### ColorSound Supa Tone Bender
 
 - `design/generalguitargadgets.com/tb_supa`
+- `design/guitarpcb.com/CT-Supa-Fuzz-v4-2022.pdf`
 
 ### Cornish NG-3 Silicon Fuzz
 
@@ -627,6 +661,10 @@ Dyna Comp compressor pedal.
 - `design/aionfx.com/proteus`
 - `design/aionfx.com/solaris`
 - `design/generalguitargadgets.com/ff5`
+
+### Dark Side of the Moon Fuzz
+
+- `design/guitarpcb.com/DSOTM-v4-2021.pdf`
 
 ### Dunlop Fuzz Face
 
@@ -660,7 +698,9 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 - `design/generalguitargadgets.com/bmp`
 - `design/generalguitargadgets.com/opamp-bmp`
 - `design/guitar-electronics.eu/Big-Muff-ENG.pdf`
-- `design/guitarpcb.com/bmp-opamp`
+- `design/guitarpcb.com/BD_BMP-OP-AMP-v2.pdf`
+- `design/guitarpcb.com/BMP-OPAMP-v4-2021.pdf
+- `design/guitarpcb.com/MUFFN-v4-2022.pdf`
 
 ### EHX Muff Fuzz
 
@@ -670,6 +710,14 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 
 - `design/aionfx.com/atom`
 
+### Fat Cat Fuzz
+
+- `design/guitarpcb.com/Fat-Cat-Fuzz-BD.pdf`
+
+### Foxtrot Fuzz
+
+- `design/guitarpcb.com/Foxtrot-Fuzz-v1-2023.pdf`
+
 ### fOXX Tone Machine
 
 - `design/aionfx.com/vulcan`
@@ -678,6 +726,19 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 ### Gretch Controfuzz
 
 - `design/generalguitargadgets.com/ggg_controfuzz.pdf`
+
+### NostalgiTone 60s Fuzz
+
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-Fuzz.pdf`
+
+### NostalgiTone Gypsy Fuzz
+ 
+
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-Gypsy-Fuzz.pdf`
+
+### NostalgiTone Harbinger Fuzz
+
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-Harbinger-Fuzz.pdf`
 
 ### Hornet
 
@@ -690,6 +751,11 @@ Schematics](https://www.bigmuffpage.com/Big_Muff_Pi_versions_schematics_part1.ht
 ### Hypercube Fuzz / Distortion
 
 - `design/aionfx.com/hypercube`
+
+### Industrial Fuzz
+
+- `design/guitarpcb.com/IndFuzz_v6-2022.pdf`
+- `design/guitarpcb.com/IndFuzz_v7.pdf`
 
 ### JHS Muffuletta
 
@@ -714,6 +780,14 @@ maximize the fuzz variations available to the Blues guitarist.
 
 - `design/aionfx.com/orpheus`
 - `design/generalgadgets.com/secf_mrfr`
+
+### NostalgiTone Luna Fuzz
+
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-Luna-Fuzz.pdf`
+
+### One Knob Fuzz
+
+- `design/guitarpcb.com/OKF-v2-2021-Build-Document.pdf`
 
 ### Rocket
 
@@ -835,6 +909,8 @@ classic tube screamer pedal.
 - `design/byoc/mododinstructions.pdf`
 - `design/generalguitargadgets.com/its8`
 - `design/guitar-electronics.eu/Tube-Screamer-ENG.pdf`
+- `design/guitarpcb.com/Tube-Screaming-Preamp-2021.pdf`
+- `design/guitarpcb.com/Tube-Screaming-Ultra-v4-2021-.pdf`
 - `design/pedalpcb.com/lgsm`
 
 #### Ibanez TSV808
@@ -881,7 +957,7 @@ pedal.
 - `design/byoc/silverpony2instructions.pdf`
 - `design/generalguitargadgets.com/kc`
 - `design/guitar-electronics.eu/klon-centaur-ENG.pdf`
-- `design/guitarpcb.com/mkc`
+- `design/guitarpcb.com/MKC-v4-2021-Build-Document.pdf`
 - `design/pedalpcb.com/kliche`
 
 ### Marshall Bluesbreaker
@@ -900,8 +976,8 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 - `design/byoc/lilbreakerinstructions.pdf`
 - `design/generalguitargadgets.com/mbb`
 - `design/guitar-electronics.eu/BB-Preamp-ENG.pdf`
-- `design/guitarpcb.com/blues-buster`
-- `design/pedpcb/bluebreaker`
+- `design/guitarpcb.com/Blues-Buster-v2-2022.pdf`
+- `design/pedalpcb.com/bluebreaker`
 
 ### Nobels ODR-1 Natural Overdrive
 
@@ -917,7 +993,7 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 ### ADD-VERB
 
-- `design/guitarpcb.com/add-verb`
+- `design/guitarpcb.com/ADD-VERB-v1.5-2021.pdf`
 
 ### B.Y.O.C. Lil Reverb
 
@@ -948,6 +1024,10 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 ## Tremolo
 
+### Apollo Tremolo
+
+- `design/guitarpcb.com/BD_Apollo-Tremolo.pdf`
+
 ### Brown Face Harmonic Tremolo
 
 - `design/byoc/brownfacetremoloinstructions.pdf`
@@ -961,11 +1041,11 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 - `design/byoc/treminstructions.pdf`
 - `design/byoc/tremolitoinstructions.pdf`
 - `design/generalguitargadgets.com/eat`
-- `design/guitarpcb.com/ea-tremolo`
+- `design/guitarpcb.com/EA-Tremolo-v4-2021.pdf`
 
 ### NostalgiTone 60s Tremolo
 
-- `design/guitarpcb.com/NostalgiTone-Singles-Tremolo`
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-Tremolo.pdf`
 
 ### Tremulus Lune
 
@@ -986,6 +1066,10 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/pedalpcb.com/electrovibe`
 
+### NostalgiTone Vibe
+
+- `design/guitarpcb.com/2024-NostalgiTone-Singles-Vibe.pdf`
+
 ### Runoffgroove Tri-Vibe Vibrato/Phaser
 
 The project page for this pedal is located
@@ -999,7 +1083,7 @@ The project page for this pedal is located
 - `design/aionfx.com/straylight`
 - `design/generalguitargadgets.com/univox-univibe`
 - `design/guitar-electronics.eu/univibe-ENG.pdf`
-- `design/guitarpcb.com/the-vibe`
+- `design/guitarpcb.com/The-Vibe-v4-2021.pdf
 
 ## Wah-Wah
 
@@ -1011,6 +1095,11 @@ The project page for this pedal is located
 
 - `design/generalguitargadgets.com/wah`
 
+### MoWah
+
+- `design/guitarpcb.com/BD_MoWah-Advanced-Mod-Guide.pdf`
+- `design/guitarpcb.com/BD_MoWah.pdf`
+
 ### VOX V847A
 
 - `design/generalguitargadgets.com/vox-847`
@@ -1020,7 +1109,7 @@ The project page for this pedal is located
 ## 3PDT Buffer Board
 
 - `design/guitarpcb.com/Buffer-Board-v3-2021.pdf`
-- `design/guitarpcb.com/silent-tuning-buffer`
+- `design/guitarpcb.com/BD_Silent-Tuning-Buffer.pdf`
 
 ## A/B Switch Box
 
@@ -1037,6 +1126,11 @@ The project page for this pedal is located
 ## Dual Effects Loop Switch Boxes
 
 - `design/generalguitargadgets.com/sw_loop2`
+
+### Easy Order Switcher
+
+- `design/guitarpcb.com/BD_Easy-Order-Switching-Board-3PDT-Toggle.pdf`
+- `design/guitarpcb.com/BD_Easy-Order-Switching-Board-4PDT-Footswitch.pdf`
 
 ## Effects Order Switcher
 
