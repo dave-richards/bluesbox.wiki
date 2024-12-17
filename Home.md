@@ -482,6 +482,11 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ## Compressor
 
+### BOSS CS-3
+
+- `design/experimentalistsanonymous.com/Compressors Gates and Limiters/Boss CS-3.gif`
+- `design/experimentalistsanonymous.com/Compressors Gates and Limiters/Boss CS-3.jpg`
+
 ### B.Y.O.C. Optical Compressor
 
 - `design/byoc/opticompinstructions.pdf`
