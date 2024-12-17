@@ -522,13 +522,15 @@ however, come at a price, i.e., increase design complexity and cost.
 - `design/aionfx.com/aurora-deluxe`
 - `design/pcbguitarmania.com/keepressor`
 
-### MXR Dyna Comp
+### MXR DynaComp
 
 The Wikipedia article, [MXR Dyna
 Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
 Dyna Comp compressor pedal.
 
 - `design/byoc/lilcompinstructions.pdf`
+ `design/experimentalistsanonymous.com/Circuit Bending and Modifications/MXR Dynacomp.pdf`
+- `design/experimentalistsanonymous.com/Compressors Gates and Limiters/MXR Dynacomp.gif`
 - `design/generalguitargadgets.com/dnr_dc`
 - `design/guitar-electronics.eu/Dyna-Comp-ENG.pdf`
 
@@ -572,6 +574,13 @@ Dyna Comp compressor pedal.
 
 - `design/guitarpcb.com/DLay-v3-2021.pdf`
 
+### Ibanez Analog Delay
+
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/Ibanez AD100.gif`
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/Ibanez AD80.pdf`
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/Ibanez AD9.pdf`
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/Ibanez AD99.pdf`
+
 ### Ibanez EM-5 EchoMachine
 
 - `design/aionfx.com/elysium`
@@ -581,6 +590,12 @@ Dyna Comp compressor pedal.
 - `design/aionfx.com/vector`
 - `design/guitar-electronics.eu/Deep-Blue-Delay-ENG.pdf`
 - `design/pedalpcb.com/seabeddelay`
+
+### MXR Analog Delay
+
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/MXR Analog Delay 1.png`
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/MXR Analog Delay 2.png`
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/MXR Analog Delay 3.png`
 
 ### PT-80 Digital Delay
 
@@ -601,6 +616,10 @@ Dyna Comp compressor pedal.
 
 - `design/experimentalistsanonymous.com/Tone Control and EQs/BOSS GE-7.pdf`
 - `design/guitar-electronics.eu/GE-7-graphic-equalizer-ENG.pdf`
+
+### Ibanez Graphic EQ
+
+- `design/experimentalistsanonymous.com/Tone Control and EQs/Ibanez Graphic EQ.gif`
 
 ## Fuzz
 
@@ -632,9 +651,10 @@ Dyna Comp compressor pedal.
 
 - `design/aionfx.com/zelus`
 
-### BOSS FZ-3 Silicon Fuzz
+### BOSS FZ-2/FZ-3
 
 - `design/aionfx.com/argent`
+- `design/experimentalistsanonymous.com/Fuzz and Fuzzy Noisemakers/BOSS FZ-2.jpg`
 
 ### B.Y.O.C. Lil Fuzz
 
@@ -1116,6 +1136,12 @@ The project page for this pedal is located
 ### B.Y.O.C. Drop-in Wah
 
 - `design/byoc/wahinstructions.pdf`
+
+### Dunlop Cry Baby Wah
+
+- `design/experimentalistsanonymous.com/Filters Wahs and VCFs/Dunlop Crybaby 95.gif`
+- `design/experimentalistsanonymous.com/Filters Wahs and VCFs/Dunlop Crybaby.pdf`
+- `design/experimentalistsanonymous.com/Filters Wahs and VCFs/Dunlop Original Crybaby.gif`
 
 ### Inductor Wah
 
