@@ -288,6 +288,8 @@ however, come at a price, i.e., increase design complexity and cost.
 ## Kits
 
 - [Aion FX ](https://aionfx.com/)
+- [AMZ FX](https://www.musiq.com/)
+- [ANALOG ALCHEMY](https://www.diystompboxes.com/analogalchemy/)
 - [Analog Is Not Dead](https://www.analogisnotdead.com/)
 - [B.Y.O.C. (Build Your Own Clone) Effects Kits](https://www.axeandyoushallreceive.com/brands/byoc-kits)
 - [CopperSound Pedals](https://www.coppersoundpedals.com/)
@@ -297,6 +299,7 @@ however, come at a price, i.e., increase design complexity and cost.
 - [Experimentalists Anonymous](https://www.experimentalistsanonymous.com/diy/Schematics/)
 - [Fuzz Dog's Pedal Parts](https://shop.pedalparts.co.uk/)
 - [General Guitar Gadgets](https://generalguitargadgets.com/)
+- [GEOFX](http://geofex.com/)
 - [DIY GUITAR PEDALS / STOMPBOXES / PCB](https://guitar-electronics.eu/en_US/c/KITs-PCBs/)
 - [GuitarPCB](https://guitarpcb.com/)
 - [Das Musikding ](https://www.musikding.de/startseite_1)
@@ -365,7 +368,7 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/generalguitargadgets.com/dual_bst`
 
-### EHX LPB2
+### EHX LPB-1
 
 - `design/generalguitargadgets.com/cb1`
 
