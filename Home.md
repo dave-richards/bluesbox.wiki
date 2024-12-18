@@ -322,6 +322,24 @@ however, come at a price, i.e., increase design complexity and cost.
 - [ElectroSmash - Tube Screamer Circuit Analysis](https://www.electrosmash.com/tube-screamer-analysis)
 - [ElectroSmash - You Can Build the Perfect Germanium Fuzz](https://www.electrosmash.com/germanium-fuzz)
 - [wamplerpedals.com: How to design a basic overdrive pedal circuit](https://www.wamplerpedals.com/blog/latest-news/2020/05/how-to-design-a-basic-overdrive-pedal-circuit/)
+- [Understanding Guitar Wiring: Introduction](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring/?srsltid=AfmBOopBa32aZ90OqSxsKwji4Y7BlrcbARDH1ZFdFRnFYWJNs-xC-gr4)
+- [Understanding Guitar Wiring, Part 1: How a magnetic pickup works](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-1-how-a-magnetic-pickup-works/?srsltid=AfmBOoo0B4Mjhp5hxJkBSrqFXcsq8-JpdaoW8voT0i_BJN7EYdVly-sr)
+- [Understanding Guitar Wiring, Part 2: What is a potentiometer, how does it work?](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-2-what-is-a-potentiometer-how-does-it-work/?srsltid=AfmBOoqVhpxXbcGKQ5dU9MF_dlqVoCnF3r_vI1yvOcA7YX1Nkom5ivFl)
+- [Understanding Guitar Wiring, Part 3: How is a volume pot wired?](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-3-how-is-a-volume-pot-wired/?srsltid=AfmBOopRcRISTfViunQ4c_hUNSCg6YwQoyU7nB5fhIniLwUDWghq9caS)
+- [Understanding Guitar Wiring, Part 4: What is a capacitor and how does it work?](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-4-what-is-a-capacitor-and-how-does-it-work/?srsltid=AfmBOopxbR_d9j9XShsjLW0fE7Y_xklQOppQIods4drRG3V9dmby0V1G)
+- [Understanding Guitar Wiring, Part 5: Selector Switches](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-5-selector-switches/?srsltid=AfmBOophelJ8zEJTMWN4BxwIGjXrC6HuqikSQ-As8JIsJCd2ggjXqQaT)
+- [Understanding Guitar Wiring, Part 6: Mini toggle switch and push-pull pot basics](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-6-mini-toggle-switch-and-push-pull-pot-basics/)
+- [Understanding Guitar Wiring, Part 7: Output Jacks](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-7-output-jacks/?srsltid=AfmBOop38k7VEJULC87A7V5vtktKfBnuI4MyB6IBU5MT9ZFnR9BgZK_d)
+- [Understanding Guitar Wiring, Part 8: Grounding and Shielding](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-8-grounding-and-shielding/?srsltid=AfmBOoq890eTQw63ZZ-DyZz-_HgRJCaxIyOFH6Co37VaPKHSNJmix7VZ)
+- [Understanding Guitar Wiring, Part 9: Impedance and impedance matching](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-9-impedance-and-impedance-matching/?srsltid=AfmBOoo7p8v85VXdfm5bKcXiHDc89rtCNGW0eXP5_ADaHogB4wsrPvwM)
+- [Understanding Guitar Wiring, Part 10: Wiring Glossary](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-10-wiring-glossary/?srsltid=AfmBOooUFL4nOWVo0AhgqogFSo6TFaDjXXVtTOGI1ffLQWPRoEzF2sTD)
+- [Understanding Guitar Wiring, Part 11: Sample Diagrams](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-11-sample-diagrams/)
+
+
+## Forums
+
+- [DIYstompboxes.com](https://DIYstompboxes.com)
+- [Music Electronics Forum](https://music-electronics-forum.com/)
 
 ## Videos
 
