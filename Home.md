@@ -330,6 +330,8 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ### Alembic Stratoblaster Booster
 
+- `design/experimentalistsanonymous.com/OOP Japanese Electronics Book/alembic-boo-pcb.gif`
+- `design/experimentalistsanonymous.com/OOP Japanese Electronics Book/alembic-fet-booster.gif`
 - `design/generalguitargadgets.com/sbb`
 
 ### Black Hawk Booster
@@ -340,7 +342,6 @@ however, come at a price, i.e., increase design complexity and cost.
 
 - `design/aionfx.com/prism`
 - `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/BOSS FA1.png`
-
 
 ### Brian May Treble Booster
 
@@ -1021,6 +1022,8 @@ Pedal?](https://www.youtube.com/watch?v=s54Vrx9rTHY).
 
 - `design/aionfx.com/andromeda`
 - `design/aionfx.com/andromeda-deluxe`
+- `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/Nobels ODR-1 Plus.pdf`
+- `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/Nobels ODR-1.pdf`
 - `design/pedalpcb.com/nobleman`
 
 ## Reverb
@@ -1154,6 +1157,7 @@ The project page for this pedal is located
 
 ### VOX V847A
 
+- `design/experimentalistsanonymous.com/Filters Wahs and VCFs/Vox Wah V847.gif`
 - `design/generalguitargadgets.com/vox-847`
 
 # Utility Circuits
