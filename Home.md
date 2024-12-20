@@ -944,6 +944,10 @@ The JHS Muffuletta integrates six different variations of the Big Muff circuit
 into a single effects pedal. The Blues Box should utilize a similar approach to
 maximize the fuzz variations available to the Blues guitarist.
 
+In his YouTube video, [EVERY Big Muff In This Pedal? JHS Pedals Muffuletta Fuzz
+Pedal](https://www.youtube.com/watch?v=lK1BLH-KkT0), Josh Scott (JHS Pedals)
+does a deep-dive on the circuits immortalized in the Muffuletta.
+
 ### Jordan Bosstone
 
 - `design/generalguitargadgets.com/jbt`
