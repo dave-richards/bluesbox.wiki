@@ -162,18 +162,36 @@ develops.
 
 ## Boost
 
-### Clean Boost
+A boost effect (or booster) is primarily a signal amplifier.  A boost that does
+not modify the frequency spectrum of the original signal is known as a "clean
+boost". Many clean boost pedals exist and have appeared on artists'
+pedalboards.
 
-### Treble boost
+Other boost effects were designed to modify the signal (in addition to
+amplifying it).  This was done to address tonal differences between guitars and
+amplifiers. A famous class of this type of effect is the "treble booster".
 
 The Wikipedia article, [Treble
-booster](https://en.wikipedia.org/wiki/Treble_booster) introduces a number of
-popular treble boost pedals.
+booster](https://en.wikipedia.org/wiki/Treble_booster) discusses a number of
+popular early treble boosters.
+
+The boost effect has been used in many musical genres, including the Blues.
 
 ## Buffer
 
 A Buffer is usually a unity-gain amplifier circuit that presents a high
 (~1M&#x03C9;) input impedance and produces a low (~100&#x03C9;) output impedance.
+
+In the video, [What Does A Buffer Do For Your
+Guitar?](https://www.youtube.com/watch?v=c1Yq9Zp0Dwc), Josh Scott (JHS
+Pedals)--in his usual humorous manner--explores the use of buffer pedals in
+effect signal chains.
+
+Mason Maringella (Vertex Effects), discusses the use of buffer pedals in his
+video, [What makes a GREAT
+buffer?](https://www.youtube.com/watch?v=W3FA3Bl90g8) He also adresses where
+buffers should be used in his video, [Where To Place Buffers In Your
+Rig](https://www.youtube.com/shorts/KbDZW_Bpsxo)
 
 ## Chorus
 
@@ -322,6 +340,9 @@ however, come at a price, i.e., increase design complexity and cost.
 - [ElectroSmash - Tube Screamer Circuit Analysis](https://www.electrosmash.com/tube-screamer-analysis)
 - [ElectroSmash - You Can Build the Perfect Germanium Fuzz](https://www.electrosmash.com/germanium-fuzz)
 - [wamplerpedals.com: How to design a basic overdrive pedal circuit](https://www.wamplerpedals.com/blog/latest-news/2020/05/how-to-design-a-basic-overdrive-pedal-circuit/)
+
+StewMac offers the following series of articles on guitar wiring:
+
 - [Understanding Guitar Wiring: Introduction](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring/?srsltid=AfmBOopBa32aZ90OqSxsKwji4Y7BlrcbARDH1ZFdFRnFYWJNs-xC-gr4)
 - [Understanding Guitar Wiring, Part 1: How a magnetic pickup works](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-1-how-a-magnetic-pickup-works/?srsltid=AfmBOoo0B4Mjhp5hxJkBSrqFXcsq8-JpdaoW8voT0i_BJN7EYdVly-sr)
 - [Understanding Guitar Wiring, Part 2: What is a potentiometer, how does it work?](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-2-what-is-a-potentiometer-how-does-it-work/?srsltid=AfmBOoqVhpxXbcGKQ5dU9MF_dlqVoCnF3r_vI1yvOcA7YX1Nkom5ivFl)
@@ -334,7 +355,6 @@ however, come at a price, i.e., increase design complexity and cost.
 - [Understanding Guitar Wiring, Part 9: Impedance and impedance matching](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-9-impedance-and-impedance-matching/?srsltid=AfmBOoo7p8v85VXdfm5bKcXiHDc89rtCNGW0eXP5_ADaHogB4wsrPvwM)
 - [Understanding Guitar Wiring, Part 10: Wiring Glossary](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-10-wiring-glossary/?srsltid=AfmBOooUFL4nOWVo0AhgqogFSo6TFaDjXXVtTOGI1ffLQWPRoEzF2sTD)
 - [Understanding Guitar Wiring, Part 11: Sample Diagrams](https://www.stewmac.com/video-and-ideas/online-resources/learn-about-guitar-pickups-and-electronics-and-wiring/understanding-guitar-wiring-part-11-sample-diagrams/)
-
 
 ## Forums
 
@@ -377,6 +397,12 @@ however, come at a price, i.e., increase design complexity and cost.
 - `design/aionfx.com/radian`
 - `design/effectpedalkits.com/rangemaster-treble-booster`
 - `design/generalguitargadgets.com/geb_rm`
+
+The Austin Treble Blaster is a "workalike" clone of the Dallas Rangemaster. It
+is described in [Technical description of the Dallas Rangemaster and how to
+build it.](http://www.geofex.com/Article_Folders/Rangemaster/atboost.pdf)
+
+- `design/geofex.com/atboost.pdf`
 
 ### Dan Armstrong Red Ranger
 
