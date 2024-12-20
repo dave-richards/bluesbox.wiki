@@ -233,7 +233,23 @@ guitarists to compressor pedals.
 
 The Wikipedia article, [Delay (Audio
 Effect)](https://en.wikipedia.org/wiki/Delay_(audio_effect)), introduces the
-use of "delay" in guitar effects.
+use of "delay" in music production. It explores the different technologies that
+were employed over the years to create the effect. They cumulated in the modern
+digital delay pedals of woday.
+
+The delay is capable of creating vast musical soundscapes.  Multiple taps,
+extended delay buffers and added modulation have resulted in amazingly dense
+productions, and has been used in many musical genres.
+
+The use of delay in the Blues, however, has generally been limited to more
+subtle effects. A common use has been that of the slapback delay.  In this
+configuration, a short delay of approximately 60ms to 250ms is used to create a
+very short echo. It produces a thickened sound, and is often inserted before
+a reverb effect.
+
+Both vintage analog and modern digital delay pedals may be used with great
+success in the Blues, but the capabilities of modern digital delays may go
+beyond the needs of many Blues artists.
 
 ## EQ
 
