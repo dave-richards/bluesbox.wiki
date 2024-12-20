@@ -195,7 +195,39 @@ Rig](https://www.youtube.com/shorts/KbDZW_Bpsxo)
 
 ## Chorus
 
+In the Native Instruments Blog article, [What is the chorus effect? How to add
+depth and texture to your
+music](https://blog.native-instruments.com/chorus-effect/), it describes the
+chorus effect as follows: The chorus effect is an audio processing technique
+that creates a richer, fuller sound by blending multiple copies of an original
+signal with slight pitch and timing variations. The result is a sound that
+resembles multiple instruments or voices playing in unison, with a bit of
+shimmer and thickness.
+
+Although chorus is not used heavily in the Blues, it has become a nice
+adornment utilized by some artists. A Blues-oriented pedalboard could probably
+survive without a chorus effect, it is considered a nice addition to the modern
+Blues pedalboard.
+
 ## Compressor
+
+The Pedaltown article, [Compressor pedal: what is the use and how does it
+work?](https://pedaltown.nl/en/compressor-pedal-what-is-the-use-and-how-does-it-work),
+provides an excellent introduction to the compressor effect.
+
+One of the key benefits of a compressor is its ability to "even out" pick
+attack.  In this manner, the compressor is a convenience pedal that makes ones
+tone more regular and professional-sounding.  This is demonstrated in a lot of
+country music where compressors are a staple. The compressor is present both on
+pedalboards and in the studio. Because compressors often act as limiters, they
+are also present in broadcasting where they are used to ensure that the source
+signal does not exceed the valid radio spectrum.
+
+Counterintuitively, Blues music is largely focused on subtle emotive picking.
+Thus, the Blues guitarist would not seem to benefit from a compressor. Another
+benefit of  a properly-configured compressor, however, is its ability to
+increase sustain. It is this latter attribute that usually attracts Blues
+guitarists to compressor pedals.
 
 ## Delay
 
