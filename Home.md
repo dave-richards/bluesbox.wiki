@@ -289,13 +289,24 @@ Pedal](https://www.youtube.com/watch?v=oSuK0TVfWtA).
 
 ## Fuzz
 
+Fuzz is a type of distortion effect.  In the Blues context, it was initially
+made popular by Jimi Hendrix, but has been used extensively ever since.  The
+Wikipedia article, [Distortion
+(music)](https://en.wikipedia.org/wiki/Distortion_(music)), includes a section
+on the history of the fuzz effect.
+
 ## Overdrive
 
 The Wikipedia article, [Distortion
 (Music)](https://en.wikipedia.org/wiki/Distortion_(music)), explores the use of
-distortion effects in music. Wikipedia also attempts to enumerate these pedals
-in the article, [List of distortion
+distortion effects in music. Wikipedia also attempts to enumerate these
+distortion pedals in the article, [List of distortion
 pedals](https://en.wikipedia.org/wiki/List_of_distortion_pedals).
+
+Overdrive is one form of distortion effect.  It attempts to re-create the
+distortion that occurs when the pre-amp stage of an amplifier is saturated.
+Overdrive is used extensively in the Blues. In fact, it is used to create the
+"edge of breakup" sound common in the Blues.
 
 Josh Scott (JHS Pedals) explores the history of distortion pedals in his video,
 [History Of Guitar Distortion ](https://www.youtube.com/watch?v=XTGmfsKHcXo).
@@ -308,6 +319,12 @@ Market](https://www.youtube.com/watch?v=8wVShbGe4pk).
 The Wikipedia article, [Reverb
 Effect](https://en.wikipedia.org/wiki/Reverb_effect), discusses the use and
 types of the reverberation effect in music.
+
+The reverb is a staple in Blues music. It is commonly built into amplifiers
+utilized by Blues artists.  It is also available in pedal form and is commonly
+found on Blues guitarist pedalboards everywhere.  It is usually considered an
+"always on" effect. Although it is used in many musical genres, it is
+considered a mandatory effect in the Blues.
 
 ## Rotary
 
