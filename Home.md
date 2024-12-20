@@ -253,6 +253,40 @@ beyond the needs of many Blues artists.
 
 ## EQ
 
+The Wikipedia article, [Equalization
+(audio)](https://en.wikipedia.org/wiki/Equalization_(audio)), introduces many
+types of equalizers. The use of equalization in sound production/reproduction
+is legion.  Entire books could be written on the subject, and would be beyond
+the scope of this introduction.  Our focus on equalization is constrained to
+its use in guitar, pedal and amp circuits.
+
+It is important to recognize that equalization is used extensively by
+guitarists. The electric guitar's single-knob tone circuit, for example, is
+just the beginning of its use.  (Unsurprisingly, there are various guitar tone
+circuits used in guitars, today.) Later in the signal chain we encounter many
+other equalizers. Effect pedals often provide their own tone-shaping circuits
+controlled by one or more knobs.  The amplifier, itself, usually provides
+additional tone-shaping through its 3-knob, or in some cases 4-knob, tone
+stack.  Older amps even used a single knob tone circuit (similar to that used
+by guitar tone circuits). Thus, tone shaping through some form of equalization
+circuit is virtually ubiquitous.
+
+The graphic equalizer is also commonly used by guitarists.  They are often
+available as separate pedals, but some amps actually provide built-in versions.
+
+The parametric equalizer is also routinely employed by guitarists.
+Anti-feedback circuits are such examples of parametric equalization, used to
+avoid feedback that results when hollow-body guitars resonate in response to
+amplified signals.
+
+In his video, [Why You Need an EQ
+Pedal](https://www.youtube.com/watch?v=foK6OfdEve0) Josh Scott (JHS Pedals)
+explores the various uses of the EQ pedal.
+
+Michael Banfield demonstrates how he uses an EQ pedal in his video, [My 10
+Favourite Ways to Use an EQ
+Pedal](https://www.youtube.com/watch?v=oSuK0TVfWtA).
+
 ## Fuzz
 
 ## Overdrive
@@ -1305,4 +1339,3 @@ unacceptable.
 
 The Blues Box project will properly document all known contributions of others'
 work.
-
