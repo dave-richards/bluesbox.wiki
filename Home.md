@@ -406,7 +406,7 @@ however, come at a price, i.e., increase design complexity and cost.
 
 ### Belton Accutronics BTDR-2H Medium Decay Reverb
 
-- `design\accutronicsreverb.com\btdr2.pdf`
+- `design/accutronicsreverb.com/btdr2.pdf`
 
 ### Holtek HT8955A Digital Reverb IC
 
@@ -503,6 +503,7 @@ StewMac offers the following series of articles on guitar wiring:
 
 ### Brian May Treble Booster
 
+- `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/Brian May Treble Booster.jpg`
 - `design/generalguitargadgets.com/geb_may`
 
 ### B.Y.O.C. MOSFET boost
@@ -620,16 +621,20 @@ build it.](http://www.geofex.com/Article_Folders/Rangemaster/atboost.pdf)
 
 ## Chorus
 
-### BOSS CE-2 Chorus Ensemble
+### BOSS CE Chorus Ensemble
 
 - `design/aionfx.com/azure`
 - `design/byoc/analogchorusinstructions.pdf`
+- `design/experimentalistsanonymous.com/Chorus/Boss CE-1.gif`
+- `design/experimentalistsanonymous.com/Chorus/BOSS CE-1.jpg`
 - `design/experimentalistsanonymous.com/Chorus/BOSS CE-2.pdf`
+- `design/experimentalistsanonymous.com/Chorus/BOSS CE-300.jpg`
 - `design/pedalpcb.com/cepheid`
 
 ### BOSS DC-2 Dimension Chorus
 
 - `design/aionfx.com/blueshift
+- `design/experimentalistsanonymous.com/Chorus/BOSS DC-2.jpg`
 
 ### B.Y.O.C. Analog Chorus
 
@@ -753,6 +758,12 @@ Dyna Comp compressor pedal.
 ### Ibanez EM-5 EchoMachine
 
 - `design/aionfx.com/elysium`
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/Ibanez EM5.png`
+
+### Ibanez Soundtank DL5 Digital Delay
+
+- `design/experimentalistsanonymous.com/Circuit Bending and Modifications/Ibanez DL5 mods.pdf`
+- `design/experimentalistsanonymous.com/Delay Echo and Samplers/Ibanez DL5 Delay.gif`
 
 ### Mad Professor Deep Blue Delay
 
@@ -781,6 +792,10 @@ Dyna Comp compressor pedal.
 ### 6-Band Graphic EQ
 
 - `design/generalguitargadgets.com/eq6bg`
+
+### 10-Band Graphic EQ
+
+- `design/experimentalistsanonymous.com/Tone Control and EQs/10 Band Graphic EQ.gif`
 
 ### BOSS GE-7 Graphic EQ
 
