@@ -402,6 +402,24 @@ however, come at a price, i.e., increase design complexity and cost.
 
 # Design Resources
 
+## Building Blocks
+
+### Belton Accutronics BTDR-2H Medium Decay Reverb
+
+- `design\accutronicsreverb.com\btdr2.pdf`
+
+### Holtek HT8955A Digital Reverb IC
+
+- `design/holtek.com/HT8955A.PDF`
+
+### Princeton Technologies PT2399 Echo Processor
+
+- `design/princeton.com/PT2399-s.pdf`
+
+### Spin Semiconductor FV-1 Digital Reverb IC
+
+- `design/spinsemi.com/fv-1.pdf`
+
 ## Kits
 
 - [Aion FX ](https://aionfx.com/)
@@ -548,6 +566,10 @@ build it.](http://www.geofex.com/Article_Folders/Rangemaster/atboost.pdf)
 ### Pad Down Box
 
 - `design/generalguitargadgets.com/paddownbox`
+
+### Samurai Clean Booster
+
+- `design/effectpedalkits.com/samurai-booster-kit-building-manual.pdf`
 
 ### Stage 3 Booster
 
@@ -735,6 +757,7 @@ Dyna Comp compressor pedal.
 ### Mad Professor Deep Blue Delay
 
 - `design/aionfx.com/vector`
+- `design/effectpedalkits.com/echo-delay-kit-building-manual.pdf`
 - `design/guitar-electronics.eu/Deep-Blue-Delay-ENG.pdf`
 - `design/pedalpcb.com/seabeddelay`
 
@@ -1045,6 +1068,11 @@ material on the King of Tone.
 
 For background material on the BOSS BD-2 Blues Driver, consult the Fandom
 article, [BD-2 Blues Driver](https://wahwah.fandom.com/wiki/BD-2_Blues_Driver).
+
+The Gear Page thread, [Boss Blues Driver Appreciation Society - All things BD
+related. Waza, Clones, Mods, Keeley Pedals and DIY
+Kits](https://www.thegearpage.net/board/index.php?threads/boss-blues-driver-appreciation-society-all-things-bd-related-waza-clones-mods-keeley-pedals-and-diy-kits.2497787/),
+is a potpourri of useful Blues Driver-related material.
 
 - `design/aionfx.com/sapphire`
 - `design/byoc/blueoverdriveinstructions.pdf`
