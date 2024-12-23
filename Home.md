@@ -177,6 +177,13 @@ popular early treble boosters.
 
 The boost effect has been used in many musical genres, including the Blues.
 
+Mason Maringella (Vertex Effects) does a deep-dive on boost pedals in his
+video, [A Complete Guide to Boost
+Pedals](https://www.youtube.com/watch?v=C0_WGLIKtNg).
+
+Josh Scott (JHS Pedals) explores the use of boost pedals in his video, [Why You
+NEED Boost Pedals](https://www.youtube.com/watch?v=Evm2mvQSRH4&t=107s).
+
 ## Buffer
 
 A Buffer is usually a unity-gain amplifier circuit that presents a high
@@ -446,6 +453,7 @@ however, come at a price, i.e., increase design complexity and cost.
 - [PedalPCB.com ](https://www.pedalpcb.com/)
 - [runoffgroove.com ](https://www.runoffgroove.com/)
 - [StompBoxParts](https://stompboxparts.com/kits/)
+- [Tayda Instruction Center](www.taydakits.com)
 
 ## Articles
 
@@ -460,6 +468,7 @@ however, come at a price, i.e., increase design complexity and cost.
 - [ElectroSmash - PT2399 Analysis](https://www.electrosmash.com/pt2399-analysis)
 - [ElectroSmash - Tube Screamer Circuit Analysis](https://www.electrosmash.com/tube-screamer-analysis)
 - [ElectroSmash - You Can Build the Perfect Germanium Fuzz](https://www.electrosmash.com/germanium-fuzz)
+- [Guitar Effects FAQ](http://www.geofex.com/effxfaq/fxfaq.htm)
 - [wamplerpedals.com: How to design a basic overdrive pedal circuit](https://www.wamplerpedals.com/blog/latest-news/2020/05/how-to-design-a-basic-overdrive-pedal-circuit/)
 
 StewMac offers the following series of articles on guitar wiring:
@@ -497,10 +506,40 @@ StewMac offers the following series of articles on guitar wiring:
 - `design/generalguitargadgets.com/sbb`
 
 ### Black Hawk Booster
+
+From `https://effectpedalkits.com/shop/black-hawk-booster-kit/:`
+
+The Black Hawk Booster is a discrete MosFETeffect pedal that delivers a maximum
+of 30dB of ultra-clean gain with a minimum tone coloration. One of the best
+features of the Black Hawk Booster is its high input impedance: with almost
+5MΩ, you can use it at any place in your pedalboard, specially in front of any
+device you want to avoid to load. The Black Hawk Booster doesn’t produce any
+distortion on its own, but is great to place in front of an amp and push it
+naturally into distortion.
+
+This pedal only has one external knob: with the Boost potentiometer you can set
+the amount of gain of the pedal. And in case you need to lower your volume,
+just turn it towards the minimum and the Black Hawk Booster will act an as
+attenuator! The internal trimmer can be set to adjust the overall gain volume
+of the circuit, and once the sweet spot has been found it’s better to let it
+fixed.
 	
 - `design/effectpedalkits.com/black-hawk-booster-kit-building-manual.pdf`
 
 ### BOSS FA-1
+
+From `https://diyeffectspedals.com/pedal-kits/boss/boss-fa-1-fet-booster/:`
+
+The Boss FA-1 FET Booster is a guitar effects pedal that can add extra gain to
+your guitar signal, and can also help to shape the tone of your guitar. It
+features a FET (field-effect transistor) gain stage, which can add a warm and
+natural-sounding distortion to your guitar tone.
+
+The pedal has bass & treble controls that allow you to adjust the EQ of your
+guitar signal, and a level control that can increase or decrease the overall
+volume of the pedal. The FA-1 FET Booster is a great choice for guitarists who
+want to add some extra volume to their sound, without sacrificing clarity or
+tone.
 
 - `design/aionfx.com/prism`
 - `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/BOSS FA1.png`
@@ -510,11 +549,38 @@ StewMac offers the following series of articles on guitar wiring:
 - `design/experimentalistsanonymous.com/Distortion Boost and Overdrive/Brian May Treble Booster.jpg`
 - `design/generalguitargadgets.com/geb_may`
 
-### B.Y.O.C. MOSFET boost
+### B.Y.O.C. MOSFET Boost
+
+From `https://www.axeandyoushallreceive.com/product/byoc-mosfet-boost-pre-built-pedal:`
+
+The BYOC MOSFET Boost kit is based on the same circuit that the Zvex SHO is
+based on, but this one allows you to control both the gain and the volume.
+
+A MOSFET boost, has nice tight low end and adds some sparkle to your tone, but it isn't as inherently clean as most people assume. The volume control on most MOSFET-based boosts is actually the gain control. The BYOC MOSFET Boost lets you dial in how dirty you want it and control the actual amount of boost as well. Approximately 25dB of boost at max gain setting (about 15dB when set clean).
 
 - `design/byoc/mosfetboostinstructions.pdf
 
 ### Dallas Arbiter Rangemaster 
+
+From `https://effectpedalkits.com/wp-content/uploads/manuals/rangemaster-treble-booster-kit-building-manual.pdf:`
+
+The Dallas Rangemaster is the most famous treble booster effect
+pedal, and it was the first pedal of its kind. This effect pedal was
+responsible from some of the most famous ’70 rock tones: Eric Clapton
+in Cream, Jimmy Page in Led Zeppelin or Brian May in Queen. Unlike
+other treble boosters, the Rangemaster has a really sweet sound
+thanks to its germanium transistor. To avoid any polarity issue with
+your other pedals, in this circuit we’ve used a negative ground. That
+means that you’ll get the same tone from your Rangemaster Treble
+Booster and power it from a standard negative power supply, instead
+of having to use an isolated positive power supply!
+The Rangemaster Treble Booster only has one knob, but it’s more than
+enough to create a wide tone palette. As the pedal is touch-responsive,
+you can get a whole new tone simply by rolling back your guitar’s
+volume knob! While it had its origin on the need for boosting the high
+frequencies in the typical dark British amp sounds, now the
+Rangemaster Treble Booster is really useful to get a brighter tone and
+avoid any highs loss present in long wires.
 
 - `design/aionfx.com/radian`
 - `design/effectpedalkits.com/rangemaster-treble-booster`
@@ -535,6 +601,13 @@ build it.](http://www.geofex.com/Article_Folders/Rangemaster/atboost.pdf)
 - `design/generalguitargadgets.com/dual_bst`
 
 ### EHX LPB-1
+
+From `https://www.ehx.com/products/lpb-1/:`
+
+Linear Power Booster
+
+Provides boost and definition, and improves the gain and saturation of your
+amp!
 
 - `design/generalguitargadgets.com/cb1`
 
