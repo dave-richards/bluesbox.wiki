@@ -338,6 +338,10 @@ The Wikipedia article, [Tremolo (electronic
 effect)](https://en.wikipedia.org/wiki/Tremolo_(electronic_effect)), discusses
 the use of the Tremolo effect in music.
 
+Josh Scott (JHS Pedals) offers his wisdom on the tremolo effect in, [What is
+Tremolo & How To Use It? (Keeley Zoma, BOSS TR-2, Z-Vex Seek Trem,
+DeArmond)](https://www.youtube.com/watch?v=kYddI9G61ZE)
+
 ## Tuner
 
 ## Uni-Vibe
@@ -733,6 +737,7 @@ Dyna Comp compressor pedal.
 
 - `design/aionfx.com/amethyst`
 - `design/byoc/analogdelayinstructions.pdf`
+- `design/byoc/classicdelayscheme.pdf`
 - `design/experimentalistsanonymous.com/Delay Echo and Samplers/BOSS DM-2.jpg`
 
 ### B.Y.O.C. Classic Delay
