@@ -148,6 +148,12 @@ Mason Maringella (Vertex Effects),  recommends specific products for different
 effect types in his video, [The Best Pedals You'll Ever
 Play](https://www.youtube.com/watch?v=WrpJi6gtHoA).
 
+The TrueFire guitar blog article, [16 Guitar Effects Pedals Every Guitar Player
+MUST
+Have](https://blog.truefire.com/guitar-gear/16-guitar-effects-pedals-you-must-have-2023/?utm_term=&utm_campaign=TrueFire+-+Performance+Max+-+Black+Friday+2024+-+Top+Markets&utm_source=adwords&utm_medium=ppc&hsa_acc=9589530031&hsa_cam=21861702872&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQiAsaS7BhDPARIsAAX5cSAwkA1L11_QKk2dHrgL2ZKFV5vzrEJqH0iB14EjhOf2-kTgftUH6PgaAvHBEALw_wcB),
+provides an excellent introduction to the different effect types, along with
+specific pedal recommendations.
+
 The Wikipedia article, [Effects
 Units](https://en.wikipedia.org/wiki/Category:Effects_units), provides a broad
 introduction to guitar effects, in general, not specific to those used by Blues
@@ -183,6 +189,11 @@ Pedals](https://www.youtube.com/watch?v=C0_WGLIKtNg).
 
 Josh Scott (JHS Pedals) explores the use of boost pedals in his video, [Why You
 NEED Boost Pedals](https://www.youtube.com/watch?v=Evm2mvQSRH4&t=107s).
+
+Scott Wampler (Wampler Pedals) goes into the circuits behind boost pedals in
+his video, [Boost Pedals (Explained in
+Depth)](https://www.youtube.com/watch?v=rWH_4nVvyy0).
+
 
 ## Buffer
 
@@ -454,6 +465,7 @@ however, come at a price, i.e., increase design complexity and cost.
 - [runoffgroove.com ](https://www.runoffgroove.com/)
 - [StompBoxParts](https://stompboxparts.com/kits/)
 - [Tayda Instruction Center](www.taydakits.com)
+- [Zepplin Design Labs](https://zeppelindesignlabs.com/)
 
 ## Articles
 
@@ -585,6 +597,7 @@ avoid any highs loss present in long wires.
 - `design/aionfx.com/radian`
 - `design/effectpedalkits.com/rangemaster-treble-booster`
 - `design/generalguitargadgets.com/geb_rm`
+- `design/guitarpcb.com/2023-NostalgiTone-Singles-70s-Boost.pdf`
 
 The Austin Treble Blaster is a "workalike" clone of the Dallas Rangemaster. It
 is described in [Technical description of the Dallas Rangemaster and how to
@@ -595,10 +608,6 @@ build it.](http://www.geofex.com/Article_Folders/Rangemaster/atboost.pdf)
 ### Dan Armstrong Red Ranger
 
 - `design/generalguitargadgets.com/rgr`
-
-### Dual Booster
-
-- `design/generalguitargadgets.com/dual_bst`
 
 ### EHX LPB-1
 
@@ -617,17 +626,51 @@ amp!
 
 ### Keeley Katana
 
+From `https://aionfx.com/project/muramasa-jfet-boost/:`
+
+The Muramasa JFET Boost is an adaptation of the Keeley Katana, a two-stage JFET
+boost that was originally released in 2005, the second commercial product from
+Keeley Electronics after the Keeley Compressor. However, the circuit itself
+dates a little earlier to 2000, when Robert Keeley collaborated with Legendary
+Tones to create a pedal called the Time Machine Boost. The “modern” side of the
+TMB is nearly identical to the Katana, but without the Boost switch.
+
+The pedal itself is fairly simple, using two cascaded JFETs powered by an 18V
+charge pump. The first JFET is capable of pushing the second into clipping,
+particularly when Boost mode is engaged.
+
+There have been two major versions of the Katana. Version 1 used the 2N5484 or
+2N5458 JFETs, while version 2 uses J201s. While the basic schematic is the
+same, nearly all of the component values are different in V2. The provided
+parts list shows the values for V1, while the V2 values are shown in the
+“Notes” column where applicable.
+
+The JFETs used in the original Katana Boost are not currently manufactured in
+through-hole format. Extra pads have been provided if you want to use
+surface-mount JFETs (part number MMBFJ201 or MMBF5484 are still in production;
+the 2N5458 has no current SMD substitute). Aion FX also offers pre-soldered
+MMBFJ201s on adapter boards if you find surface-mount parts intimidating. See
+build documentation for more details.
+
+The Muramasa allows the boost switch to be configured to boost either stage
+(but not both at once). Otherwise, it’s identical to the stock Katana Boost.
+
 - `design/aionfx.com/muramasa`
+- `design/effectpedalkits.com/samurai-booster-kit-building-manual.pdf`
+- `design/pcbguitarmania.com/Samurai-V2.pdf`
+- `design/pedalparts.co.uk/Samurai-Sword-1v1-Building-Docs.pdf`
 
 ### MXR MicroAmp
+
+From `https://store.generalguitargadgets.com/products/mxr%E2%84%A2-microamp-replica-complete-kit:`
+
+This kit is a MXR Micro Amp Replica. Includes all the parts and materials you
+need to build one, including the PCB. It is a great sounding simple, clean
+booster
 
 - `design/generalguitargadgets.com/mamp`
 - `design/guitar-electronics.eu/MC401-ENG.pdf`
 - `design/pedalpcb.com/meb`
-
-### NostalgiTone 70s Boost
-
-- `design/guitarpcb.com/2023-NostalgiTone-Singles-70s-Boost.pdf`
 
 ### NostalgiTone Ascension Boost
 
