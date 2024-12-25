@@ -461,6 +461,7 @@ however, come at a price, i.e., increase design complexity and cost.
 - [GuitarPCB](https://guitarpcb.com/)
 - [Das Musikding ](https://www.musikding.de/startseite_1)
 - [PCB Guitar Mania](pcbguitarmania.com)
+- [Pedal Parts Australia](https://www.pedalpartsaustralia.com/)
 - [PedalPCB.com ](https://www.pedalpcb.com/)
 - [runoffgroove.com ](https://www.runoffgroove.com/)
 - [StompBoxParts](https://stompboxparts.com/kits/)
@@ -684,13 +685,9 @@ booster
 
 - `design/generalguitargadgets.com/geb_orange`
 
-### Pad Down Box
+### Pad Down Box (Volume Pedal)
 
 - `design/generalguitargadgets.com/paddownbox`
-
-### Samurai Clean Booster
-
-- `design/effectpedalkits.com/samurai-booster-kit-building-manual.pdf`
 
 ### Stage 3 Booster
 
@@ -714,10 +711,6 @@ booster
 ### Xotic Super Clean & Super Sweet
 
 - `design/aionfx.com/xanthus`
-
-### XX Double Shot Dual Booster
-
-- `design/guitarpcb.com/BD_XX-Double-Shot.pdf`
 
 ## Buffer
 
@@ -745,6 +738,7 @@ booster
 
 - `design/aionfx.com/azure`
 - `design/byoc/analogchorusinstructions.pdf`
+- `design/byoc/lilchorusinstructions.pdf`
 - `design/experimentalistsanonymous.com/Chorus/Boss CE-1.gif`
 - `design/experimentalistsanonymous.com/Chorus/BOSS CE-1.jpg`
 - `design/experimentalistsanonymous.com/Chorus/BOSS CE-2.pdf`
@@ -756,18 +750,10 @@ booster
 - `design/aionfx.com/blueshift
 - `design/experimentalistsanonymous.com/Chorus/BOSS DC-2.jpg`
 
-### B.Y.O.C. Analog Chorus
-
-- `design/byoc/lilchorusinstructions.pdf`
-
 ### EHX Small Clone Chorus
 
 - `design/aionfx.com/lithium`
-
 - `design/guitar-electronics.eu/small-clone-chorus-ENG.pdf`
-
-### Mini-Me Chorus 
-
 - `design/guitarpcb.com/MM_Build_Instructions_New-2021.pdf`
 
 ### Walrus Audio Julia
@@ -823,7 +809,7 @@ Comp](https://en.wikipedia.org/wiki/MXR_Dyna_Comp), introduces the classic MXR
 Dyna Comp compressor pedal.
 
 - `design/byoc/lilcompinstructions.pdf`
- `design/experimentalistsanonymous.com/Circuit Bending and Modifications/MXR Dynacomp.pdf`
+- `design/experimentalistsanonymous.com/Circuit Bending and Modifications/MXR Dynacomp.pdf`
 - `design/experimentalistsanonymous.com/Compressors Gates and Limiters/MXR Dynacomp.gif`
 - `design/generalguitargadgets.com/dnr_dc`
 - `design/guitar-electronics.eu/Dyna-Comp-ENG.pdf`
