@@ -194,6 +194,11 @@ Scott Wampler (Wampler Pedals) goes into the circuits behind boost pedals in
 his video, [Boost Pedals (Explained in
 Depth)](https://www.youtube.com/watch?v=rWH_4nVvyy0).
 
+Aidan, the Happy Bluesman, introduces the different types of boost pedals in
+his article, [Which boost pedal is right for
+you?](https://happybluesman.com/which-boost-pedal-right/).  He then goes on to
+make specific recommendations for boost pedals in his article, [Boost pedals: a
+bluesman's buying guide](https://happybluesman.com/boost-pedals-buying-guide/).
 
 ## Buffer
 
